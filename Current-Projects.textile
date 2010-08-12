@@ -16,3 +16,4 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Smart Folders":http://pagesperso-orange.fr/cocoadev/Tests/AppKit/CPRuleEditor/
 * "That Big Shop":http://www.thatbigshop.com/
 * "Mockingbird":http://www.gomockingbird.com/
+* "Cappuccino X Tornado":http://github.com/eliasklughammer/Cappuccino-X-Tornado
