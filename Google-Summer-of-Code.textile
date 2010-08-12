@@ -3,3 +3,4 @@
 h3. Project Ideas
 
 * Accessibility
+* CalendarView, Event Management, should facilitate writing of a calendar app like iCal, Google Calendar, etc. [lsinger]
