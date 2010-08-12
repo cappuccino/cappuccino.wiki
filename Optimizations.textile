@@ -18,6 +18,10 @@ h2. Enable gzip via Apache 2
 
 4. Save both files and restart apache.
 
+On the maillinglist there was mentioned by Helge Hess that the above method will constantly recompress your files for each request.
+The solution is to provide a static zipped file to apache and configure apache accordingly.
+More information about this method can be found [here]http://everything2.com/e2node/How%2520to%2520get%2520Apache%2520to%2520send%2520compressed%2520versions%2520of%2520static%2520HTML%2520files
+
 h2. Code Minimizer
 
 Someone should test the existing solutions that are out there and report back.
