@@ -1,6 +1,6 @@
 nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to Cappuccino's cibs.  It is still very much a work in progress (see Limitations below), but is a good foundation for starting to fully support nib-style development on Cappuccino.
 
-h1. Building and Installing nib2cib:
+h1. Building and Installing nib2cib
 
 # $ cd /path/to/Cappuccino
 # $ git pull (make sure you have the latest source)
