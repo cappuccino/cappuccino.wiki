@@ -1,6 +1,6 @@
 h2. Description
 
-CPLog consists of a generic logging facility along with logging "providers" for browsers as well as command line tools.
+CPLog is a generic logging facility, along with logging "providers" for browsers as well as command line tools.
 
 h2. Log Levels
 
@@ -8,7 +8,7 @@ The log levels are (in order): "fatal", "error", "warn", "info", "debug", "trace
 
 h2. Log Providers
 
-* CPLogPopup - For browsers, pops up an interactive log display with numerous options. This is the recommended provider for browsers.
+* CPLogPopup - For browsers, pops up an interactive log display with numerous options.
 * CPLogConsole - For browsers with a window.console object (Firefox, Safari, Chrome, Opera?), prints to console.error, console.warn, etc.
 * CPLogAlert - For browsers, brings up an alert (blocking execution). Allows you to cancel all future CPLogAlerts until reloading application.
 *CPLogPrint - For command line applications, prints to stdout. Currently colorizes the logs (red for "fatal", yellow for "error", etc)
