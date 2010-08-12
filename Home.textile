@@ -1,1 +1,9 @@
 Welcome to the cappuccino wiki!
+
+We're just getting setup here on Github, so bear with us as we figure things out.  In the meantime, start playing with the code, and reading the documentation, tutorials, and demo code at:
+
+http://cappuccino.org
+
+h3. [[Projects to Work On]]
+
+Projects we think need some love.  Hopefully something for all skill levels.
