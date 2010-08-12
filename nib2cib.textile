@@ -32,6 +32,7 @@ In Cappuccino 0.7 nib2cib is relatively far along. The following Cocoa classes a
 * NSCustomView.j
 * NSFont.j
 * NSImageView.j
+* NSMatrix (currently only with radio buttons)
 * NSMenu.j
 * NSMenuItem.j
 * NSPopUpButton.j
