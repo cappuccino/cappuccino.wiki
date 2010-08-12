@@ -7,7 +7,7 @@ h2. Usage
 
 h4. gen PATH [options]
 
-This will create a new Cappuccino project at <i>/path/to/your/app</i>
+This will create a new Cappuccino project at <i>PATH</i>
 
 h5. Options
 
