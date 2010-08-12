@@ -22,7 +22,7 @@ h2. Medium Projects
 
 h3. Documentation
 
-We need to spruce up the docs in general.  Not just content, but also make them look a little better than they currently are (hopefully the above will solve that issue).
+We need to spruce up the docs in general.  Not just content, but also make them look a little better than they currently are (hopefully the above will solve that issue).  b.  Visit http://cappuccino.web44.net/ for a Cappuccino Application containing the documentation.  Written by devon.
 
 h3. Tutorials and Screencasts
 
