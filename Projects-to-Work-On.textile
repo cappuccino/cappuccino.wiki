@@ -26,7 +26,7 @@ We need to spruce up the docs in general.  Not just content, but also make them 
 
 h3. Tutorials and Screencasts
 
-We can always use more of these.  We're happy to host them here on github and then eventually move them to "cappuccino.org":cappuccino.org.
+We can always use more of these.  We're happy to host them here on github and then eventually move them to "cappuccino.org":http://cappuccino.org.
 
 h2. Difficult Projects
 
