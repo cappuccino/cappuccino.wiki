@@ -14,7 +14,7 @@
 * Do I have to perform a manual compilation step before running Objective-J applications?
 ** No, the Objective-J compiler is written in JavaScript, and is automatically run on Objective-J code in the browser at runtime. This allows developers to continue with their familiar "edit, save, refresh" workflow.
 
-* So do Objective-J have to compile my code *every* time I load the application?
+* So does Objective-J have to compile my code *every* time I load the application?
 ** No, you can perform the compilation once before deployment using the [[tools]], eliminating any startup time caused by the compilation step.
 
 * How can I perform cross-domain HTTP requests in Cappuccino?
