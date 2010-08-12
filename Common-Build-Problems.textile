@@ -1,0 +1,5 @@
+* "Exception in thread "main" java.lang.NullPointerException"
+** You are likely running OpenJDK instead of Sun's Java JDK (confirm by running "java -version"). OpenJDK includes an incompatible version of Rhino. Remove it, or switch to the official Sun version of Java.
+
+* "SyntaxError: *** Could not find definition for class "CPCib""
+** Remove any previously installed versions of the "objective-j" and "cappuccino" packages in Narwhal's "packages" directory.
