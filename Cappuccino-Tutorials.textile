@@ -1,3 +1,5 @@
-* 
-* "http://www.nice-panorama.com/Programmation/cappuccino/":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
+* "http://cappuccino.org/learn/tutorials/":"Cappuccino Tutorials" The cappuccino.org tutorials
 * "http://cappuccinocasts.com/":http://cappuccinocasts.com/ - Cappuccino Screencasts, everything from nib2cib to Rails integration.
+* "http://www.nice-panorama.com/Programmation/cappuccino/":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
+* "http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials":http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials nib2cib tutorials
+* "http://www.24hourapps.com/2009/02/objective-j-getting-started.html":http://www.24hourapps.com/2009/02/objective-j-getting-started.htm a getting started tutorial
