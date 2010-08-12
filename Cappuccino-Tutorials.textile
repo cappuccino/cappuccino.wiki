@@ -1,5 +1,12 @@
+This is a repository of the many Objective-J and Cappuccino tutorials floating around the web. If you know of another or have your own, please feel free to add a link below:
+
+h3. Written Tutorials
+
 * "Cappuccino Tutorials":http://cappuccino.org/learn/tutorials/ The cappuccino.org tutorials
-* "http://cappuccinocasts.com/":http://cappuccinocasts.com/ - Cappuccino Screencasts, everything from nib2cib to Rails integration.
 * "http://www.nice-panorama.com/Programmation/cappuccino/":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
-* "http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials":http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials - nib2cib screencasts
 * "http://www.24hourapps.com/2009/02/objective-j-getting-started.html":http://www.24hourapps.com/2009/02/objective-j-getting-started.htm a getting started tutorial
+
+h3. Screencasts
+
+* "http://cappuccinocasts.com/":http://cappuccinocasts.com/ - Cappuccino Screencasts, everything from nib2cib to Rails integration.
+* "http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials":http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials - nib2cib screencasts
