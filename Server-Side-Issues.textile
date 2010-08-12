@@ -47,3 +47,36 @@ You need to have the mime type of file types it doesn't understand set to someth
 </mime-mapping>
 </code>
 </pre>
+
+You might also have to add the the cib extension:
+
+<pre>
+<code>
+<mime-mapping>
+      <extension>cib</extension>
+      <mime-type>application/cib</mime-type>
+</mime-mapping>
+</code>
+</pre>
+
+The mappings need to be placed anywhere inside the <web-app ...></web-app> tag.
+
+h2. Apache on Linux
+
+If you encounter any issues, make sure that you added the mime types mentioned for the Glassfish server. The mime.types for apache are set in the mime.types file (should be in your httpd/conf folder).
+
+h2. Troubleshooting
+
+If the wheel keeps spinning, open the script-console (in safari). 
+
+Cappuccino can tell you about many issues regarding the objective-j runtime (which are no "server-side" issues btw).
+
+Regarding server-side issues:
+
+You should see lines starting with "XHR finished loading ...".
+Check if the extension of the last entry is included in your mime-type configuration.
+
+You might also see some warnings that tell you that the content-type of a file didn't quite match what your browser made out of it.
+For example transferring png images with content-type text/html is something safari knows to treat as an image on the client side, but you should fix such issues, too.
+
+If you still have problems, try looking into the http response header (e.g. with Live HTTP headers plugin for firefox) and check what you received from the server (especially the content-type).
