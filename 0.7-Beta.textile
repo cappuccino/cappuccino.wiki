@@ -1,0 +1,3 @@
+h2 The Build System
+
+We have completely rewritten the build system for 0.7. We no longer use steam and ant, and have instead opted for using Rake (Ruby's build tool). There are several reasons for this, not the least of which is that our build system was becoming increasingly complicated due to circular dependencies (our build system both *built* and *required* steam for instance). 
