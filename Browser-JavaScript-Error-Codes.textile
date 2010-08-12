@@ -9,7 +9,11 @@ What it means: you are setting a DOM property to undefined.
 What you probably did: Perhaps you forgot to initialize a variable (in init?), thus doing "property = uninitialized-var" is throwing this.
 
 
+Safari: DOM Exception 8
 
+Has something to do with:
+
+element.insertBefore(something, anElementNotInElement)
 
 
 
