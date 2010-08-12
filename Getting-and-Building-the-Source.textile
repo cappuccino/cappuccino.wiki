@@ -8,9 +8,7 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 * "Rake 0.8.4":http://rake.rubyforge.org/ is used for building Cappuccino.  There is a good chance that you already have Rake on your system, but it may not be version 0.8.4.  To check, simply type the following into your command line:
 
-
-
- $ rake -\-version
+ $ rake --version
 
 You should get something like the following:
 
