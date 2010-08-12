@@ -2,6 +2,14 @@ h2. Why a separate beta?
 
 We have finally completed the merge with the master branch and you can get 0.7 by cloning the 0.7b branch. The reason we didn't push it into master yet is twofold.  This is going to be a huge release and includes many more changes than we usually ship, even in a 0.x release. More so than ever before there is a chance that your application will change with this release.  The most obvious place where this will be the case is with your UI, since 0.7 includes the new Aristo theme.  Additionally, this code base is still not complete and there are a number of remaining issues.  This branch is meant to give you the ability to start trying out your existing projects so that you can report bugs in 0.7, as well as provide feedback on the new APIs before we push it into master.
 
+h2. Theme support
+
+This is the most noticeable new feature in Cappuccino.  There are two new classes to support themes: *_CPTheme_* and *_CPBlend_*. A theme is exactly what it sounds like, a collection of resources that define a look for controls.  A "blend" is a collection of 1 or more themes and is usually associated with a blend bundle that you can distribute in your app.  Currently support is still very early and its difficult to not use the built in theme. The idea is to eventually allow you to completely design a theme visually (in Atlas).  Until then, we have a new kind of "theme" Cappuccino project, where you can style controls and use the _blend_ utility to extract the theme from these controls.  For a more in depth discussion on theme features, check out this "mailing list post":http://groups.google.com/group/objectivej/browse_thread/thread/f634c134e3a25fd1/303751725fa7453c?lnk=gst&q=tolmasky+theme#303751725fa7453c
+
+h2. Aristo
+
+Aristo is likewise still very early in the process.  Only buttons, pop ups, sliders, textfields, and scrollers have been given the new art, and even they are not 100% complete yet.  However, when 0.7 ships Aristo will completely replace the current "look".  We are still thinking about how to best handle providing access to the old look, perhaps with a separate "Classic" theme. We'd love to hear your feedback on this.
+
 h2. Improved platform support
 
 If you look inside the frameworks (and apps) you'll notice it is quite a different setup than 0.6 and looks something like this:
