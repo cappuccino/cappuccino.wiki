@@ -34,6 +34,41 @@ The basic task behind nib2cib is to convert NS-classes to CP-classes.  When you 
 # Naming schemes: nib2cib must change all NS name references to CP name references.
 # Coordinate spaces: Most NS classes put the origin of their coordinate spaces (0,0) at the bottom left, unless they are "flipped" (isFlipped returns YES).  All CP classes behave like flipped NS classes.  nib2cib must thus convert these properties.
 
-So, for each NS-CP pair, we accomplish the conversion in the following way:
+So, for each NS-CP pair, we accomplish the conversion in the following way (we'll use NSFont as an example):
 
-# Create an NS-class in Objective-J that inherits from it's CP analogue:
+1. Create a new decoding function in the CP class capable of decoding NS archives:
+
+@implementation CPFont (NSCoding)
+
+- (id)NS_initWithCoder:(CPCoder)aCoder
+{
+    return [self _initWithName:[aCoder decodeObjectForKey:@"NSName"] size:[aCoder decodeDoubleForKey:@"NSSize"] bold:NO];
+}
+
+@end
+
+As you can see here, we decode the NS keys and use them to construct a CP version of this object.
+
+1. Create an NS-class in Objective-J that inherits from it's CP analogue:
+@implementation NSFont : CPFont
+{
+}
+@end
+
+2. Define it's decoding method to just use the NS_ method we defined above:
+
+- (id)initWithCoder:(CPCoder)aCoder
+{
+    return [self NS_initWithCoder:aCoder];
+}
+
+We've now successfully accomplished half the task: Unarchiving the NS archive.  When NSFont is reached in a nib, it will call initWithCoder, which in turn will call NS_initWithCoder, creating an Objective-J NSFont.
+
+3. Tell the archiver to use a replacement class.  This last step is easy, all we do is tell the CPKeyedArchiver being used to create the cib file to archive ourselves as a CPFont, despite being an NSFont:
+
+- (Class)classForKeyedArchiver
+{
+    return [CPFont class];
+}
+
+Since the Objective-J version of NSFont inherits from CPFont, CPKeyedArchiver will have no trouble doing this (it will just use CPFont's encodeWithCoder:).
