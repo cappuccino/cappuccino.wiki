@@ -1,5 +1,20 @@
 Since there are so many different server options, and we expect to work on all of them, it will be useful to collect any gotcha's we come across here.
 
+h2. Apache on OS X
+
+When working on the Cappuccino frameworks you will need to compile them after each change, so it is convenient to symlink your test project's "Frameworks" directory to $STEAM_BUILD/Release (assuming you have set up the tools and $STEAM_BUILD environment variable):
+
+<pre>
+<code>
+cd /path/to/testproject
+ln -s $STEAM_BUILD/Release Frameworks
+</code>
+</pre>
+
+You can either load the sample project directly from the filesystem )file://path/to/testproject/index.html) or put it in your Sites directory and load it via Web Sharing (apache webserver). For the latter you must enable symlink following in Apache. See the following blog post:
+
+"Mac OS X, Web Sharing / Apache, and Symlinks":http://tlrobinson.net/blog/?p=40
+
 h2. Microsoft IIS7
 
 Apparently IIS (at least 7, maybe others), needs to have the mime type of file types it doesn't understand set to something for Cappuccino to work.  Specifically, you should set the following mime-type/etension pairs:
