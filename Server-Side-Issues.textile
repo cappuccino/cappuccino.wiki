@@ -29,20 +29,21 @@ text/javascript for ".sj"
 
 h2. Glassfish
 
-You to have the mime type of file types it doesn't understand set to something for Cappuccino to work.  Specifically, you should set the following mime-type/extension pairs:
+You to have the mime type of file types it doesn't understand set to something for Cappuccino to work.  Specifically, you should set the following mime-type/extension pairs. This can be done in the web.xml:
 
 <pre>
-<code><mime-mapping>
-        <extension>j</extension>
-        <mime-type>text/javascript</mime-type>
-    </mime-mapping>
-    <mime-mapping>
-        <extension>plist</extension>
-        <mime-type>text/xml</mime-type>
-    </mime-mapping>
-    <mime-mapping>
-        <extension>sj</extension>
-        <mime-type>text/javascript</mime-type>
-    </mime-mapping>
+<code>
+<mime-mapping>
+     <extension>j</extension>
+     <mime-type>text/javascript</mime-type>
+</mime-mapping>
+<mime-mapping>
+     <extension>plist</extension>
+     <mime-type>text/xml</mime-type>
+</mime-mapping>
+<mime-mapping>
+      <extension>sj</extension>
+      <mime-type>text/javascript</mime-type>
+</mime-mapping>
 </code>
 </pre>
