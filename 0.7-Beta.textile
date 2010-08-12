@@ -43,7 +43,7 @@ h2. capp
 
 Since we've removed steam, we now have a new tool for creating Cappuccino projects: _capp_.  _Capp_ functions in very much the same way as _steam create_ used to and you can read a full description of it "here":capp. The most important difference with _steam_ is _capp_'s support for templates, allowing you specify what kind of Cappuccino project you'd like to make with the -t flag.
 
-h2. Improved nib2cib
+h2. Cibs and Improved nib2cib
 
 nib2cib has had a major overhaul and is now a lot closer to prime time. We have been using it extensively in our own projects and you should feel free to report bugs on it.  You can now make a nib based projects using *capp* with the following command:
 
