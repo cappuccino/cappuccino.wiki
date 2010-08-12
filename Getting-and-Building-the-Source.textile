@@ -6,17 +6,17 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 * "Git":http://git.or.cz/ is of course required for getting the source.
 
-* "Ant 1.7.0":http://ant.apache.org/ is used for building Cappuccino.  There is a good chance that you already have Ant on your system, but it may not be version 1.7.0.  To check, simply type the following into your command line:
+* "Rake 0.8.4":http://rake.rubyforge.org/ is used for building Cappuccino.  There is a good chance that you already have Rake on your system, but it may not be version 0.8.4.  To check, simply type the following into your command line:
 
 
 
- $ ant -version
+ $ rake --version
 
 You should get something like the following:
 
- $ Apache Ant version 1.7.0 compiled on August 25 2008
+ $ rake, version 0.8.4
 
-If it is less than 1.7.0, it is highly recommended that you upgrade.  If it's higher you will be fine.
+If it is less than 0.8.4, it is highly recommended that you upgrade.  If it's higher you will be fine.
 
 * "gcc":http://gcc.gnu.org/ is used to for its preprocessor.
 
@@ -32,25 +32,29 @@ h2. Building the Source
 
 Before you can build Cappuccino you will need to set up one environment variable: $STEAM_BUILD.  Normally, [[steam]] puts build products in their project directory, but Cappuccino expects all products to be in one place.  Put the following in your .bash_login or .profile or wherever you like to place your environment variables:
 
- $ export STEAM_BUILD="/path/to/wherever/you/want/build/products/to/go"
+ $ export CAPP_BUILD="/path/to/wherever/you/want/build/products/to/go"
 
 Now you will want to build Cappuccino with the "bootstrap" command, which will make sure all your tools are up to date.  Unfortunately ant does not handle "sudo" well, so we first have to do a random sudo command:
 
  $ cd path/to/cappuccino
  $ sudo echo
- $ ant bootstrap
+ $ rake install
 
 This may take a little while, since it is not only building Cappuccino itself, but all the [[Tools]] as well, and installing them incrementally.  Once it is completed though, you should have all the latest tools installed as well as a freshly built copy of Cappuccino.
 
-Following this initial bootstrap build, when you make changes you will want to build using either the "release" or "debug" commands:
+Following this initial build, when you make changes you will want to build using either the "release" or "debug" commands:
 
- $ ant release
- $ ant debug
+ $ rake release
+ $ rake debug
+
+If you want to reinstall these though, you will have to once again run the "install" command. This is often not necessary since you can link your projects to the built version of the frameworks with the following command:
+
+$ capp gen -l -f
 
 h2. Trying it Out
 
 To see if everything worked, you can create a new Cappuccino test project linked to your built frameworks:
 
- $ steam create TestProject -l
+ $ capp gen TestProject -l
 
 Now run TestProject/index.html in your favorite browser and you should be all set to start hacking away on Cappuccino!
