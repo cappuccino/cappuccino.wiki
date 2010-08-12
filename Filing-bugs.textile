@@ -4,12 +4,12 @@ Filing bugs is the most important part of contributing to Cappuccino.  It provid
 
 2. *Bug or Feature?* Check the documentation to make sure the particular API you are having trouble with isn't meant to behave that way. There is a chance you simply misunderstood what a particular function is supposed to do and there is an alternative way to accomplish what your task.  If the behavior matches the documentation but you still feel it is incorrect, file a bug specify in the report that you believe the expected behavior is incorrect.
 
-2. *Known Bug?* Search "Lighthouse":http://cappuccino.lighthouseapp.com/ to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
+3. *Known Bug?* Search "Lighthouse":http://cappuccino.lighthouseapp.com/ to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
 
-3. *Congratulations* If you've gotten this far, that means you have a real bug!  Feel free to file it by clicking on "New Ticket".
+4. *Congratulations* If you've gotten this far, that means you have a real bug!  Feel free to file it by clicking on "New Ticket".
 * Provide a *brief description* of the bug or feature that is missing.
 * Tell us what *platform* you experienced this bug on.  OS and Browser, such as *Mac OS X 10.5.6 Safari 3.5.2 (5525.27.1)*
-* Is this bug a *Regression*?  If it is, let us know the last version it worked on.  Regressions are top priority to be fixed.
+* Is this bug a *Regression*?  If it is, let us know the last version that worked.  Regressions are top priority to be fixed.
 * Provide clear and concise reproduction steps.  The easier it is for us to reproduce the bug, the likelier it will get fixed.
 * Better yet, provide a *test case* as an attachment, or a *URL* to a place where the bug happens.  If the bug includes a test case, it is very likely that it will get fixed quickly.
 * Provide appropriate *tags* in the bug to make it easy for us and others to search for it later.
