@@ -5,3 +5,25 @@ objj is a command-line interpreter and interactive console for Objective-J. Runs
 h2. Usage
 
 objj [script.j]
+
+h2. Using Frameworks with objj
+
+By default objj imports it's frameworks from the installed ones located at $OBJJ_HOME/lib/Frameworks. This can be inconvenient if you are editing the Cappuccino frameworks themselves, or have another frameworks you wish to load. The "OBJJ_INCLUDE_PATHS" environment variable helps in these cases.
+
+Simply set OBJJ_INCLUDE_PATHS to a colon delimited list of locations to search for frameworks. For example, in .bash_profile or similar config file, add the following:
+
+[code]export OBJJ_INCLUDE_PATHS="$HOME/MyFrameworks"[/code]
+
+If you wish to use the built Cappuccino frameworks, until a better solution is available, the easiest way to do this is to manually create a directory of symlinks, such as the following:
+
+[code]cd $STEAM_BUILD
+mkdir Frameworks-Rhino
+cd Frameworks-Rhino
+ln -s ../Release/AppKit-Rhino AppKit
+ln -s ../Release/Foundation Foundation
+ln -s ../Release/Objective-J Objective-J
+[/code]
+
+Then set OBJJ_INCLUDE_PATHS to include this directory:
+
+[code]export OBJJ_INCLUDE_PATHS=$STEAM_BUILD/Frameworks-Rhino[/code]
