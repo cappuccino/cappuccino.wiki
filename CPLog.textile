@@ -29,4 +29,10 @@ CPLogRegister(CPLogPopup);
 
 h2. Writing your own provider
 
-The interface for log providers is very simple: CPLogProvider(aMessage, aLevel, aTitle)
+The interface for log providers is very simple:
+<code>
+var MyLogProvider = function (aMessage, aLevel, aTitle)
+ {
+    /* logging logic */
+}
+</code>
