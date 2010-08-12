@@ -11,13 +11,13 @@ ln -s $STEAM_BUILD/Release Frameworks
 </code>
 </pre>
 
-You can either load the sample project directly from the filesystem )file://path/to/testproject/index.html) or put it in your Sites directory and load it via Web Sharing (apache webserver). For the latter you must enable symlink following in Apache. See the following blog post:
+You can either load the sample project directly from the filesystem (file://path/to/testproject/index.html) or put it in your Sites directory and load it via Web Sharing (apache webserver). For the latter you must enable symlink following in Apache. See the following blog post:
 
 "Mac OS X, Web Sharing / Apache, and Symlinks":http://tlrobinson.net/blog/?p=40
 
 h2. Microsoft IIS7
 
-Apparently IIS (at least 7, maybe others), needs to have the mime type of file types it doesn't understand set to something for Cappuccino to work.  Specifically, you should set the following mime-type/etension pairs:
+Apparently IIS (at least 7, maybe others), needs to have the mime type of file types it doesn't understand set to something for Cappuccino to work.  Specifically, you should set the following mime-type/extension pairs:
 
 <pre>
 <code>
