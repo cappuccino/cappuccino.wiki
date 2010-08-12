@@ -2,13 +2,11 @@ h2. Description
 
 _capp_ is a simple project creation tool for Cappuccino applications.  When creating applications, you can choose from a number of pre defined templates described in more detail below. Objective-J and Cappuccino applications don't need to be built in any way to work, but a Rakefile is provided to allow you to create compiled and optimized versions of your application.
 
-h2. Usage
-
-h4. gen PATH [options]
+h2. gen PATH [options]
 
 This will create a new Cappuccino project at <i>PATH</i>
 
-h5. Options
+h4. Options
 
 * *-l* By default, a set of the latest Cappuccino frameworks are installed with your project.  Specifying the _-l_ flag will instead create a set of symbolic links to your own built frameworks from source.
 * *-t, --template* Specify what project template to use. By default the _Application_ template is chosen. Currently the following templates exist:
@@ -17,11 +15,11 @@ h5. Options
 ** NibApplication - An empty application much like that one created in Application, but with the UI in .xib that can be converted to a cib with [[nib2cib]]
 * *-f, --frameworks* Just create the frameworks folder and don't continue to making an actual project. You can use this with the _-l_ flag to just create a set of symbolic links to the built frameworks from source.
 
-h4. config key value
+h2. config key value
 
 This will configure capp with your information.
 
-h5. Options
+h4. Options
 
 * *--get name* Shows the value of a key
 * *-l, --list* Lists all the current keys
