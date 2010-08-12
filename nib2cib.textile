@@ -6,18 +6,19 @@ nib2cib is now included with normal distributions. Doing "ant update-install" (o
 
 h1. Using nib2cib
 
-nib2cib converts nibs and xib that you supply to it on the command line to cibs.  Given the new nature of this program, a good place to try it out is with NibApp:
+nib2cib converts nibs and xib that you supply to it on the command line to Cappuccino's cibs. Starting with version 0.7, you can choose the nib based application template with capp:
 
-# $ cd /path/to/Cappuccino/Tools/NibApp
-# Copy or symlink the Cappuccino Frameworks to this directory
+# $ capp -t NibApplication MyApp
+# $ cd MyApp/Resources/
+# Edit MainMenu.xib in Interface Builder
 # $ nib2cib MainMenu.xib
-# Open /path/to/Cappuccino/Tools/NibApp/index.html in your favorite browser.  
+# Test in browser
 
-Note: currently this only works on Mac OS X since it uses ibtool.  For an example of how to use it, try out NibApp:
+Note: currently this only works on Mac OS X since it uses ibtool.
 
 h1. Limitations
 
-nib2cib is still very early in development.  The NibApp gives you a pretty good idea of how far along we are because it basically uses the full functionality of nib2cib.  Cib's are also not yet fully implemented in Cappuccino, so NibApp has to manually open the cib file.  The following Cocoa classes are somewhat supported:
+In Cappuccino 0.7 nib2cib is relatively far along. The following Cocoa classes are somewhat supported:
 
 * NSArray.j
 * NSButton.j
