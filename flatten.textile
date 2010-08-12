@@ -22,5 +22,7 @@ Combine a Cappuccino application into a single JavaScript file.
 * @-f --force@: Force overwriting OUTPUT_PROJECT if it exists
 * @--index INDEX@: The root HTML file to modify (default: index.html)
 * @-s --split NUMBER@: Split into multiple files
+* @-c --compressor COMPRESSOR@: Select a compressor to use (closure-compiler, yuicompressor, shrinksafe), or "none" (default: shrinksafe)
+* @--manifest@: Generate HTML5 cache manifest.
 * @-v --verbose@: Verbose logging
 * @-h --help@: displays usage information (final option)
