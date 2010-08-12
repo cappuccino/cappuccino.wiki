@@ -1,0 +1,5 @@
+If you'd like to contribute to the Cappuccino project, or simply want to keep up with the latest and greatest additions, here are some instructions for building it on your own.
+
+h4. Requirements
+
+* Ant 1.7.0:"http://ant.apache.org/"
