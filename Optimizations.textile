@@ -2,7 +2,7 @@ Let's list all the ways we can optimize the end user's experience.
 
 h2. Enable gzip via Apache 2
 
-<pre><code>This is a HUGE saver. It'll reduce the core download from 1.3MB to 65KB.</code></pre>
+This is a HUGE saver. It'll reduce the core download from 1.3MB to 65KB.
 
 1. In httpd.conf, uncomment this line:
 
