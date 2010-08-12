@@ -16,7 +16,7 @@ Since we're rebuilding Cappuccino's Build Tools, the following instructions may 
 # $ cd /path/to/Cappuccino
 # $ ant clean release
 # $ cd $STEAM_BUILD/Cappuccino/Tools
-# $ sudo ./install-tools (install newly built tools that had dependencies on the first set of Tools)
+# $ sudo sh ./install-tools (install newly built tools that had dependencies on the first set of Tools)
 
 h1. Using nib2cib
 
