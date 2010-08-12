@@ -23,7 +23,7 @@ If you look inside the frameworks (and apps) you'll notice it is quite a differe
 * browser.platform
 * Resources
 
-This is because Objective-J now supports shipping entirely separate code for different platforms. Currently we are using "browser" for code that requires browser features, "rhino" for code the runs entirely on the command line and expects facilities that Rhino allows, and "objj" for completely cross-platform code. We will be expanding on this a lot in the coming weeks for improved iPhone support, etc.
+This is because Objective-J now supports shipping entirely separate code for different platforms. Currently we are using "browser" for code that requires browser features, "rhino" for code the runs entirely on the command line and expects facilities that Rhino allows, and "objj" for completely cross-platform code. We will be expanding on this a lot in the coming weeks for improved iPhone support, etc. In general this should affect user code very much at all. In theory only "low level" frameworks will needs this, such as AppKit, which will probably be implemented quite differently internally depending on whether it runs in the command line (no graphics), desktop browser(DOM), iPhone (DOM + special additions), or desktop (desktop graphics).
 
 h2. The build system
 
