@@ -20,3 +20,5 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Cappuccino X Tornado":http://github.com/eliasklughammer/Cappuccino-X-Tornado
 * "Cappuccino Twitter Client":http://github.com/justinfreitag/Cappuccino-Twitter-Client
 * "OS X Address Book Clone":http://capp-resource-example.heroku.com ("Source":http://github.com/sant0sk1/CappResourceExample)
+
+See also  " http://cloudomatic.com/tag/cappuccino/":http://cloudomatic.com/tag/cappuccino/
