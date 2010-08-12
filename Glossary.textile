@@ -1,5 +1,5 @@
 * "*Jake*":http://github.com/280north/jake - a port of the "Rake":http://rake.rubyforge.org/ (or Make) build tool in JavaScript. Runs on Narwhal.
 * "*Narwhal*":http://narwhaljs.org/ - module system and standard library for JavaScript on the server. Used for Cappuccino's build and command line tools
-* [objj] - command line Objective-J interpreter, currently uses Narwhal.
-* [objjc] - command line compiler for Objective-J. Not usually invoked directly but rather through the other build tools like "Jake".
+* [[objj]] - command line Objective-J interpreter, currently uses Narwhal.
+* [[objjc]] - command line compiler for Objective-J. Not usually invoked directly but rather through the other build tools like "Jake".
 * "*Rake*":http://rake.rubyforge.org/ - Ruby build tool similar to Make build tool. The 0.7 build system was based on Rake, but has been replaced in 0.8 by an entirely JavaScript build system using "Jake".
