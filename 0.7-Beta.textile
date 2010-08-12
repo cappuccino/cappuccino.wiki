@@ -2,7 +2,7 @@ h2. Why a separate beta?
 
 We have finally completed the merge with the master branch and you can get 0.7 by cloning the 0.7b branch. The reason we didn't push it into master yet is twofold.  This is going to be a huge release and includes many more changes than we usually ship, even in a 0.x release. More so than ever before there is a chance that your application will change with this release.  The most obvious place where this will be the case is with your UI, since 0.7 includes the new Aristo theme.  Additionally, this code base is still not complete and there are a number of remaining issues.  This branch is meant to give you the ability to start trying out your existing projects so that you can report bugs in 0.7, as well as provide feedback on the new APIs before we push it into master.
 
-h2. Improved Platform Support
+h2. Improved platform support
 
 If you look inside the frameworks (and apps) you'll notice it is quite a different setup than 0.6 and looks something like this:
 
@@ -13,7 +13,7 @@ If you look inside the frameworks (and apps) you'll notice it is quite a differe
 
 This is because Objective-J now supports shipping entirely separate code for different platforms. Currently we are using "browser" for code that requires browser features, "rhino" for code the runs entirely on the command line and expects facilities that Rhino allows, and "objj" for completely cross-platform code. We will be expanding on this a lot in the coming weeks for improved iPhone support, etc.
 
-h2. The Build System
+h2. The build system
 
 We have completely rewritten the build system for 0.7. We no longer use steam and ant, and have instead opted for using "Rake":http://rake.rubyforge.org/:Rake (Ruby's build tool). There are several reasons for this, and they're easier to just list:
 
