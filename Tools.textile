@@ -19,7 +19,8 @@ Support for other editors is available as well
 
 * "TextMate":http://macromates.com/
 ** "Cappuccino.tmbundle":http://github.com/malkomalko/Cappuccino.tmbundle
-* "Xcode"
+* Xcode
 ** "Using Xcode to develop in Cappuccino":http://cappuccino.org/discuss/2008/10/01/using-xcode-to-develop-in-cappuccino/
+* [[SciTE]]
 
 Note that while TextMate, Coda, and SubEthaEdit now have built-in support for Objective-J, you should probably keep up to date with the version on our download page to not miss out on any updates.
