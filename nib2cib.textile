@@ -2,11 +2,17 @@ nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to 
 
 h1. Building and Installing nib2cib
 
-# $ cd /path/to/Cappuccino
+Since we're rebuilding Cappuccino's Tools, you may encounter some errors while doing the following, but this is OK and expected:
+
+# $ cd /path/to/Cappuccino/Tools
 # $ git pull (make sure you have the latest source)
-# $ ant release 
+# $ ant release
 # $ cd $STEAM_BUILD/Cappuccino/Tools
 # $ sudo ./install-tools (install newly built tools)
+# $ cd /path/to/Cappuccino
+# $ ant clean release
+# $ cd $STEAM_BUILD/Cappuccino/Tools
+# $ sudo ./install-tools (install newly built tools that had dependencies on the first set of Tools)
 
 You should now be able to use nib2cib from the command line.  Note, currently this only works on Mac OS X since it uses ibtool.  For an example of how to use it, try out NibApp:
 
