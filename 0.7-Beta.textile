@@ -29,7 +29,7 @@ $you: PATH=/path/to/build/Release/env/bin:$PATH
 
 h2. capp
 
-Since we've removed steam, we now have a new tool for creating Cappuccino projects: *capp*.  Capp functions in very much the same way as _steam create_ used to and you can read a full description of it "here":capp. The most important difference with steam is the support for templates, allowing you specify what kind of Cappuccino project you'd like to make with the -t flag.
+Since we've removed steam, we now have a new tool for creating Cappuccino projects: _capp_.  _Capp_ functions in very much the same way as _steam create_ used to and you can read a full description of it "here":capp. The most important difference with _steam_ is _capp_'s support for templates, allowing you specify what kind of Cappuccino project you'd like to make with the -t flag.
 
 h2. Improved nib2cib
 
