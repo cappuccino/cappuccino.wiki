@@ -4,21 +4,6 @@ _capp_ is a simple project creation tool for Cappuccino applications.  When crea
 
 h2. Usage
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 h4. gen PATH [options]
 
 This will create a new Cappuccino project at <i>PATH</i>
@@ -31,3 +16,12 @@ h5. Options
 ** ThemeDescriptor - A special project for creating custom Cappuccino themes.
 ** NibApplication - An empty application much like that one created in Application, but with the UI in .xib that can be converted to a cib with [[nib2cib]]
 * *-f, --frameworks* Just create the frameworks folder and don't continue to making an actual project. You can use this with the _-l_ flag to just create a set of symbolic links to the built frameworks from source.
+
+h4. config key value
+
+This will configure capp with your information.
+
+h5. Options
+
+* *--get name* Shows the value of a key
+* *-l, --list* Lists all the current keys
