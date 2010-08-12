@@ -1,8 +1,7 @@
 * "Exception in thread "main" java.lang.NullPointerException"
 ** You are likely running OpenJDK instead of Sun's Java JDK (confirm by running "java -version"). OpenJDK includes an incompatible version of Rhino. Remove it, or switch to the official Sun version of Java.
 ** You may have another version of Rhino ("js.jar") installed somewhere (possibly in /Library/Java/Extensions/ or ~/Library/Java/Extensions/ on OS X). Run the following in the Rhino shell ("java org.mozilla.javascript.tools.debugger.Main") to find out where:
-
-    org.mozilla.javascript.Context.getCurrentContext()["class"].getClassLoader().getResource("org/mozilla/javascript/Context.class")
+<code><pre>org.mozilla.javascript.Context.getCurrentContext()["class"].getClassLoader().getResource("org/mozilla/javascript/Context.class")</pre></code>
 
 * "SyntaxError: *** Could not find definition for class "CPCib""
 ** Remove any previously installed versions of the "objective-j" and "cappuccino" packages in Narwhal's "packages" directory.
