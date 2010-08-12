@@ -4,6 +4,9 @@
 <code>org.mozilla.javascript.Context.getCurrentContext()["class"].
     getClassLoader().getResource("org/mozilla/javascript/Context.class")</code>
 
+* "/usr/bin/env: narwhal: No such file or directory"
+** You may be running gcj Java instead of Sun's Java JDK (confirm by running "java -version". gjc does not support reading of environment variables, which is required for the Cappuccino build process.
+
 * "SyntaxError: *** Could not find definition for class "CPCib""
 ** Remove any previously installed versions of the "objective-j" and "cappuccino" packages in Narwhal's "packages" directory.
 
