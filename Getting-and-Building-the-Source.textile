@@ -8,6 +8,8 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 * "Ant 1.7.0":http://ant.apache.org/ is used for building Cappuccino.  There is a good chance that you already have Ant on your system, but it may not be version 1.7.0.  To check, simply type the following into your command line:
 
+
+
  $ ant -version
 
 You should get something like the following:
