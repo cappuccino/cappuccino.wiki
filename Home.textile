@@ -19,3 +19,7 @@ Tips for optimizing Cappuccino applications.
 h3. [[Current Projects]]
 
 Links and descriptions of your current Cappuccino applications.
+
+h3. [[Component Development]]
+
+Info about creating cappuccino components.
