@@ -32,7 +32,7 @@ Before you can build Cappuccino you will need to set up one environment variable
 
  $ export CAPP_BUILD="/path/to/wherever/you/want/build/products/to/go"
 
-Now you will want to build Cappuccino with the "bootstrap" command, which will make sure all your tools are up to date.  Unfortunately ant does not handle "sudo" well, so we first have to do a random sudo command:
+Now you will want to install the tools and build Cappuccino. Simply perform the following:
 
  $ cd path/to/cappuccino
  $ rake install
