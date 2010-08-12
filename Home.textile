@@ -4,7 +4,7 @@ h4. Getting Started
 
 * If you're new to Objective-J and Cappuccino, you might want to start by downloading the "Cappuccino Starter Kit":http://cappuccino.org/download and reading through a few of the "tutorials and demos":http://cappuccino.org/learn on the main site. All the demos are "hosted on github":http://github.com/280north/cappuccino-demos as well.
 * There's also a set of [[Tools]] you can "download":http://cappuccino.org/download that can help you develop, debug, and deploy.
-* Cappuccino apps are essentially the front of a whole system.  To communicate with the server side scripts and databases, it will have to do these ([[Client-server Communications]]).
+* Cappuccino apps are essentially the front of a whole system.  To communicate with the server side scripts and databases, it will have to do these [[Client-server Communications]].
 
 h4. Contributing
 
