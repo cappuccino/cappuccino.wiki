@@ -13,4 +13,4 @@ Filing bugs is the most important part of contributing to Cappuccino.  It provid
 * Provide clear and concise reproduction steps.  The easier it is for us to reproduce the bug, the likelier it will get fixed.
 * Better yet, provide a *test case* as an attachment, or a *URL* to a place where the bug happens.  If the bug includes a test case, it is very likely that it will get fixed quickly.
 * Provide appropriate *tags* in the bug to make it easy for us and others to search for it later.
-* If you are currently working on a fix, let us know in the comments so other don't waste resources fixing it or so that we can help you out.
+* If you are currently working on a fix, let us know in the comments so others don't waste resources fixing it or so that we can help you out.
