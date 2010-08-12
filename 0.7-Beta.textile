@@ -1,6 +1,6 @@
 h2. Improved Platform Support
 
-This is still a work in progress, but if you look inside the frameworks (and apps) you'll notice some new folders that looks something like "[PLATFORM_NAME].platform". Objective-J now supports shipping entirely separate code for different platforms. Currently we are using "browser" (for DOM, etc), "rhino" (for command line), and "objj" for completely cross-platform code. We will be expanding on this largely in the coming weeks for improved iPhone support, etc.
+If you look inside the frameworks (and apps) you'll notice that some new folders have replaced the compressed code. These look something like "PLATFORM_NAME.platform". This is because Objective-J now supports shipping entirely separate code for different platforms. Currently we are using "browser" for code that requires browser features, "rhino" for code the runs entirely on the command line and expects facilities that Rhino allows, and "objj" for completely cross-platform code. We will be expanding on this a lot in the coming weeks for improved iPhone support, etc.
 
 h2. The Build System
 
