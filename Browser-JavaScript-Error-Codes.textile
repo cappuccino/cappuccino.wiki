@@ -9,6 +9,10 @@ What it means: you are setting a DOM property to undefined.
 What you probably did: Perhaps you forgot to initialize a variable (in init?), thus doing "property = uninitialized-var" is throwing this.
 
 
+
+
+
+
 h1. Firefox
 
 h2. An invalid string or code was specified" code: "12
