@@ -1,4 +1,4 @@
-h2. (#big-red) WARNING: steam is deprecated in 0.7 Beta and up. Functionality has been replaced with Rake and [[capp]]
+h2. (#big-red). WARNING: steam is deprecated in 0.7 Beta and up. Functionality has been replaced with Rake and [[capp]]
 
 h2. Description
 
