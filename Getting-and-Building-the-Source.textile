@@ -8,7 +8,7 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 * "Rake 0.8.4":http://rake.rubyforge.org/ is used for building Cappuccino.  There is a good chance that you already have Rake on your system, but it may not be version 0.8.4.  To check, simply type the following into your command line:
 
- $ rake --version
+@ $ rake --version@
 
 You should get something like the following:
 
@@ -35,6 +35,7 @@ Before you can build Cappuccino you will need to set up one environment variable
 Now you will want to install the tools and build Cappuccino. Simply perform the following:
 
  $ cd path/to/cappuccino
+
  $ rake install
 
 This may take a little while, since it is not only building Cappuccino itself, but all the [[Tools]] as well, and installing them incrementally.  Once it is completed though, you should have all the latest tools installed as well as a freshly built copy of Cappuccino.
@@ -42,6 +43,7 @@ This may take a little while, since it is not only building Cappuccino itself, b
 Following this initial build, when you make changes you will want to build using either the "release" or "debug" commands:
 
  $ rake release
+
  $ rake debug
 
 If you want to reinstall these though, you will have to once again run the "install" command. This is often not necessary since you can link your projects to the built version of the frameworks with the following command:
