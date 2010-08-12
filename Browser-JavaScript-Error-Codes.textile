@@ -1,6 +1,6 @@
-h1. Safari
+h2. Safari
 
-h2. INDEX_SIZE_ERR: DOM Exception 1
+h3. INDEX_SIZE_ERR: DOM Exception 1
 Safari: INDEX_SIZE_ERR: DOM Exception 1
 Firefox: An invalid string or code was specified" code: "12
 
@@ -8,9 +8,9 @@ What it means: you are setting a DOM property to undefined.
 What you probably did: Perhaps you forgot to initialize a variable (in init?), thus doing "property = uninitialized-var" is throwing this.
 
 
-h1 Firefox
+h2.Firefox
 
-h2 An invalid string or code was specified" code: "12
+h3.An invalid string or code was specified" code: "12
 Safari: INDEX_SIZE_ERR: DOM Exception 1
 Firefox: An invalid string or code was specified" code: "12
 
