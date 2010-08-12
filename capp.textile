@@ -8,7 +8,7 @@ h2. Usage
 
 This will create a new Cappuccino project at <i>/path/to/your/app</i>
 
-h4.Options
+h4. Options
 
 * *-l* By default, a set of the latest Cappuccino frameworks are installed with your project.  Specifying the _-l_ flag will instead create a set of symbolic links to your own built frameworks from source.
 * *-t, --template* Specify what project template to use. By default the _Application_ template is chosen. Currently the following templates exist:
