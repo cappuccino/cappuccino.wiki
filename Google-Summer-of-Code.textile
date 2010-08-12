@@ -3,5 +3,5 @@
 h3. Project Ideas
 
 * Accessibility
-* CalendarView and Event Management [lsinger]
-** should facilitate writing of a calendar app like iCal, Google Calendar, etc.
+* Core Data style framework (research integration possibility with Atlas?)
+* Replace the tokenizer regex with a better one (ANTLR, hand-made?)
