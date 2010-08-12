@@ -2,7 +2,7 @@
 
 h3. Project Ideas
 
-* Accessibility
+* [[Accessibility]] - What keystrokes get to which pieces of code?
 * Core Data style framework (research integration possibility with Atlas?)
 * Replace the Objective-J tokenizer regex with a better one (ANTLR, hand-made?)
 * AppKit Canvas based renderer (as alternative to the DOM renderer, think "Bespin":http://labs.mozilla.com/projects/bespin/)
