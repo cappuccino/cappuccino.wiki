@@ -7,3 +7,4 @@
 * "CPPropertyAnimation":http://gist.github.com/151545
 * "CPLightbox":http://gist.github.com/120813
 * "CPLocalizedString":http://gist.github.com/152167
+* "CPTooltip":http://gist.github.com/180177
