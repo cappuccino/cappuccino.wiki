@@ -10,3 +10,5 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
 * "CP2JavaWS bridge demos":http://cp2javaws.appspot.com/
 * "TimeTable":http://timetableapp.com/
+* "Movie Notes":http://peepcode.com/system/uploads/screenshots/MovieNotes-20090707-225620.png
+* "GradientApp":http://gradient.jpoz.net/
