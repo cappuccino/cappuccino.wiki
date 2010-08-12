@@ -5,6 +5,20 @@ _capp_ is a simple project creation tool for Cappuccino applications.  When crea
 h2. Usage
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 h4. gen PATH [options]
 
 This will create a new Cappuccino project at <i>PATH</i>
