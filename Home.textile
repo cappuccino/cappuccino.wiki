@@ -2,9 +2,9 @@
 
 h4. Getting Started
 
-* If you're new to Objective-J and Cappuccino, you might want to start by downloading the Cappuccino starter package and reading through a few of the tutorials on the main site.
-* If you're looking to install some of the more advanced [[Tools]], you can download those as well.
-* I
+* If you're new to Objective-J and Cappuccino, you might want to start by downloading the "Cappuccino Starter Kit":http://cappuccino.org/download and reading through a few of the "tutorials":http://cappuccino.org/download on the main site.
+* There's also a set of [[Tools]] you can "download":http://cappuccino.org/download that can help you develop, debug, and deploy.
+
 We're just getting setup here on Github, so bear with us as we figure things out.  In the meantime, start playing with the code, and reading the documentation, tutorials, and demo code at:
 
 http://cappuccino.org
