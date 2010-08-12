@@ -1,5 +1,4 @@
-
-h1.Safari
+h1. Safari
 
 h2 INDEX_SIZE_ERR: DOM Exception 1
 Safari: INDEX_SIZE_ERR: DOM Exception 1
