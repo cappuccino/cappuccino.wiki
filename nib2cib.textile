@@ -46,6 +46,7 @@ In Cappuccino 0.7.1 the following Cocoa classes and features are supported:
 * NSTabViewItem.j
 * NSTextField.j
 * NSView.j
+* NSViewController.j
 * NSWindowTemplate.j (Windows)
 * WebView.j
 
