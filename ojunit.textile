@@ -1,1 +1,7 @@
-test!
+"TAFT":http://rubyhoedown2008.confreaks.com/05-bryan-liles-lightning-talk-tatft-test-all-the-f-in-time.html!
+
+To use OJUnit with Cappuccino "you need its sources":http://github.com/280north/ojunit/tree/master.
+
+If you are using 0.7b you should check it out into Tools/ojunit. One way to do it is to use git submodules (however "Ross Boucher mentioned this being problematic when switching between branches":http://groups.google.com/group/objectivej/browse_thread/thread/51e90dda89a83639?hl=en  - "see Phillipe Lavalls sollution for a different way":http://www.nice-panorama.com/Programmation/cappuccino/Tutorial-objj-and-ojunit.html)
+
+What I did was run *rake submodules* to set them up and then in the root of the repo *git submodule add git://github.com/280north/ojunit.git Tools/ojunit* to check it out. Then afterwards you can update with *git submodule update*.
