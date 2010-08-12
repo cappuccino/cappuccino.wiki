@@ -1,14 +1,13 @@
 You can develop locally in FF3 by modifying the security permissions. You can do this by following these steps:
 
-1.- Type  _about:config_ into the Location Bar (address bar) and press Enter.<br>
-2.- Click the "I'll be carefull, I promise" button xD<br>
-3.- Change the <b>security.fileuri.strict_origin_policy</b>:<br>
+# Type  _about:config_ into the Location Bar (address bar) and press Enter
+# Click the "I'll be careful, I promise" button
+# Change the *security.fileuri.strict_origin_policy*:
 
-
-<b>True</b>
+*True*
 Local documents have access to other local documents in the same directory and in subdirectories, but not directory listings. (Default)
 
-<b>False</b>
+*False*
 Local documents have access to all other local documents, including directory listings.
 
 More information "here":http://kb.mozillazine.org/Security.fileuri.strict_origin_policy and "here":http://kb.mozillazine.org/Security.fileuri.origin_policy
