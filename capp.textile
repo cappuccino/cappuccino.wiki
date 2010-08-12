@@ -6,9 +6,9 @@ h2. Usage
 
 h4. capp <i>/path/to/your/app</i> [options]
 
-This will create a new Cappuccino project named <i>project_name</i>
+This will create a new Cappuccino project at <i>/path/to/your/app</i>
 
-* <i>project_name</i> is the name of the project or the full path to where you'd like it to be placed.
+* <i>/path/to/your/app</i> is the name of the project or the full path to where you'd like it to be placed.
 * By default, a set of the latest Cappuccino frameworks are installed with your project.  If you want to use the latest and greatest frameworks built from source however, you can use <i>-l</i> flag, which will link the project against your own built frameworks.
 
 h4. steam build [-f <i>project_file</i>]  [-t <i>target</i>]  [-c <i>configuration</i>]
