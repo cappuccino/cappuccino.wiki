@@ -14,12 +14,12 @@ This will create a new Cappuccino project at <i>PATH</i>
 
 h4. Options
 
-* *-l* By default, a set of the latest Cappuccino frameworks are installed with your project.  Specifying the _-l_ flag will instead create a set of symbolic links to your own built frameworks from source.
+* *-l* By default, a set of the latest Cappuccino frameworks are installed with your project.  Specifying the *-l* flag will instead create a set of symbolic links to your own built frameworks from source.
 * *-t, --template* Specify what project template to use. By default the _Application_ template is chosen. Currently the following templates exist:
 ** Application - An empty application with an application controller class.
 ** ThemeDescriptor - A special project for creating custom Cappuccino themes.
 ** NibApplication - An empty application much like that one created in Application, but with the UI in .xib that can be converted to a cib with [[nib2cib]]
-* *-f, --frameworks* Just create the frameworks folder and don't continue to making an actual project. You can use this with the _-l_ flag to just create a set of symbolic links to the built frameworks from source.
+* *-f, --frameworks* Just create the frameworks folder and don't continue to making an actual project. You can use this with the *-l* flag to just create a set of symbolic links to the built frameworks from source.
 
 h2. config name value
 
