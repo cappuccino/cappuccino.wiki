@@ -6,8 +6,10 @@ h2. Microsoft IIS7
 
 Apparently IIS (at least 7, maybe others), needs to have the mime type of file types it doesn't understand set to something for Cappuccino to work.  Specifically, you should set the following mime-type/etension pairs:
 
+<pre>
 <code>
 text/javascript for ".j"
 text/xml for ".plist" and 
 text/javascript for ".sj"
 </code>
+</pre>
