@@ -22,7 +22,9 @@ OJUnit tests can be run using the ojtest command installed by rake. At the top-l
 
 @$ ojtest Object1Test.j Object2Test.j@
 
-with the filenames of all your tests. Or, you can run all your tests using wildcards, like:
+with the filenames of all your tests. It is important that you are at your project's top-level directory, or Objective-J may not be able to location your files correctly.
+
+Or, you can run all your tests using wildcards, like:
 
 @$ ojtest Tests/*/*Test.j@
 
