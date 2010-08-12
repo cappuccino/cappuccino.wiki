@@ -7,7 +7,9 @@ At Cappuccino we use github's Fork Queue to take code from outside parties, so c
 
 You can then pull in changes and merge them with your own branch, say one called master, like this:
 
+ $ git checkout 280north/master
  $ git pull 280north master
+ $ git checkout master
  $ git merge 280north/master
 
 2. If there isn't already a ticket in the Lighthouse "bug tracker":http://cappuccino.lighthouseapp.com/dashboard, create one.  This will make the bug fixing/feature adding process more open, and guarantee that two people aren't unwittingly working on the same thing. File a bug and comment that you are currently working on it.  For more information on filing bugs, see [[Filing Bugs]].  This is important because every commit should be tied to a bug on lighthouse.
