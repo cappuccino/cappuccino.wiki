@@ -28,7 +28,7 @@ Getting the source is easy:
 
 h2. Building the Source
 
-Before you can build Cappuccino you will need to set up one environment variable: $STEAM_BUILD.  Normally, [[steam]] puts build products in their project directory, but Cappuccino expects all products to be in one place.  Put the following in your .bash_login or .profile or wherever you like to place your environment variables:
+Before you can build Cappuccino you will need to set up one environment variable: $CAPP_BUILD.  Normally, [[capp]] puts build products in their project directory, but Cappuccino expects all products to be in one place.  Put the following in your .bash_login or .profile or wherever you like to place your environment variables:
 
  $ export CAPP_BUILD="/path/to/wherever/you/want/build/products/to/go"
 
