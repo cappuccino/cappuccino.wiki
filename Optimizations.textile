@@ -26,6 +26,10 @@ h2. Code Minimizer
 
 Someone should test the existing solutions that are out there and report back.
 
+h2. Image sprites
+
+An idea to decrease the number of http requests: use image sprites. Maybe Cappuccino could use 1 single image for all framework images like the new/edit/open button and the window resize handler. See "the sprite that google code uses":http://code.google.com/images/sprites08132008.png for example
+
 h2. Test
 
 A good way to test downloading speeds with suggestions to speed up is to use "Yslow":http://developer.yahoo.com/yslow/
