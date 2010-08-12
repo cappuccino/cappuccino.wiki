@@ -42,6 +42,11 @@ Now you will want to build Cappuccino with the "bootstrap" command, which will m
 
 This may take a little while, since it is not only building Cappuccino itself, but all the [[Tools]] as well, and installing them incrementally.  Once it is completed though, you should have all the latest tools installed as well as a freshly built copy of Cappuccino.
 
+Following this initial bootstrap build, when you make changes you will want to build using either the "release" or "debug" commands:
+
+ $ ant release
+ $ ant debug
+
 h2. Trying it Out
 
 To see if everything worked, you can create a new Cappuccino test project linked to your built frameworks:
