@@ -2,7 +2,7 @@ Filing bugs is the most important part of contributing to Cappuccino.  It provid
 
 1. *Are you up to date?* Make sure your current checkout is up to date.  The bug may have already been fixed and there is no need to report it.
 
-2. *Bug or Feature?* Check the documentation to make sure the particular API you are having trouble with isn't meant to behave that way. There is a chance you simply misunderstood what a particular function is supposed to do and there is an alternative way to accomplish what your task.  If the behavior matches the documentation but you still feel it is incorrect, file a bug specify in the report that you believe the expected behavior is incorrect.
+2. *Bug or Feature?* Check the documentation to make sure the particular API you are having trouble with isn't meant to behave that way.   If the behavior matches the documentation but you still feel it is incorrect, file a bug and specify in the report that you believe the expected behavior is incorrect.
 
 3. *Known Bug?* Search "Lighthouse":http://cappuccino.lighthouseapp.com/ to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
 
