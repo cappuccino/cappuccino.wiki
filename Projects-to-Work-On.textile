@@ -2,6 +2,8 @@ There's plenty of work left to be done on Cappuccino.  We'll try to keep this li
 
 h2. Easy Projects
 
+  * Write README.
+
 h2. Medium Projects
 
 h2. Difficult Projects
