@@ -12,5 +12,12 @@ Filing bugs is the most important part of contributing to Cappuccino.  It provid
 * Is this bug a *Regression*?  If it is, let us know the last version that worked.  Regressions are top priority to be fixed.
 * Provide clear and concise reproduction steps.  The easier it is for us to reproduce the bug, the likelier it will get fixed.
 * Better yet, provide a *test case* as an attachment, or a *URL* to a place where the bug happens.  If the bug includes a test case, it is very likely that it will get fixed quickly.
-* Provide appropriate *tags* in the bug to make it easy for us and others to search for it later.
-* If you are currently working on a fix, let us know in the comments so others don't waste resources fixing it or so that we can help you out.
+* Provide appropriate *tags* in the bug to make it easy for us and others to search for it later. Some special "action" tags have been defined to help determine the next action needed in order to close the ticket :
+** *Test Case Needed* (@needtest) : A test case is needed so the bug can be reproduced and someone can begin to work on it.
+** *Answer Needed* (@needanswer) : An answer is needed to help determine the next step to close this ticket.
+** *To Acknowledge* (@to-acknowledge) : Tickets with test cases or clear explanation. A second person should acknowledge that this tickets needs some work (because sometimes, it’s a feature, not a bug).
+** *Acknowledged* (@acknowledged) : Tickets that are ready to be worked on.
+** *Being worked on* (@working-on) : Someone is already working on this ticket.
+** *To Review* (@to-review) : Tickets with a proposed solution. Those tickets may be solved or closed after a review
+** *New features* (@new-features) : New features that need to be implemented. The specifications should be made clear enough, so that someone can start working on it.
+* If you are currently working on a fix, let us know in the comments and tag the ticket as @working-on so others don't waste resources fixing it or so that we can help you out.
