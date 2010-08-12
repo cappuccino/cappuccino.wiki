@@ -3,6 +3,7 @@ These are to supplement "Checking Out The Cappuccino Source Code":checkout
 
 
 h1. Mac OS X 10.4
+
 While 10.4 ships with Apache Ant, a newer version (at least 1.7.0) of Ant is required.
 
 One of the easiest ways to install a newer version is through "MacPorts":macports. Follow "the instructions to install MacPorts":mpinstall if you don't already have it installed.
