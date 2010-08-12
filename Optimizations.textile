@@ -1,0 +1,18 @@
+Let's list all the ways we can optimize the end user's experience.
+
+h2. Code Minimizer
+Someone should test the existing solutions that are out there and report back.
+
+h2. Enable gzip via Apache 2
+This is a HUGE saver. It'll reduce the core download from 1.3MB to 65KB.
+
+1. In httpd.conf, uncomment this line:
+LoadModule deflate_module libexec/apache2/mod_deflate.so
+
+2. In httpd.conf, add this line at the end of the file:
+AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript
+
+3. In mime.types, add j and sj to this line:
+application/javascript js j sj
+
+4. Save both files and restart apache.
