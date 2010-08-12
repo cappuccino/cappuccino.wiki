@@ -1,6 +1,6 @@
 nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to Cappuccino's cibs.  It is still very much a work in progress.
 
-h1. To use nib2cib:
+h1. Building and Installing nib2cib:
 
 # $ cd /path/to/Cappuccino
 # $ git pull (make sure you have the latest source)
@@ -14,3 +14,14 @@ You should now be able to use nib2cib from the command line.  Note, currently th
 # $ nib2cib HelloWorld.xib
 
 There should now be a file called MainMenu.cib in the NibApp directory.  Open /path/to/Cappuccino/Tools/NibApp/index.html in your favorite browser.  
+
+h1. Limitations
+
+nib2cib is still very early in development.  The NibApp gives you a pretty good idea of how far along we are because it basically uses the full functionality of nib2cib.  Cib's are also not yet fully implemented in Cappuccino, so NibApp has to manually open the cib file.  The following Cocoa classes are somewhat supported:
+
+* NSButton
+* NSControl
+* NSSlider
+* NSFont
+* NSView (and NSCustomView)
+* NSResponder
