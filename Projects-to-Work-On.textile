@@ -4,7 +4,7 @@ h2. Easy Projects
 
 h3. Documentation
 
-Documentation is of the highest priority right now.  Any help documenting classes would be incredibly helpful.  Visit  "http://cappuccino.web44.net/":http://cappuccino.web44.net/ for a Cappuccino Application containing the documentation.  Written by devon.
+Documentation is of the highest priority right now.  Any help documenting classes would be incredibly helpful.
 
 h3. Editor Modules
 
