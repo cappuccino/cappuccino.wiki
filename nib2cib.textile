@@ -44,7 +44,8 @@ So, for each NS-CP pair, we accomplish the conversion in the following way (we'l
 
 - (id)NS_initWithCoder:(CPCoder)aCoder
 {
-    return [self _initWithName:[aCoder decodeObjectForKey:@"NSName"] size:[aCoder decodeDoubleForKey:@"NSSize"] bold:NO];
+    return [self _initWithName:[aCoder decodeObjectForKey:@"NSName"] 
+                                       size:[aCoder decodeDoubleForKey:@"NSSize"] bold:NO];
 }
 
 @end
