@@ -1,4 +1,4 @@
-Let's list all the ways we can optimize the end user's experience.
+Let's list all the ways we can optimize the end user's experience. Gzipping is the most effective.
 Also, note these [[Server Side Issues]].
 
 h2. Enable gzip via Apache 2
@@ -15,7 +15,7 @@ This is a HUGE saver. It'll reduce the core download from 1.3MB to 65KB.
 
 3. In mime.types, add j and sj to this line:
 
-<pre><code> application/javascript js j sj </code></pre>
+<pre><code>application/javascript js j sj </code></pre>
 
 4. Save both files and restart apache.
 
@@ -25,7 +25,27 @@ More information about this method can be found "here":http://everything2.com/e2
 
 h2. Code Minimizer
 
-Someone should test the existing solutions that are out there and report back.
+objjc now minifies via the ShrinkSafe minifier. Specify the "-O" (as in "optimize") flag when calling objjc or in the steam file (see Foundation.steam as an example). In Cappuccino, the AppKit and Foundation frameworks are minified during the "release" build, but not the "debug" build.
+
+h2. Caching
+
+Caching static resources (code and images) will decrease load time for repeat visitors. The following Apache directives will set the expirations headers to be far in the future:
+
+<pre><code>
+    <FilesMatch "\.(j|sj|js|png|jpg)$">    
+        Header set Expires "Thu, 15 Apr 2010 20:00:00 GMT"
+    </FilesMatch>
+</code></pre>
+
+Be careful, since when your code changes clients who have already cached the application will not get the new changes. One method of "cache busting" is to place the entire application in a different subdirectory each time, such as myapp.com/version1234/
+
+To keep the same URL, you can copy the index.html file back to the parent directory (myapp.com/version1234/index.html to myapp.com/index.html) and add a <base> tag with with the subdirectory as the href: 
+
+<pre><code>
+    <base href="version1234/">
+</code></pre>
+
+The "bake" deployment tool will do this automatically for you, using the current Unix timestamp.
 
 h2. Image sprites
 
