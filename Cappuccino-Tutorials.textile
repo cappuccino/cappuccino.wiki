@@ -1,4 +1,3 @@
-
 * 
-* [http://www.nice-panorama.com/Programmation/cappuccino/] - A good set of short topics to quickly teach you the various technologies in Cappuccino
+* :http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
 * http://cappuccinocasts.com/ - Cappuccino Screencasts, everything from nib2cib to Rails integration.
