@@ -8,4 +8,4 @@
 * "CPLightbox":http://gist.github.com/120813
 * "CPLocalizedString":http://gist.github.com/152167
 * "CPTooltip":http://gist.github.com/180177
-*”DatePicker”:http://github.com/Me1000/Cappuccino-datepicker/tree/master 
+*"DatePicker":http://github.com/Me1000/Cappuccino-datepicker/tree/master 
