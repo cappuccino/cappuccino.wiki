@@ -1,4 +1,4 @@
-nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to Cappuccino's cibs.  It is still very much a work in progress but is now relatively far along, and is an excellent foundation for starting to fully support nib-style development on Cappuccino. A list of supported classes and features can be found below under "Support"
+nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to Cappuccino's cibs.  It is still a work in progress but is now relatively far along, and is an excellent foundation for starting to fully support nib-style development on Cappuccino. A list of supported classes and features can be found below under "Support"
 
 h1. Building and Installing nib2cib
 
@@ -18,7 +18,7 @@ Note: currently this only works on Mac OS X since it uses ibtool.
 
 h1. Support
 
-In Cappuccino 0.7 following Cocoa classes and features are supported:
+In Cappuccino 0.7.1 the following Cocoa classes and features are supported:
 
 * NSArray.j
 * NSButton.j
