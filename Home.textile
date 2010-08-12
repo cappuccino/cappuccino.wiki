@@ -11,3 +11,11 @@ Projects we think need some love.  Hopefully something for all skill levels.
 h3. [[Patterns]]
 
 Cookbook area for collecting patterns that are useful in writing cappuccino applications.
+
+h3. [[Optimizations]]
+
+Tips for optimizing Cappuccino applications.
+
+h3. [[Current Projects]]
+
+Links and descriptions of your current Cappuccino applications.
