@@ -1,6 +1,6 @@
 Objective-J and Cappuccino have a number of tools that can help you develop, debug, and deploy.  You can get these tools by either building them from source, or by just downloading the "http://cappuccino.org/download" latest stable releases.  Below are some brief descriptions and links to more detailed documentation:
 
-* [[nib2cib]] is an experimental tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's own cib format.
+* <b>[[nib2cib]]</b> is an experimental tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's own cib format.
 * [[objj]] lets you run Objective-J right on the command line, either interactively or loaded from a file.
 * [[steam]] allows you to create Cappuccino projects, and then build and optimize them for better performance.
 * [[bake]] and [[press]] make the process of compressing your code and deploying easy.
