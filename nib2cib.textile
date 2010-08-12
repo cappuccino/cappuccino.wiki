@@ -36,15 +36,13 @@ nib2cib is still very early in development.  The NibApp gives you a pretty good 
 
 * NSButton
 * NSControl
-* NSSlider
 * NSFont
-* NSView (and NSCustomView)
-* NSResponder
 * NSObject (and NSCustomObject)
+* NSResponder
+* NSSlider
 * NSSplitView
+* NSView (and NSCustomView)
 * NSWindow
-* targets and actions
-* outlets
 
 h1. How It Works
 
