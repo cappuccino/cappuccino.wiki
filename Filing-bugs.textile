@@ -2,12 +2,14 @@ Filing bugs is important.
 
 At Cappuccino we use "Lighthouse":http://cappuccino.lighthouseapp.com/ to manage our bugs.  Here are a few helpful tips for filing good bugs:
 
-# Make sure your current checkout is up to date.  The bug may have already been fixed and there is no need to report it.
-# Search "Lighthouse":http://cappuccino.lighthouseapp.com/ to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
-# If you've gotten this far, that means you have a real bug.  Feel free to file it by click on "New Ticket".
-** Provide a brief description of the bug or feature that is missing.
-** Tell us what platform you experienced this bug on.  OS and Browser, such as *Mac OS X 10.5.6 Safari 3.5.2 (5525.27.1)*
-** Is this bug a *Regression*?  If it is, let us know the last version it worked on.  Regressions are top priority to be fixed.
+1. Make sure your current checkout is up to date.  The bug may have already been fixed and there is no need to report it.
+
+2. Search "Lighthouse":http://cappuccino.lighthouseapp.com/ to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
+
+3. If you've gotten this far, that means you have a real bug.  Feel free to file it by click on "New Ticket".
+* Provide a brief description of the bug or feature that is missing.
+* Tell us what platform you experienced this bug on.  OS and Browser, such as *Mac OS X 10.5.6 Safari 3.5.2 (5525.27.1)*
+* Is this bug a *Regression*?  If it is, let us know the last version it worked on.  Regressions are top priority to be fixed.
 ** Provide clear and concise reproduction steps.  The easier it is for us to reproduce the bug, the likelier it will get fixed.
 ** Better yet, provide a *test case* as an attachment, or a *URL* to a place where the bug happens.  If the bug includes a test case, it is very likely that it will get fixed quickly.
 ** Provide appropriate *tags* in the bug to make it easy for us and others to search for it later.
