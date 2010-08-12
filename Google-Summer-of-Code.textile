@@ -1,0 +1,5 @@
+"Google Summer of Code":http://code.google.com/soc/
+
+h3. Project Ideas
+
+* Accessibility
