@@ -33,7 +33,6 @@ nib2cib is still very early in development.  The NibApp gives you a pretty good 
 * NSImageView.j
 * NSMenu.j
 * NSMenuItem.j
-* NSNibConnector.j
 * NSPopUpButton.j
 * NSResponder.j
 * NSScroller.j
@@ -48,6 +47,10 @@ nib2cib is still very early in development.  The NibApp gives you a pretty good 
 * NSWindowTemplate.j (Windows)
 * WebView.j
 
+Additionally, these features work:
+
+* Target/Actions
+* Outlets
 
 h1. How It Works
 
