@@ -1,3 +1,5 @@
+p(#big-red) WARNING: steam is deprecated in 0.7 Beta and up. Functionality has been replaced with Rake and [[capp]]
+
 h2. Description
 
 Steam is a simple project manager for Cappuccino applications.  It provides you with the ability to create new Cappuccino projects and later "build" them into more optimized formats.  Objective-J and Cappuccino applications don't need to use steam or any other build tools at any point, but you may want to try them out to give your applications some extra optimizations.  For more information, make sure to check out "Tom's blog post":http://cappuccino.org/discuss/2008/10/14/objjc-and-steam/.
