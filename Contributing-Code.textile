@@ -1,0 +1,7 @@
+At Cappuccino we use github's Fork Queue to take code from outside parties, so contributing code is fairly simple.
+
+#You'll want to start by forking the main Cappuccino branch and creating your own copy.  To do this, just click the "fork" button at our "main page":http://github.com/280north/cappuccino/tree/master.  You only need to do this once, but you will occasionally have to merge your branch with the ours with the following command:
+
+$ git merge master
+
+# 
