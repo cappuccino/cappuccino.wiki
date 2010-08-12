@@ -1,5 +1,3 @@
-h1 A Collection of Server Side Knowledge
-
 Since there are so many different server options, and we expect to work on all of them, it will be useful to collect any gotcha's we come across here.
 
 h2. Microsoft IIS7
