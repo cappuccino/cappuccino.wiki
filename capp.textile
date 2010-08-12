@@ -29,3 +29,20 @@ h4. Options
 
 * *--get name* Shows the value of a key
 * *-l, --list* Lists all the current keys
+
+h4. Possible keys
+
+* user.name 
+* user.email 
+* organization.name (such as "280 North, Inc.") 
+* organization.url (such as "http://cappuccino.org") 
+* organization.email (such as "feedb...@280north.com") 
+* organization.identifier this is the reverse domain identifier
+
+h4. Examples
+
+@capp config user.name "Francisco Tolmasky"@
+Now all my new projects will say "Created by Francisco Tolmasky". 
+
+@capp config organization.identifier "com.280n"@ 
+So if I create the project "MyGreatApp",  its identifier becomes "com.280n.MyGreatApp".
