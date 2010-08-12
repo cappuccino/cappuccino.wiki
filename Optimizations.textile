@@ -25,7 +25,7 @@ More information about this method can be found "here":http://everything2.com/e2
 
 h3. gzip With Shared Hosting
 
-If  you're unfortunate enough to be using shared hosting like GoDaddy.com's basic hosting, you may not have access to the apache configuration file. You can still use gzip, however. You need to manually zip all your files beforehand and have the zipped files side-by-side in the same directories as the unzipped, with an added .gz extension. Then create a .htaccess file in the base directory of your app on the server with the following contents:
+If  you're using shared hosting like GoDaddy.com's basic hosting, you may not have access to the apache configuration file. You can still use gzip, however. You need to manually zip all your files beforehand and have the zipped files side-by-side in the same directories as the unzipped, with an added .gz extension. Then create a .htaccess file in the base directory of your app on the server with the following contents:
 <pre><code>
     rewriteengine on
     rewritebase /ver2beta
