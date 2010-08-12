@@ -1,0 +1,7 @@
+There's plenty of work left to be done on Cappuccino.  We'll try to keep this list of projects up to date. This is a great starting off point if you're looking to get involved with the project.
+
+h2. Easy Projects
+
+h2. Medium Projects
+
+h2. Difficult Projects
