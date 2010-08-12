@@ -1,6 +1,6 @@
 h1. Overview
 
-Collection of patterns/approaches/recipies for Cappuccino.
+Collection of patterns/approaches/recipes for Cappuccino.
 
 In many cases you can find what you want by looking through cocoadev.com. Cappuccino "CP" classes will tend to be very similar to Cocoa "NS" classes.
 
