@@ -65,10 +65,12 @@ As you can see here, we decode the NS keys and use them to construct a CP versio
 We've now successfully accomplished half the task: Unarchiving the NS archive.  When NSFont is reached in a nib, it will call initWithCoder, which in turn will call NS_initWithCoder, creating an Objective-J NSFont.
 
 3. Tell the archiver to use a replacement class.  This last step is easy, all we do is tell the CPKeyedArchiver being used to create the cib file to archive ourselves as a CPFont, despite being an NSFont:
-
+<pre>
+<code>
 - (Class)classForKeyedArchiver
 {
     return [CPFont class];
 }
-
+</code>
+</pre>
 Since the Objective-J version of NSFont inherits from CPFont, CPKeyedArchiver will have no trouble doing this (it will just use CPFont's encodeWithCoder:).
