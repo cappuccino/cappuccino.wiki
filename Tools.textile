@@ -1,12 +1,17 @@
-Objective-J and Cappuccino have a number of tools that can help you develop, debug, and deploy.  You can get these tools by either building them from source, or by just downloading the "latest stable releases":http://cappuccino.org/download.  Below are some brief descriptions and links to more detailed documentation:
+Objective-J and Cappuccino have an comprehensive set of tools too help you develop, debug, and deploy.  You can get these tools by either building them from source, or by just downloading the "latest stable releases":http://cappuccino.org/download.  Below are some brief descriptions and links to more detailed documentation:
 
-* <b>[[capp]]</b> allows you to create Cappuccino projects
-* <b>[[objj]]</b> lets you run Objective-J right on the command line, either interactively or loaded from a file.
-* <b>[[nib2cib]]</b> is a tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's own cib format.
-* <b>[[objjc]]</b> can "compile" Objective-J code down to JavaScript.  You will rarely use it directly yourself but it is used by the other build tools to optimize your code.
-* <b>[[ojunit]]</b> a simple xUnit-style test framework written in Objective-J.
+* <b>[[jake]]</b> a generic build tool (similar to Make, Rake, Ant, Scons, etc) written in JavaScript, used to manage the Cappuccino build processes.
 * <b>[[press]]</b> run on your built application before deploying to strip unused files.
-* <b>[[bake]] (Deprecated)</b> a tool for automating deploying Cappuccino applications to servers. 
+* <b>[[flatten]]</b> inlines all code into one or more JavaScript files, allowing cross-domain loading as well as eliminating dynamic evaluation (eval, etc)
+* <b>[[objjc]]</b> can "compile" Objective-J code down to JavaScript. You will rarely use it directly yourself but it is used by the other build tools (the "jake" scripts)
+* <b>[[nib2cib]]</b> is a tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's own cib format.
+* <b>[[capp]]</b> is a tool for generating Cappuccino projects ("capp gen") and setting configuration variables ("capp config")
+* <b>[[objj]]</b> lets you run Objective-J right on the command line, either interactively or loaded from a file.
+* <b>[[ojunit]]</b> a simple xUnit-style test framework written in Objective-J.
+* <b>[[narwhal]]</b> is a command-line JavaScript environment on which all of Cappuccino's tools are built.
+
+* <b>[[steam]] (Deprecated)</b> previous Cappuccino build tool. Replaced by Jake.
+* <b>[[bake]] (Deprecated)</b> a tool for automating deploying Cappuccino applications to servers.
 
 The Tools Package also includes editing modules for the following text editors:
 
