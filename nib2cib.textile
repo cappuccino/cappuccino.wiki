@@ -57,10 +57,14 @@ As you can see here, we decode the NS keys and use them to construct a CP versio
 
 2. Define it's decoding method to just use the NS_ method we defined above:
 
+<pre>
+<code>
 - (id)initWithCoder:(CPCoder)aCoder
 {
     return [self NS_initWithCoder:aCoder];
 }
+</code>
+</pre>
 
 We've now successfully accomplished half the task: Unarchiving the NS archive.  When NSFont is reached in a nib, it will call initWithCoder, which in turn will call NS_initWithCoder, creating an Objective-J NSFont.
 
