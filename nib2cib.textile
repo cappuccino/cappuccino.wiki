@@ -13,7 +13,7 @@ Since we're rebuilding Cappuccino's Build Tools, the following instructions may 
 # $ ant clean
 # $ cd Tools/steam
 # $ ant release
-# $ cd ../Tools/Install
+# $ cd ../Install
 # $ ant release
 # $ cd $STEAM_BUILD/Cappuccino/Tools
 # $ sudo sh ./install-tools (install newly built tools)
