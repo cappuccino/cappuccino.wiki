@@ -4,7 +4,7 @@ h4. Requirements
 
 * "Ant 1.7.0":http://ant.apache.org/ is used for building Cappuccino.  There is a good chance that you already have Ant on your system, but it may not be version 1.7.0.  To check, simply type the following into your command line:
 
- $ ant -version
+ $ Apache Ant version 1.7.0 compiled on August 25 2008
 
 You should get something like the following:
 
