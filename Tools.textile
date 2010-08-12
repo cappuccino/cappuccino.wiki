@@ -9,9 +9,9 @@ Objective-J and Cappuccino have a number of tools that can help you develop, deb
 
 The Tools Package also includes editing modules for the following text editors:
 
-* Coda
-* SubEthaEdit
-* TextMate
-* Vim
+* "Coda":http://www.panic.com/coda/
+* "SubEthaEdit":http://www.codingmonkeys.de/subethaedit/
+* "TextMate":http://macromates.com/
+* "Vim":http://www.vim.org/
 
 Note that while Coda and SubEthaEdit now have built-in support for Objective-J, you should probably keep up to date with the version on our download page to not miss out on any updates.
