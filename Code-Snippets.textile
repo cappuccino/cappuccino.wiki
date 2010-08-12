@@ -1,8 +1,6 @@
 * "Calendar View":http://gist.github.com/102737
 * "CPTextView standin till the real thing is available":http://gist.github.com/103078
-* "UploadButton":http://gist.github.com/38069
-
-
+* "UploadButton":http://gist.github.com/38069 - this file upload button code has been updated "here":http://github.com/MCF/FileUpload
 * "CPViewController & CPNavigationController":http://gist.github.com/158757
 * "CPPropertyAnimation":http://gist.github.com/151545
 * "CPLightbox":http://gist.github.com/120813
