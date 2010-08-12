@@ -9,20 +9,14 @@ h4. Contributing
 
 * One of the easiest and most helpful ways to contribute is by "filing bugs":http://cappuccino.lighthouseapp.com/
 * Instructions on Getting and Building the Source
+* Check out the [[Projects to Work On]]
 
 h4. Community
 
 * Subscribe to the "mailing list":http://groups.google.com/group/objectivej/
 * Chat with us directly on the "IRC Channel":irc://irc.freenode.net#cappuccino
-* Check out what "people are working on":[[Current Projects]]
+* Check out the [[Current Projects]] people are working on.
 
-We're just getting setup here on Github, so bear with us as we figure things out.  In the meantime, start playing with the code, and reading the documentation, tutorials, and demo code at:
-
-http://cappuccino.org
-
-h3. [[Projects to Work On]]
-
-Projects we think need some love.  Hopefully something for all skill levels.
 
 h3. [[Patterns]]
 
@@ -32,9 +26,6 @@ h3. [[Optimizations]]
 
 Tips for optimizing Cappuccino applications.
 
-h3. [[Current Projects]]
-
-Links and descriptions of your current Cappuccino applications.
 
 h3. [[Components]]
 
