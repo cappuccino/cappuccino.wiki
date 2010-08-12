@@ -31,3 +31,7 @@ Because javascript can be freely mixed with your objective-j sources,
 h2. CouchDB
 
 This feels like a natural fit and is something to look into.  http://couchdb.apache.org
+
+Geoffrey Grosenbach (topfunky) has started a class for directly interacting with CouchDB.
+
+* "cappuccino-couchdb":http://github.com/topfunky/cappuccino-couchdb
