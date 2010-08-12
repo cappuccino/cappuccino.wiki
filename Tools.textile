@@ -6,7 +6,6 @@ Objective-J and Cappuccino have a number of tools that can help you develop, deb
 * <b>[[bake]]</b> and <b>[[press]]</b> make the process of compressing your code and deploying easy.
 * <b>[[objjc]]</b> can "compile" Objective-J code down to JavaScript.  You will rarely use it directly yourself but it is used by many of the optimizing tools like <b>[[steam]]</b>.
 * <b>[[ojunit]]</b> is our in house testing tool
-
 * <b>[[steam]] (Deprecated)</b> allows you to create Cappuccino projects, and then build and optimize them for better performance.
 
 The Tools Package also includes editing modules for the following text editors:
@@ -16,4 +15,4 @@ The Tools Package also includes editing modules for the following text editors:
 * "TextMate":http://macromates.com/
 * "Vim":http://www.vim.org/
 
-Note that while Coda and SubEthaEdit now have built-in support for Objective-J, you should probably keep up to date with the version on our download page to not miss out on any updates.
+Note that while TextMate, Coda, and SubEthaEdit now have built-in support for Objective-J, you should probably keep up to date with the version on our download page to not miss out on any updates.
