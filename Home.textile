@@ -7,7 +7,7 @@ h4. Getting Started
 
 h4. Contributing
 
-* One of the easiest and most helpful ways to contribute is by "filing bugs":http://cappuccino.lighthouseapp.com/
+* The easiest and most helpful way to contribute is by [[Filing bugs]]
 * Instructions on [[Getting and Building the Source]]
 * Check out the [[Projects to Work On]]
 * Instructions on [[Contributing Code]]
