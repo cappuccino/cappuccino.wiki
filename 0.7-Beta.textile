@@ -26,3 +26,9 @@ We have completely rewritten the build system for 0.7. We no longer use steam an
 Using the new build system is nearly identical to before.  Run "rake release" to build in release mode, and "rake debug" for debugging flags turned on. One minor difference is that you will want to use "rake clobber" instead of "rake clean" (clean in Rake only removes temporary files, while clobber removes all files).  "rake install" will install the tools (similar to "ant update-install" before).  However, building now creates a "virtual environment" in the Build folder that you can optionally place in your paths:
 
 $you: PATH=/path/to/build/Release/env/bin:$PATH
+
+h2. Improved nib2cib
+
+nib2cib has had a major overhaul and is now a lot closer to prime time. We have been using it extensively in our own projects and you should feel free to report bugs on it.  You can now make a nib based projects using *capp* with the following command:
+
+$capp myApp -t NibApplication
