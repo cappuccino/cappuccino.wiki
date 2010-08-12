@@ -27,9 +27,9 @@ h1. Using nib2cib
 nib2cib converts nibs and xib that you supply to it on the command line to cibs.  Given the new nature of this program, a good place to try it out is with NibApp:
 
 # $ cd /path/to/Cappuccino/Tools/NibApp
-# $ Copy the Cappuccino Frameworks to this directory
+# Copy the Cappuccino Frameworks to this directory
 # $ nib2cib HelloWorld.xib
-#  Open /path/to/Cappuccino/Tools/NibApp/index.html in your favorite browser.  
+# Open /path/to/Cappuccino/Tools/NibApp/index.html in your favorite browser.  
 
 Note: currently this only works on Mac OS X since it uses ibtool.  For an example of how to use it, try out NibApp:
 
