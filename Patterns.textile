@@ -21,6 +21,8 @@ Pilky: from what I understand, if you treat the Obj-J app as a desktop app
   communicating with a web server then it should work fine
 </pre>
 
+<a href="http://groups.google.com/group/objectivej/browse_thread/thread/b9937436c2189676/50f15ac061d0992c?show_docid=50f15ac061d0992c#">Thread</a> about using CPUrlConnection and CPJSObjectCreateFromJSON
+
 h2. Using ruby on rails (activerecord and activeresource)
 
 Because javascript can be freely mixed with your objective-j sources, 
