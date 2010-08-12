@@ -8,11 +8,11 @@ h1. Using nib2cib
 
 nib2cib converts nibs and xibs that you supply to it on the command line to Cappuccino's cibs. Starting with version 0.7, you can choose the nib based application template with capp:
 
- $ capp gen -t NibApplication MyApp
- $ cd MyApp/Resources/
-Now edit the contained MainMenu.xib in Interface Builder
- $ nib2cib MainMenu.xib
-Test in browser
+# $ capp gen -t NibApplication MyApp
+# $ cd MyApp/Resources/
+# Now edit the contained MainMenu.xib in Interface Builder
+# $ nib2cib MainMenu.xib
+# Test in browser
 
 Note: currently this only works on Mac OS X since it uses ibtool.
 
