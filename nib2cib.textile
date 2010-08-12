@@ -19,19 +19,36 @@ h1. Limitations
 
 nib2cib is still very early in development.  The NibApp gives you a pretty good idea of how far along we are because it basically uses the full functionality of nib2cib.  Cib's are also not yet fully implemented in Cappuccino, so NibApp has to manually open the cib file.  The following Cocoa classes are somewhat supported:
 
-* NSButton
-* NSColorWell
-* NSControl
-* NSFont
-* NSMenu
-* NSMenuItem
-* NSObject (and NSCustomObject)
-* NSResponder
-* NSSlider
-* NSSplitView
-* NSTextField
-* NSView (and NSCustomView)
-* NSWindow
+* NSArray.j
+* NSButton.j
+* NSCell.j
+* NSClipView.j
+* NSColor.j
+* NSColorWell.j
+* NSControl.j
+* NSCustomObject.j
+* NSCustomResource.j
+* NSCustomView.j
+* NSFont.j
+* NSImageView.j
+* NSMenu.j
+* NSMenuItem.j
+* NSNibConnector.j
+* NSPopUpButton.j
+* NSResponder.j
+* NSScroller.j
+* NSScrollView.j
+* NSSegmentedControl.j
+* NSSet.j
+* NSSlider.j
+* NSSplitView.j
+* NSTabView.j
+* NSTabViewItem.j
+* NSTextField.j
+* NSView.j
+* NSWindowTemplate.j (Windows)
+* WebView.j
+
 
 h1. How It Works
 
