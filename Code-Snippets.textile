@@ -1,1 +1,1 @@
-[Calendar View]http://gist.github.com/102737
+Calendar View:http://gist.github.com/102737
