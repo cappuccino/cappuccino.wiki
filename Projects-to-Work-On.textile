@@ -36,7 +36,9 @@ Needs all of NSTableView and supporting classes.  We're not going to be using NS
 
 h3. CPBrowser
 
-Same problem as with NSTableView - as NSMatrix (which only deals with NSCells) won't get integrated into cappuccino. Some start is "in dwts fork":http://github.com/dwt/cappuccino/tree/master
+Same problem as with NSTableView - as NSMatrix (which only deals with NSCells) won't get integrated into cappuccino. Some start is "in dwts fork":http://github.com/dwt/cappuccino/tree/master 
+I think there is an opportunity to diverge a little from the the NSBrowser API and have a consistent dataSource interface with CPOutlineView as they are both displaying heircachical data. I have a cocoa one I did a couple of years back "here":http://opensource.utr-software.com/source/connection/trunk/CKTableBasedBrowser.h that uses NSTableViews instead. ggh 
+
 
 h3. CPText
 
