@@ -1,3 +1,7 @@
+h2. Why a separate beta?
+
+We have finally completed the merge with the master branch and you can get 0.7 by cloning the 0.7b branch. The reason we didn't push it into master yet is twofold.  This is going to be a huge release and includes many more changes that we usually ship (which is why we are completely skipping 0.6.5). More so that ever before there is a chance that your application will change with this release.  The most obvious place where this will be the case is with your UI, since we have the new Aristo theme.  Additionally, this code base is still not complete and there are a number of remaining issues.  This branch is meant to give you the ability to start trying out your existing projects so that you can report bugs in 0.7, as well as provide feedback on the new APIs before we push it into master.
+
 h2. Improved Platform Support
 
 If you look inside the frameworks (and apps) you'll notice it is quite a different setup than 0.6 and looks something like this:
