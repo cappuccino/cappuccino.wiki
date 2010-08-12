@@ -35,7 +35,7 @@ nib2cib is still very early in development.  The NibApp gives you a pretty good 
 
 h1. How It Works
 
-The basic task behind nib2cib is to convert NS-classes to CP-classes.  When you give it a nib or xib file, nib2cib open the file, unarchives the actual NS-objects, converts them, and then archives the CP-equivalents.  Although NS and CP are very similar, there are some difference between the two:
+The basic task behind nib2cib is to convert NS-classes to CP-classes.  When you give it a nib or xib file, nib2cib opens the file, unarchives the actual NS-objects, converts them, and then archives the CP-equivalents.  Although NS and CP are very similar, there are some difference between the two:
 
 # File Format: nib2cib uses the 280N plist format which is optimized for the web.  The normal plist format works as well, but is not as quickly unarchived online.
 # Naming schemes: nib2cib must change all NS name references to CP name references.
