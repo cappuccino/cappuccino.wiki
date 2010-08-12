@@ -1,6 +1,6 @@
 h2. Description
 
-objj is a command-line interpreter and interactive console for Objective-J. Runs under Rhino, but other JavaScript engines may be swapped in (with some work)
+objj is a command-line interpreter and interactive console for Objective-J. It currently runs on Rhino on top of "Narwhal":http://github.com/tlrobinson/narwhal which will facilitate eventually moving to a faster interpreter.
 
 h2. Usage
 
@@ -14,15 +14,12 @@ Simply set OBJJ_INCLUDE_PATHS to a colon delimited list of locations to search f
 
 <pre><code>export OBJJ_INCLUDE_PATHS="$HOME/MyFrameworks"</code></pre>
 
-If you wish to use the built Cappuccino frameworks, until a better solution is available, the easiest way to do this is to manually create a directory of symlinks, such as the following:
+h2. Making an Objective-J script executable
 
-<pre><code>cd $STEAM_BUILD
-mkdir Frameworks-Rhino
-cd Frameworks-Rhino
-ln -s ../Release/AppKit-Rhino AppKit
-ln -s ../Release/Foundation Foundation
-ln -s ../Release/Objective-J Objective-J</code></pre>
+If you wish to make an Objective-J script executable without using the "objj" tool, simply add a "shebang" line like the following:
 
-Then set OBJJ_INCLUDE_PATHS to include this directory:
+<pre><code>#!/usr/bin/env objj</code></pre>
 
-<pre><code>export OBJJ_INCLUDE_PATHS=$STEAM_BUILD/Frameworks-Rhino</code></pre>
+and make the script executable using chmod:
+
+<pre><code>chmod +x scriptname</code></pre>
