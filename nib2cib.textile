@@ -38,6 +38,8 @@ So, for each NS-CP pair, we accomplish the conversion in the following way (we'l
 
 1. Create a new decoding function in the CP class capable of decoding NS archives:
 
+<pre>
+<code>
 @implementation CPFont (NSCoding)
 
 - (id)NS_initWithCoder:(CPCoder)aCoder
@@ -46,14 +48,21 @@ So, for each NS-CP pair, we accomplish the conversion in the following way (we'l
 }
 
 @end
+</code>
+</pre>
 
 As you can see here, we decode the NS keys and use them to construct a CP version of this object.
 
 1. Create an NS-class in Objective-J that inherits from it's CP analogue:
+
+<pre>
+<code>
 @implementation NSFont : CPFont
 {
 }
 @end
+</code>
+</pre>
 
 2. Define it's decoding method to just use the NS_ method we defined above:
 
