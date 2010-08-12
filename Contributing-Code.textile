@@ -41,7 +41,7 @@ Finally, you need to push your committed code back to GitHub:
 
 h1. Keeping your fork in sync
 
-<b>Update:</b> GitHub has now released a new Fast Forward option for keeping forks in sync. It's as simple as just clicking the Fast Forward button on your fork, but here is more info: http://github.com/blog/266-fast-forward-your-fork
+<b>Update:</b> GitHub has now released a new Fast Forward option for keeping forks in sync. It's as simple as just clicking the Fast Forward button on your fork, but here is "more info":http://github.com/blog/266-fast-forward-your-fork . When using this, you can ignore step 2, 7, and 8.
 
 7. You'll want to keep your local repository in sync with the 280north master, so you always have the latest version:
 
