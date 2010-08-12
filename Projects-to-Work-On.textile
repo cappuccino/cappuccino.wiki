@@ -3,14 +3,17 @@ There's plenty of work left to be done on Cappuccino.  We'll try to keep this li
 h2. Easy Projects
 
 h3. Documentation Tool
+
 It would be nice to get one of the standard tools working with Objective-J, such as http://www.stack.nl/~dimitri/doxygen/.
 
 h3. Documentation
+
 We need to spruce up the docs in general.
 
 h2. Medium Projects
 
 h3. Tutorials and Screencasts
+
 We can always use more of these.  We're happy to host them here on github and then eventually move them to cappuccino.org
 
 h2. Difficult Projects
