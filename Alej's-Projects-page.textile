@@ -1,9 +1,0 @@
-http://mephl.no-ip.biz/~Alej
-
-Here is where I'll be testing all the applications I develop, currently part of the photo tutorial is there and I will start working on writing a tutorial to make an addressbook clone, that will also be hosted there.
-
-Please leave feedback
-
-{ I assume you want feedback at your Project's page, but it's down as of now. Error: Failed to Connect
-Firefox can't establish a connection to the server at 64.32.89.172:8080.
-Sep 14. 6:40 PST. -Dave }
