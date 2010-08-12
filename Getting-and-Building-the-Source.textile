@@ -2,6 +2,8 @@ If you'd like to contribute to the Cappuccino project, or simply want to keep up
 
 h2. Requirements
 
+There are a few required tools for getting and building Cappuccino.  Chances are you though that you probably have many if not all of these installed on your system, especially if you are on a Mac and have already installed Xcode tools for instance.
+
 * "Git":http://git.or.cz/ is of course required for getting the source.
 
 * "Ant 1.7.0":http://ant.apache.org/ is used for building Cappuccino.  There is a good chance that you already have Ant on your system, but it may not be version 1.7.0.  To check, simply type the following into your command line:
@@ -12,7 +14,11 @@ You should get something like the following:
 
  $ Apache Ant version 1.7.0 compiled on August 25 2008
 
-* "gcc":http://gcc.gnu.org/ is used to for its preprocessor.  Again, there is a good chance that you already have this installed on your system.
+If it is less than 1.7.0, it is highly recommended that you upgrade.  If it's higher you will be fine.
+
+* "gcc":http://gcc.gnu.org/ is used to for its preprocessor.
+
+* Doxygen is *optional* and is used for generating the documentation.
 
 h2. Getting the Source
 
