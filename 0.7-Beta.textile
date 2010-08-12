@@ -6,7 +6,7 @@ We have completely rewritten the build system for 0.7. We no longer use steam an
 * Our current build system had to be a combination of ant and steam since neither could fully complete the job on its own.
 * Rake is a very mature tool with full scripting ability, meaning you can add any additional behavior you want (something that is hard with ant and impossible with steam)
 * There is some talk of porting Rake to JS ("Jake") in the same way we ported the Rack Ruby server to JS (Jack).  So at that point we will be able to move back to JS and use a system completely built on top of ObjJ/JS (no XML ant stuff)
-* Rake has awesome file dependency support which means we no longer need the "bootstrap" phase.  You can build Cappuccino from scratch without worrying.
+* Rake has awesome file dependency support which means we no longer need the "bootstrap" phase.  You can build Cappuccino from scratch without worrying. Additionally, since there is very little support for non-java file dependencies in ant, we used to have to generate things like Objective-J, objj, objjc, etc every single time you built, but now like everything else it only rebuilds them when the source actually changes.
 
 Using the new build system is nearly identical to before.  Run "rake release" to build in release mode, and "rake debug" for debugging flags turned on. One minor difference is that you will want to use "rake clobber" instead of "rake clean" (clean in Rake only removes temporary files, while clobber removes all files).  "rake install" will install the tools (similar to "ant update-install" before).  However, building now creates a "virtual environment" in the Build folder that you can optionally place in your paths:
 
