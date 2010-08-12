@@ -1,28 +1,28 @@
-nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to Cappuccino's cibs.  It is still very much a work in progress (see Limitations below), but is a good foundation for starting to fully support nib-style development on Cappuccino.
+nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to Cappuccino's cibs.  It is still very much a work in progress but is now relatively far along, and is an excellent foundation for starting to fully support nib-style development on Cappuccino. A list of supported classes and features can be found below under "Support"
 
 h1. Building and Installing nib2cib
 
-nib2cib is now included with normal distributions. Doing "ant update-install" (or "ant bootstrap" if none or severely outdated tools are installed) from a Cappuccino checkout will automatically install the latest tools including nib2cib.
+nib2cib is now included with normal distributions. Doing "rake install" from a Cappuccino checkout will automatically install the latest tools including nib2cib.
 
 h1. Using nib2cib
 
-nib2cib converts nibs and xib that you supply to it on the command line to Cappuccino's cibs. Starting with version 0.7, you can choose the nib based application template with capp:
+nib2cib converts nibs and xibs that you supply to it on the command line to Cappuccino's cibs. Starting with version 0.7, you can choose the nib based application template with capp:
 
-# $ capp -t NibApplication MyApp
-# $ cd MyApp/Resources/
-# Edit MainMenu.xib in Interface Builder
-# $ nib2cib MainMenu.xib
-# Test in browser
+ $ capp gen -t NibApplication MyApp
+ $ cd MyApp/Resources/
+Now edit the contained MainMenu.xib in Interface Builder
+ $ nib2cib MainMenu.xib
+Test in browser
 
 Note: currently this only works on Mac OS X since it uses ibtool.
 
-h1. Limitations
+h1. Support
 
-In Cappuccino 0.7 nib2cib is relatively far along. The following Cocoa classes are somewhat supported:
+In Cappuccino 0.7 following Cocoa classes and features are supported:
 
 * NSArray.j
 * NSButton.j
-* NSCell.j
+* NSCell.j (NSCells, NSButtonCells, and NSActionCells)
 * NSClipView.j
 * NSColor.j
 * NSColorWell.j
@@ -32,7 +32,7 @@ In Cappuccino 0.7 nib2cib is relatively far along. The following Cocoa classes a
 * NSCustomView.j
 * NSFont.j
 * NSImageView.j
-* NSMatrix (currently only with radio buttons)
+* NSMatrix.j (currently only with radio buttons)
 * NSMenu.j
 * NSMenuItem.j
 * NSPopUpButton.j
