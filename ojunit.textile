@@ -1,13 +1,47 @@
-"TAFT":http://rubyhoedown2008.confreaks.com/05-bryan-liles-lightning-talk-tatft-test-all-the-f-in-time.html!
+h2. OJUnit
 
-h2. 0.7
+OJUnit is a simple unit test tool written in and for Objective-J. It's based on the "xUnit":http://en.wikipedia.org/wiki/XUnit design. The OJUnit project can be found at "280north/ojunit":http://github.com/280north/ojunit.
+
+h2. Installation Instructions
+
+h3. 0.7
 
 You should be able to just run *rake test* and then use it. If that fails, you can also try *git submodule init && git submodule update*.
 
-h2. Pre 0.7
+h3. Pre-0.7
 
 To use OJUnit with Cappuccino "you need its sources":http://github.com/280north/ojunit/tree/master.
 
 If you are using 0.7b you should check it out into Tools/ojunit. One way to do it is to use git submodules (however "Ross Boucher mentioned this being problematic when switching between branches":http://groups.google.com/group/objectivej/browse_thread/thread/51e90dda89a83639?hl=en  - "see Phillipe Lavalls sollution for a different way":http://www.nice-panorama.com/Programmation/cappuccino/Tutorial-objj-and-ojunit.html)
 
 What I did was run *rake submodules* to set them up and then in the root of the repo *git submodule add git://github.com/280north/ojunit.git Tools/ojunit* to check it out. Then afterwards you can update with *git submodule update*.
+
+h2. Using OJUnit with ojtest
+
+OJUnit tests can be run using the ojtest command installed by rake. At the top-level directory of your project simply run
+
+@$ ojtest Object1Test.j Object2Test.j@
+
+with the filenames of all your tests. Or, you can run all your tests using wildcards, like:
+
+@$ ojtest Tests/*/*Test.j@
+
+This will run all the tests with filenames that end in Test.j located in a subfolder of Tests/.
+
+h2. Writing OJUnit tests
+
+Writing OJUnit tests is just like writing tests for other xUnit frameworks. Some conventions usually apply (although these are not required):
+* Test class names usually follow the pattern ClassNameTest (e.g. CPCollectionViewTest).
+
+Your test classes *must* subclass OJTestCase. Each test case must start with test and usually has a signature like:
+
+@- (void)testObjectIsInitializedWithDefaultValues@
+
+You can optionally provide @- (void)setUp@ and/or @- (void)tearDown@ implementations. @setUp@ will be run before any of the tests in the class are run and @tearDown@ will be run after all tests in the class are run.
+
+For methods that OJTestCase provides, see "OJTestCase source":http://github.com/280north/ojunit/blob/master/OJTestCase.j.
+
+For example tests, see "Cappuccino's tests":http://github.com/280north/cappuccino/tree/master/Tests/.
+
+
+"TAFT":http://rubyhoedown2008.confreaks.com/05-bryan-liles-lightning-talk-tatft-test-all-the-f-in-time.html!
