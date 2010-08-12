@@ -1,6 +1,6 @@
 h1. Safari
 
-h2 INDEX_SIZE_ERR: DOM Exception 1
+h2. INDEX_SIZE_ERR: DOM Exception 1
 Safari: INDEX_SIZE_ERR: DOM Exception 1
 Firefox: An invalid string or code was specified" code: "12
 
