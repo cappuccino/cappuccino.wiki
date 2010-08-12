@@ -4,7 +4,7 @@ _capp_ is a simple project creation tool for Cappuccino applications.  When crea
 
 h2. Usage
 
-capp _/path/to/your/app_ [options]
+*capp _/path/to/your/app_ [options...]*
 
 This will create a new Cappuccino project at <i>/path/to/your/app</i>
 
