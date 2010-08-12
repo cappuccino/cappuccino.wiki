@@ -1,4 +1,5 @@
 Let's list all the ways we can optimize the end user's experience.
+Also, note these [[Server Side Issues]].
 
 h2. Enable gzip via Apache 2
 
