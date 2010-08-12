@@ -8,15 +8,16 @@ These instructions are for building a fresh copy of nib2cib.  Depending on how n
 Since we're rebuilding Cappuccino's Build Tools, the following instructions may seem a bit redundant, but they're necessary due to the circular dependencies.  However, you'll only need to do them once:
 
 # As always, make sure you have the Tools installed from "http://cappuccino.org/download/":http://cappuccino.org/download/
-# $ cd /path/to/Cappuccino
-# $ git pull (make sure you have the latest source)
-# $ ant tools
-# $ cd $STEAM_BUILD/Cappuccino/Tools
-# $ sudo sh ./install-tools (install newly built tools)
-# $ cd /path/to/Cappuccino
-# $ ant clean release
-# $ cd $STEAM_BUILD/Cappuccino/Tools
-# $ sudo sh ./install-tools (install newly built tools that had dependencies on the first set of Tools)
+# <pre><code>cd /path/to/Cappuccino</code></pre> (change to the Cappuccino checkout directory)
+# <pre><code>git pull</code></pre> (make sure you have the latest source)
+# <pre><code>ant tools</code></pre> (build the tools only)
+# <pre><code>pushd $STEAM_BUILD/Cappuccino/Tools</code></pre> (change to the newly built Tools directory)
+# <pre><code>sudo sh install-tools</code></pre> (install newly built tools)
+# <pre><code>popd</code></pre> (return to Cappuccino checkout directory)
+# <pre><code>ant clean release</code></pre> (clean build of everything)
+# <pre><code>pushd $STEAM_BUILD/Cappuccino/Tools</code></pre>
+# <pre><code>sudo sh install-tools</code></pre> (install newly built tools that had dependencies on the first set of Tools)
+# <pre><code>popd</code></pre>
 
 h1. Using nib2cib
 
