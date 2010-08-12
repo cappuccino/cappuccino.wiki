@@ -10,7 +10,7 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 
 
-$ rake --version
+ $ rake -\-version
 
 You should get something like the following:
 
