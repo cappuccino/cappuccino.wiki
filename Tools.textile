@@ -6,7 +6,6 @@ Objective-J and Cappuccino have a number of tools that can help you develop, deb
 * <b>[[objjc]]</b> can "compile" Objective-J code down to JavaScript.  You will rarely use it directly yourself but it is used by the other build tools to optimize your code.
 * <b>[[ojunit]]</b> a simple xUnit-style test framework written in Objective-J.
 * <b>[[press]]</b> run on your built application before deploying to strip unused files.
-* <b>[[steam]] (Deprecated)</b> allows you to create Cappuccino projects, and then build and optimize them for better performance. Replaced by "capp" and "jake" + Jakefile 
 * <b>[[bake]] (Deprecated)</b> a tool for automating deploying Cappuccino applications to servers. 
 
 The Tools Package also includes editing modules for the following text editors:
