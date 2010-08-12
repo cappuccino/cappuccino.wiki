@@ -6,8 +6,8 @@ At Cappuccino we use github's Fork Queue to take code from outside parties, so c
 
 2. Make sure there is a bug related to whatever you are working on.  This will make the bug fixing/feature adding process more open, and guarantee that two people aren't unwittingly working on the same thing. File a bug and comment that you are currently working on it.  For more information on filing bugs, see [[Filing Bugs]].  This is important because every commit should be tied to a bug on lighthouse.
 
-2. You can now proceed to make all the appropriate changes on your branch.  As you commit and push code to your branch, they will appear on our Fork Queue.
+3. You can now proceed to make all the appropriate changes on your branch.  As you commit and push code to your branch, they will appear on our Fork Queue.
 
-3. Once you feel the change is ready to be taken into the main branch, report it to the "objectivej-dev mailing list":http://groups.google.com/group/objectivej-dev.  In the email, include a brief description of the bug and the fix, as well as links to the bug on lighthouse as well as links to the appropriate commits on github.  At this point the community will have a chance to comment on the fix on the mailing list and on the github commit page.
+4. Once you feel the change is ready to be taken into the main branch, report it to the "objectivej-dev mailing list":http://groups.google.com/group/objectivej-dev.  In the email, include a brief description of the bug and the fix, as well as links to the bug on lighthouse as well as links to the appropriate commits on github.  At this point the community will have a chance to comment on the fix on the mailing list and on the github commit page.
 
-4. Once the commit is accepted, we will merge it into the main branch.  Before we can accept any code from you though, we first need you to sign a "Contributor's License Agreement":http://cappuccino.org/contribute/cla.txt and email it to us.
+5. Once the commit is accepted, we will merge it into the main branch.  Before we can accept any code from you though, we first need you to sign a "Contributor's License Agreement":http://cappuccino.org/contribute/cla.txt and email it to us.
