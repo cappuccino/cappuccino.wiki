@@ -4,7 +4,7 @@ Collection of patterns/approaches/recipies for Cappuccino.
 
 In many cases you can find what you want by looking through cocoadev.com. Cappuccino "CP" classes will tend to be very similar to Cocoa "NS" classes.
 
-h1. Communicating with the server
+h1. Communicating with your webserver
 
 Cocoadev resource:
 http://cocoadev.com/index.pl?NSURLConnection
