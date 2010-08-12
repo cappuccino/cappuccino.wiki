@@ -5,3 +5,4 @@ h3. Project Ideas
 * Accessibility
 * Core Data style framework (research integration possibility with Atlas?)
 * Replace the tokenizer regex with a better one (ANTLR, hand-made?)
+* Canvas based renderer (as alternative to the DOM renderer)
