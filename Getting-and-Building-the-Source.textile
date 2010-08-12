@@ -10,7 +10,7 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 
 
- $ rake --version
+$ rake --version
 
 You should get something like the following:
 
@@ -37,7 +37,6 @@ Before you can build Cappuccino you will need to set up one environment variable
 Now you will want to build Cappuccino with the "bootstrap" command, which will make sure all your tools are up to date.  Unfortunately ant does not handle "sudo" well, so we first have to do a random sudo command:
 
  $ cd path/to/cappuccino
- $ sudo echo
  $ rake install
 
 This may take a little while, since it is not only building Cappuccino itself, but all the [[Tools]] as well, and installing them incrementally.  Once it is completed though, you should have all the latest tools installed as well as a freshly built copy of Cappuccino.
