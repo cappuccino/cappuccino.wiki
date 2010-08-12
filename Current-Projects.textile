@@ -14,7 +14,6 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "TimeTable":http://timetableapp.com/
 * "Movie Notes":http://peepcode.com/system/uploads/screenshots/MovieNotes-20090707-225620.png
 * "GradientApp":http://gradient.jpoz.net/
-* "Smart Folders":http://pagesperso-orange.fr/cocoadev/Tests/Manual/SmartFolders/
 * "That Big Shop":http://www.thatbigshop.com/
 * "Mockingbird":http://www.gomockingbird.com/
 * "Cappuccino X Tornado":http://github.com/eliasklughammer/Cappuccino-X-Tornado
