@@ -14,6 +14,7 @@ h3. Written Tutorials
 * "German Cappuccino Tutorials":http://cappuccinotutorials.wordpress.com/ Cappuccino Tutorials in German Language
 * "Cappuccino Bits series":http://www.icoretech.org/tag/cappuccino/ A set of guides to get the basics of Cappuccino
 * "Cappuccino Notebook":http://cappnotes.worldofkrauss.com/ A collection of articles, thoughts, and examples of our learning of the Cappuccino Web Framework
+* "Basic Nib-based Cappuccino Tutorial":http://blog.springenwerk.com/2010/02/basic-cappuccino-tutorial.html Step by step and it also shows you how to use MapKit with Interface Builder and custom actions and outlets.
 
 h3. Screencasts
 
