@@ -1,6 +1,6 @@
 If you'd like to contribute to the Cappuccino project, or simply want to keep up with the latest and greatest additions, here are some instructions for building it on your own.
 
-h4. Requirements
+h3. Requirements
 
 * "Ant 1.7.0":http://ant.apache.org/ is used for building Cappuccino.  There is a good chance that you already have Ant on your system, but it may not be version 1.7.0.  To check, simply type the following into your command line:
 
@@ -10,4 +10,4 @@ You should get something like the following:
 
  $ Apache Ant version 1.7.0 compiled on August 25 2008
 
-* gcc is used to for its preprocessor.  Again, there is a good chance that you already have this installed on your system.
+* "gcc":http://gcc.gnu.org/ is used to for its preprocessor.  Again, there is a good chance that you already have this installed on your system.
