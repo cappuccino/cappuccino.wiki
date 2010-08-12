@@ -4,7 +4,7 @@ Filing bugs is the most important part of contributing to Cappuccino.  It provid
 
 2. *Bug or Feature?* Check the documentation to make sure the particular API you are having trouble with isn't meant to behave that way.   If the behavior matches the documentation but you still feel it is incorrect, file a bug and specify in the report that you believe the expected behavior is incorrect.
 
-3. *Known Bug?* Search "GitHub Issues":http://github.com/280north/cappuccino/issues to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
+3. *Known Bug?* Search "GitHub Issues":http://github.com/280north/cappuccino/issues to make sure the bug isn't already reported.  If it is, feel free to add any additional comments. Additionally, we encourage you vote up the issue.  The Cappuccino team will use the vote count as a strong indication of what issues are worth fixing quickly.
 
 4. *Congratulations* If you've gotten this far, that means you have a real bug!  Feel free to file it by clicking on "Create Issue".
 * Provide a *brief description* of the bug or feature that is missing.
