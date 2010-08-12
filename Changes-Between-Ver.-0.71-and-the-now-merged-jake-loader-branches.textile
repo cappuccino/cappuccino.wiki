@@ -12,7 +12,7 @@ CPTableView has been completely rewritten since version .71.
 A class called CPTableColumnHeaderView now exists in addition to CPTableHeaderView and contains a single instance variable, _textField, a CPTextField. Calling sizeToFit: sets the size of the CPTextField. Therefore, if you are automatically resizing your columns to the width of CPTableHeaderView as in "this tutorial":http://www.nice-panorama.com/Programmation/cappuccino/Tutorial-cappuccino-07b.html, you should now replace:
 [column setWidth:[[column headerView] frame].size.width];
 with:
-[column setWidth:[[column headerView] textField] frame].size.width];
+[column setWidth:[[[column headerView] textField] frame].size.width];
 
 h3. CPSegmentedControl
 
