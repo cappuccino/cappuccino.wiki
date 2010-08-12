@@ -10,6 +10,10 @@ h3. Editor Modules
 
 We currently support 2 syntax highlighting modules: SubEthaEdit and TextMate.  Both could be made better, and we could add many more editors to this list.
 
+h3. CPString
+
+There are a few methods with empty implementations, and a few missing methods from the NSString class, should be relatively simple for someone to fix. 
+
 h2. Medium Projects
 
 h3. Documentation
@@ -21,3 +25,11 @@ h3. Tutorials and Screencasts
 We can always use more of these.  We're happy to host them here on github and then eventually move them to "cappuccino.org":cappuccino.org.
 
 h2. Difficult Projects
+
+h3. CPTableView
+
+Needs all of NSTableView and supporting classes.  We're not going to be using NSCell's though, so we'll also need to make some decisions on exactly what to do here, at least when straight up NSView replacement isn't enough.
+
+h3. CPText
+
+The entire text subsystem: CPTextStorage, CPLayoutManager, CPTextContainer, etc.
