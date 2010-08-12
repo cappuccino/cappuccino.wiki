@@ -25,22 +25,3 @@ Cookbook area for collecting patterns that are useful in writing cappuccino appl
 h3. [[Optimizations]]
 
 Tips for optimizing Cappuccino applications.
-
-
-h3. [[Components]]
-
-Info about creating cappuccino components.
-
-h3. [[Tools]]
-
-* [[objj]]
-
-* [[steam]]
-
-* [[nib2cib]]
-
-* [[objjc]]
-
-* [[bake]]
-
-* [[ojunit]]
