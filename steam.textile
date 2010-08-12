@@ -1,4 +1,8 @@
+h2. Description
+
 Steam is a simple project manager for Cappuccino applications.  It provides you with the ability to create new Cappuccino projects and later "build" them into more optimized formats.  Objective-J and Cappuccino applications don't need to use steam or any other build tools at any point, but you may want to try them out to give your applications some extra optimizations.  To use steam, type  in one of the following commands:
+
+h2. Usage
 
 h4. steam create <i>project_name</i> [-l]
 
