@@ -1,4 +1,4 @@
-Welcome to the cappuccino wiki!
+"Cappuccino":http://cappuccino.org is an Application Framework designed for creating desktop class applications on the web. Cappuccino is written in <b>Objective-J</b>, a language extension to JavaScript that adds classical inheritance, script importing, and a bunch of other goodies without breaking backwards compatibility.
 
 We're just getting setup here on Github, so bear with us as we figure things out.  In the meantime, start playing with the code, and reading the documentation, tutorials, and demo code at:
 
