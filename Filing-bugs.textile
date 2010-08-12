@@ -1,12 +1,12 @@
-Filing bugs is the most important part of contributing to Cappuccino.  It provides a metric for measuring progress and allows the community to know what is being worked on.  "Bugs" in the context of the project refer to everything from broken aspects of the framework, to regressions, to unimplemented features. At Cappuccino we use "Lighthouse":http://cappuccino.lighthouseapp.com/ to manage our bugs.  Here are a few helpful tips for filing good bugs:
+Filing bugs is the most important part of contributing to Cappuccino.  It provides a metric for measuring progress and allows the community to know what is being worked on.  "Bugs" in the context of the project refer to everything from broken aspects of the framework, to regressions, to unimplemented features. At Cappuccino we use "GitHub Issues":http://github.com/280north/cappuccino/issues to manage our bugs.  Here are a few helpful tips for filing good bugs:
 
 1. *Are you up to date?* Make sure your current checkout is up to date.  The bug may have already been fixed and there is no need to report it.
 
 2. *Bug or Feature?* Check the documentation to make sure the particular API you are having trouble with isn't meant to behave that way.   If the behavior matches the documentation but you still feel it is incorrect, file a bug and specify in the report that you believe the expected behavior is incorrect.
 
-3. *Known Bug?* Search "Lighthouse":http://cappuccino.lighthouseapp.com/ to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
+3. *Known Bug?* Search "GitHub Issues":http://github.com/280north/cappuccino/issues to make sure the bug isn't already reported.  If it is, feel free to add any additional comments.
 
-4. *Congratulations* If you've gotten this far, that means you have a real bug!  Feel free to file it by clicking on "New Ticket".
+4. *Congratulations* If you've gotten this far, that means you have a real bug!  Feel free to file it by clicking on "Create Issue".
 * Provide a *brief description* of the bug or feature that is missing.
 * Tell us what *platform* you experienced this bug on.  OS and Browser, such as *Mac OS X 10.5.6 Safari 3.5.2 (5525.27.1)*
 * Is this bug a *Regression*?  If it is, let us know the last version that worked.  Regressions are top priority to be fixed.
