@@ -2,7 +2,7 @@ You can develop locally in FF3 by modifying the security permissions. You can do
 
 1.- Type  _about:config_ into the Location Bar (address bar) and press Enter.<br>
 2.- Click the "I'll be carefull, I promise" button xD<br>
-3.- Change the <b>security.fileuri.strict</b>:<br>
+3.- Change the <b>security.fileuri.strict_origin_policy</b>:<br>
 
 
 <b>True</b>
