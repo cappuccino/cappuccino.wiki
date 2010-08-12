@@ -10,6 +10,10 @@ h3. Documentation
 
 We need to spruce up the docs in general.  Not just content, but also make them look a little better than they currently are (hopefully the above will solve that issue).
 
+h3. Editor Modules
+
+We currently support 2 syntax highlighting modules: SubEthaEdit and TextMate.  Both could be made better, and we could add many more editors to this list.
+
 h2. Medium Projects
 
 h3. Tutorials and Screencasts
