@@ -20,7 +20,7 @@ If it is less than 1.7.0, it is highly recommended that you upgrade.  If it's hi
 
 * "gcc":http://gcc.gnu.org/ is used to for its preprocessor.
 
-* "Doxygen":http://www.doxygen.com is *optional* and is used for generating the documentation.
+* "Doxygen":http://www.doxygen.org is *optional* and is used for generating the documentation.
 
 h2. Getting the Source
 
