@@ -6,6 +6,8 @@ h2. Log Levels
 
 The log levels are (in order): "fatal", "error", "warn", "info", "debug", "trace"
 
+You can log at each level by using CPLog.<level>(message). For example: CPLog.debug(@"doing something buggy");
+
 h2. Log Providers
 
 * CPLogPopup - For browsers, pops up an interactive log display with numerous options.
