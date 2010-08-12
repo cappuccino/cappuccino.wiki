@@ -8,3 +8,4 @@
 * *[[objj]]* - command line Objective-J interpreter, currently uses Narwhal.
 * *[[objjc]]* - command line compiler for Objective-J. Not usually invoked directly but rather through the other build tools like "Jake".
 * "*Rake*":http://rake.rubyforge.org/ - Ruby build tool similar to Make build tool. The 0.7 build system was based on Rake, but has been replaced in 0.8 by an entirely JavaScript build system using "Jake".
+* *Tusk* - The package manager (similar to apt-get, gem, etc) included with Narwhal. This is the primary distribution mechanism for Cappuccino and Objective-J, and can also be used to easily distribute your 3rd party Objective-J frameworks. The typical usage is "tusk install package-name".
