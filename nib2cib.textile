@@ -38,7 +38,6 @@ nib2cib is still very early in development.  The NibApp gives you a pretty good 
 * NSResponder.j
 * NSScroller.j
 * NSScrollView.j
-* NSSegmentedControl.j
 * NSSet.j
 * NSSlider.j
 * NSSplitView.j
