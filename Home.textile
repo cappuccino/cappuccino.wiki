@@ -7,3 +7,7 @@ http://cappuccino.org
 h3. [[Projects to Work On]]
 
 Projects we think need some love.  Hopefully something for all skill levels.
+
+h3. [[Patterns]]
+
+Cookbook area for collecting patterns that are useful in writing cappuccino applications.
