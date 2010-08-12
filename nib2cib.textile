@@ -2,6 +2,9 @@ nib2cib is a command line tool designed for converting Cocoa's nibs and xibs to 
 
 h1. Building and Installing nib2cib
 
+These instructions are for building a fresh copy of nib2cib.  Depending on how new your installation is, you may already have nib2cib installed on your machine.  To check if it exists, just type "which nib2cib".  If you're only interested in using nib2cib, and you already have it installed, you can skip down to Using nib2cib.
+
+
 Since we're rebuilding Cappuccino's Build Tools, the following instructions may seem a bit redundant, but they're necessary due to the circular dependencies.  However, you'll only need to do them once:
 
 # As always, make sure you have the Tools installed from "http://cappuccino.org/download/":http://cappuccino.org/download/
@@ -19,12 +22,16 @@ Since we're rebuilding Cappuccino's Build Tools, the following instructions may 
 # $ cd $STEAM_BUILD/Cappuccino/Tools
 # $ sudo ./install-tools (install newly built tools that had dependencies on the first set of Tools)
 
-You should now be able to use nib2cib from the command line.  Note, currently this only works on Mac OS X since it uses ibtool.  For an example of how to use it, try out NibApp:
+h1. Using nib2cib
+
+nib2cib converts nibs and xib that you supply to it on the command line to cibs.  Given the new nature of this program, a good place to try it out is with NibApp:
 
 # $ cd /path/to/Cappuccino/Tools/NibApp
+# $ Copy the Cappuccino Frameworks to this directory
 # $ nib2cib HelloWorld.xib
+#  Open /path/to/Cappuccino/Tools/NibApp/index.html in your favorite browser.  
 
-There should now be a file called MainMenu.cib in the NibApp directory.  Open /path/to/Cappuccino/Tools/NibApp/index.html in your favorite browser.  
+Note: currently this only works on Mac OS X since it uses ibtool.  For an example of how to use it, try out NibApp:
 
 h1. Limitations
 
