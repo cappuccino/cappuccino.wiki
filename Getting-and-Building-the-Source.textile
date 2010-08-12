@@ -46,7 +46,8 @@ Following this initial build, when you make changes you will want to build using
 
 If you want to reinstall these though, you will have to once again run the "install" command. This is often not necessary since you can link your projects to the built version of the frameworks with the following command:
 
-$ capp gen -l -f
+ $ git clone git://github.com/280north/cappuccino.git cappuccino
+ $ capp gen -l -f
 
 h2. Trying it Out
 
