@@ -1,0 +1,16 @@
+Behavior verified on master
+code checked out on 2010-03-12
+tested on Mac OS 10.6.2 / Safari 4.0.4 and Webkit  r55891
+
+
+
+How to reproduce:
+1) Create a view with a simple table consisting of 2 columns, and a button
+2) When button is clicked, it should call setHidden:YES on one of the table columns
+3) After the table is laid out, press the button to hide the column
+
+Result:
+The column does not hide
+
+Regression:
+This functionality used to work before the recent CPTableView major changes (not sure about the exact version, but have a copy of the relevant files)
