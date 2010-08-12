@@ -14,6 +14,6 @@ h2. Medium Projects
 
 h3. Tutorials and Screencasts
 
-We can always use more of these.  We're happy to host them here on github and then eventually move them to "cappuccino.org":cappuccino.org
+We can always use more of these.  We're happy to host them here on github and then eventually move them to "cappuccino.org":cappuccino.org.
 
 h2. Difficult Projects
