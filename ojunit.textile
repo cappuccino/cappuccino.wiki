@@ -4,6 +4,12 @@ OJUnit is a simple unit test tool written in and for Objective-J. It's based on 
 
 h2. Installation Instructions
 
+h3. 0.8
+
+Since Cappuccino is now using the narwhal platform you can use the tusk package manager to install OJUnit:
+@$ tusk install ojunit@
+After that you can use *jake test* to run all the tests.
+
 h3. 0.7
 
 You should be able to just run *rake test* and then use it. If that fails, you can also try *git submodule init && git submodule update*.
