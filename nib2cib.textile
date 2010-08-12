@@ -10,11 +10,7 @@ Since we're rebuilding Cappuccino's Build Tools, the following instructions may 
 # As always, make sure you have the Tools installed from "http://cappuccino.org/download/":http://cappuccino.org/download/
 # $ cd /path/to/Cappuccino
 # $ git pull (make sure you have the latest source)
-# $ ant clean
-# $ cd Tools/steam
-# $ ant release
-# $ cd ../Install
-# $ ant release
+# $ ant clean tools
 # $ cd $STEAM_BUILD/Cappuccino/Tools
 # $ sudo sh ./install-tools (install newly built tools)
 # $ cd /path/to/Cappuccino
