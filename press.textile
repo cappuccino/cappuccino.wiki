@@ -1,1 +1,13 @@
-presssss
+h3. A tool to optimize Cappuccino applications for deployment to the web.
+
+Usage: main.j [OPTIONS] INPUT_PROJECT OUTPUT_PROJECT
+
+* @-m --main MAIN@: The relative path (from INPUT_PROJECT) to the main file (default: 'main.j')
+* @-F --framework FRAMEWORKS@: Add a frameworks directory, relative to INPUT_PROJECT (default: ['Frameworks'])
+* @-E --environment ENVIRONMENTS@: Add a platform name (default: ['W3C', 'IE7', 'IE8'])
+* @-l --flatten@: Flatten all code into a single Application.js file and attempt add script tag to index.html (useful for Adobe AIR and CDN deployment)
+* @-f --force@: Force overwriting OUTPUT_PROJECT if it exists
+* @-n --nostrip@: Do not strip any files
+* @-p --pngcrush@: Run pngcrush on all PNGs (pngcrush must be installed!)
+* @-v --verbose@: Verbose logging
+* @-h --help@: displays usage information (final option)
