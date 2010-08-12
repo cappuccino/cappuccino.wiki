@@ -1,0 +1,20 @@
+h2. Description
+
+_capp_ is a simple project creation tool for Cappuccino applications.  When creating applications, you can choose from a number of pre defined templates described in more detail below. Objective-J and Cappuccino applications don't need to be built in any way to work, but a Rakefile is provided to allow you to create compiled and optimized versions of your application.
+
+h2. Usage
+
+h4. capp <i>/path/to/your/app</i> [options]
+
+This will create a new Cappuccino project named <i>project_name</i>
+
+* <i>project_name</i> is the name of the project or the full path to where you'd like it to be placed.
+* By default, a set of the latest Cappuccino frameworks are installed with your project.  If you want to use the latest and greatest frameworks built from source however, you can use <i>-l</i> flag, which will link the project against your own built frameworks.
+
+h4. steam build [-f <i>project_file</i>]  [-t <i>target</i>]  [-c <i>configuration</i>]
+
+If you have a steam project file installed, this command will build the <i>target</i>, under the appropriate <i>configuration</i>.
+
+* <i>project_file</i> specifies the steam project file to use.  If this argument is not specified, steam will use the first steam project file it finds in the current directory.
+* <i>target</i> specifies which target to build.  If no target is listed, steam will use the first target it finds in the steam project file.
+* <i>configuration</i> specifies which configuration to use when building.  If no configuration is listed, steam will use the first configuration it finds in the steam project file.
