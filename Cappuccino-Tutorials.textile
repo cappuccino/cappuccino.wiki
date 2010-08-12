@@ -8,6 +8,7 @@ h3. Written Tutorials
 * "http://www.nice-panorama.com/Programmation/cappuccino/":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
 * "http://www.24hourapps.com/2009/02/objective-j-getting-started.html":http://www.24hourapps.com/2009/02/objective-j-getting-started.htm a getting started tutorial
 * "How to create a star rater with Cappuccino":http://journal.moritzangermann.com/2009/03/06/revised-how-to-create-a-star-rater-with-cappuccino
+* "Real Life Cappuccino Tutorial":http://blog.springenwerk.com/search/label/Cappuccino Shows step by step how I've built "this real customer application":http://blog.springenwerk.com/2009/09/my-first-cappuccino-app.html
 
 h3. Screencasts
 
