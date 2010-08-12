@@ -11,6 +11,7 @@ h3. Written Tutorials
 * "Real Life Cappuccino Tutorial":http://blog.springenwerk.com/search/label/Cappuccino Shows step by step how I've built "this real customer application":http://blog.springenwerk.com/2009/09/my-first-cappuccino-app.html
 * "Objective-J and Cappuccino":http://philippe.laval.free.fr/Programmation/Cappuccino/ Includes several tutorials including  Foundation, Appkit, Fun with CPSplitView and Using Data Serialization for Client Server Communication
 * "Intro to Cappuccino :: Quick and Dirty":http://www.wattz.net/article/intro_to_cappuccino/ Creating a simple Cappuccino Nib based app
+* "German Cappuccino Tutorials":http://cappuccinotutorials.wordpress.com/ Cappuccino Tutorials in German Language
 
 h3. Screencasts
 
