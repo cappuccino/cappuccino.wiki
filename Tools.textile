@@ -1,4 +1,4 @@
-Objective-J and Cappuccino have a number of tools that can help you develop, debug, and deploy.  You can get these tools by either building them from source, or by just downloading the "latest stable releases":"http://cappuccino.org/download".  Below are some brief descriptions and links to more detailed documentation:
+Objective-J and Cappuccino have a number of tools that can help you develop, debug, and deploy.  You can get these tools by either building them from source, or by just downloading the "latest stable releases":"http://cappuccino.org/download.  Below are some brief descriptions and links to more detailed documentation:
 
 * <b>[[nib2cib]]</b> is an experimental tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's own cib format.
 * <b>[[objj]]</b> lets you run Objective-J right on the command line, either interactively or loaded from a file.
@@ -6,3 +6,12 @@ Objective-J and Cappuccino have a number of tools that can help you develop, deb
 * <b>[[bake]]</b> and <b>[[press]]</b> make the process of compressing your code and deploying easy.
 * <b>[[objjc]]</b> can "compile" Objective-J code down to JavaScript.  You will rarely use it directly yourself but it is used by many of the optimizing tools like <b>[[steam]]</b>.
 * <b>[[ojunit]]</b> is our in house testing tool
+
+The Tools Package also includes a editing modules for the following text editors:
+
+* Coda
+* SubEthaEdit
+* TextMate
+* Vim
+
+Note that while Coda and SubEthaEdit now have built-in support for Objective-J, you should probably keep up to date with the version on our download page to not miss out on any updates.
