@@ -1,2 +1,2 @@
 * "Calendar View":http://gist.github.com/102737
-* "CPTextView":http://gist.github.com/103078
+* "CPTextView standin till the real thing is available":http://gist.github.com/103078
