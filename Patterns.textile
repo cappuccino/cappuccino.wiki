@@ -37,3 +37,9 @@ This feels like a natural fit and is something to look into.  http://couchdb.apa
 Geoffrey Grosenbach (topfunky) has started a class for directly interacting with CouchDB.
 
 * "cappuccino-couchdb":http://github.com/topfunky/cappuccino-couchdb
+
+h1. Coalescing updates
+
+If you want to have some update run only on the next iteration of the runloop, you can add it by sending a <code>performSelector:target:argument:order:modes:</code> message to the current runloop. If you use some kind of 'dirty' flag you can easily make sure it only runs as often as needed.
+
+Note that a new iteration of the runloop doesn't mean anything as far as the browsers builtin detection for unresponsive scripts is concerned so if you are running into unresponsive script errors, this technique will not fix them.
