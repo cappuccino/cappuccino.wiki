@@ -32,7 +32,11 @@ h2. Difficult Projects
 
 h3. CPTableView
 
-Needs all of NSTableView and supporting classes.  We're not going to be using NSCell's though, so we'll also need to make some decisions on exactly what to do here, at least when straight up NSView replacement isn't enough.
+Needs all of NSTableView and supporting classes.  We're not going to be using NSCell's though, so we'll also need to make some decisions on exactly what to do here, at least when straight up NSView replacement isn't enough. Some work on this is already in the repository.
+
+h3. CPBrowser
+
+Same problem as with NSTableView - as NSMatrix (which only deals with NSCells) won't get integrated into cappuccino. Some start is "in dwts fork":http://github.com/dwt/cappuccino/tree/master
 
 h3. CPText
 
