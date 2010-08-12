@@ -7,7 +7,7 @@ This will create a new Cappuccino project named <i>project_name</i>
 * <i>project_name</i> is the name of the project or the full path to where you'd like it to be placed.
 * By default, a set of the latest Cappuccino frameworks are installed with your project.  If you want to use the latest and greatest frameworks built from source however, you can use <i>-l</i> flag, which will link the project against your own built frameworks.
 
-h4. steam build [-f <i>project_file</i>] [-t <i>target</i>] [-c <i>configuration</i>]
+h4. steam build \[-f <i>project_file</i>] [-t <i>target</i>] [-c <i>configuration</i>]
 
 If you have a steam project file installed, this command will build the <i>target</i>, under the appropriate <i>configuration</i>.
 
