@@ -11,9 +11,12 @@ http://cocoadev.com/index.pl?NSURLConnection
 
 From #cappuccino,
 <pre>
-cratuki: Pilky: An example of something I was thinking about was communication between UI and the server. I'd guess that this doesn't really relate to cocoa - is that fair? But for many things, maybe we could just link to stuff on cocoadev.
+cratuki: Pilky: An example of something I was thinking about was communication
+  between UI and the server. I'd guess that this doesn't really relate to cocoa - is
+  that fair? But for many things, maybe we could just link to stuff on cocoadev.
 Pilky: communication between a "UI" and a server is pretty easy in cocoa
 Pilky: it's pretty much what one of my apps does (though it does cache it)
 Pilky: just look up anything to do with NSURLConnection
-Pilky: from what I understand, if you treat the Obj-J app as a desktop app communicating with a web server then it should work fine
+Pilky: from what I understand, if you treat the Obj-J app as a desktop app
+  communicating with a web server then it should work fine
 </pre>
