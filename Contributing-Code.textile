@@ -18,7 +18,7 @@ h1. Making changes
 
 3. If there isn't already a ticket in the Lighthouse "bug tracker":http://cappuccino.lighthouseapp.com/dashboard, create one.  This will make the bug fixing/feature adding process more open, and guarantee that two people aren't unwittingly working on the same thing. File a bug and comment that you are currently working on it.  For more information on filing bugs, see [[Filing Bugs]].  This is important because every commit should be tied to a bug on lighthouse.
 
-4. You can now proceed to make all the appropriate changes on your own git repository. After you have written and tested the new code, you need to commit it and push it to your GitHub fork. This will show you which files have changed:
+4. You can now proceed to make all the appropriate changes on your own git repository (Please read and follow the "Cappuccino Coding Style Guidelines":http://cappuccino.org/contribute/coding-style.php). After you have written and tested the new code, you need to commit it and push it to your GitHub fork. This will show you which files have changed:
 
  $ git commit
 
