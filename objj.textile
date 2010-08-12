@@ -1,5 +1,3 @@
-h1. objj
-
 h2. Description
 
 objj is a command-line interpreter and interactive console for Objective-J. Runs under Rhino, but other JavaScript engines may be swapped in (with some work)
