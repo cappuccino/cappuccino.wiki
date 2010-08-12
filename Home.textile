@@ -20,6 +20,6 @@ h3. [[Current Projects]]
 
 Links and descriptions of your current Cappuccino applications.
 
-h3. [[Component Development]]
+h3. [[Components]]
 
 Info about creating cappuccino components.
