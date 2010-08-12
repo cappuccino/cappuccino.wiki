@@ -4,7 +4,9 @@ _capp_ is a simple project creation tool for Cappuccino applications.  When crea
 
 h2. Usage
 
-capp COMMAND [ARGS] 
+capp [--version] COMMAND [ARGS] 
+
+Following are specific commands:
 
 h2. gen PATH [options]
 
