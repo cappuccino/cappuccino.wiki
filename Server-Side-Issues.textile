@@ -2,12 +2,12 @@ Since there are so many different server options, and we expect to work on all o
 
 h2. Apache on OS X
 
-When working on the Cappuccino frameworks you will need to compile them after each change, so it is convenient to symlink your test project's "Frameworks" directory to $STEAM_BUILD/Release (assuming you have set up the tools and $STEAM_BUILD environment variable):
+When working on the Cappuccino frameworks you will need to compile them after each change, so it is convenient to symlink your test project's "Frameworks" directory to $CAPP_BUILD/Release (assuming you have set up the tools and $CAPP_BUILD environment variable):
 
 <pre>
 <code>
 cd /path/to/testproject
-ln -s $STEAM_BUILD/Release Frameworks
+ln -s $CAPP_BUILD/Release Frameworks
 </code>
 </pre>
 
