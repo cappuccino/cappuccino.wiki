@@ -26,3 +26,7 @@ Cookbook area for collecting patterns that are useful in writing cappuccino appl
 h3. [[Optimizations]]
 
 Tips for optimizing Cappuccino applications.
+
+h3. [[Code Snippets]]
+
+Bits of useful code.
