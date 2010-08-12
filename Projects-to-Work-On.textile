@@ -8,7 +8,7 @@ It would be nice to get one of the standard tools working with Objective-J, such
 
 h3. Documentation
 
-We need to spruce up the docs in general.
+We need to spruce up the docs in general.  Not just content, but also make them look a little better than they currently are (hopefully the above will solve that issue).
 
 h2. Medium Projects
 
