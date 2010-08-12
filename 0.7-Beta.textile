@@ -4,7 +4,7 @@ We have finally completed the merge with the master branch and you can get 0.7 b
 
 h2. Lots of bugs, lots of bug fixes
 
-0.7 fixes a lot of bugs that are currently live on lighthouse (As well as introducing a fair number as well).  One important task before we ship 0.7 is determining exactly which bugs have been fixed and can be closed.
+0.7 fixes a lot of bugs that are currently live on lighthouse (as well as introducing a fair number as well).  One important task before we ship 0.7 is determining exactly which bugs have been fixed and can be closed.
 
 h2. Theme support
 
