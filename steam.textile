@@ -1,4 +1,5 @@
-p(#big-red). WARNING: steam is deprecated in 0.7 Beta and up. Functionality has been replaced with Rake and [[capp]]
+p(#big-red). Red here
+ WARNING: steam is deprecated in 0.7 Beta and up. Functionality has been replaced with Rake and [[capp]]
 
 h2. Description
 
