@@ -2,13 +2,17 @@ There's plenty of work left to be done on Cappuccino.  We'll try to keep this li
 
 h2. Easy Projects
 
+h3. Documentation
+
+Documentation is of the highest priority right now.  Any help documenting classes would be incredibly helpful.  Visit  "http://cappuccino.web44.net/":http://cappuccino.web44.net/ for a Cappuccino Application containing the documentation.  Written by devon.
+
 h3. Documentation Tool
 
-It would be nice to get one of the standard tools working with Objective-J, such as "doxygen":http://www.stack.nl/~dimitri/doxygen/.
+We are currently using "doxygen":http://www.stack.nl/~dimitri/doxygen/ in Objective-C mode to parse our docs.  This is working alright, but isn't perfect.  It would be nice if someone would add Objective-J support to doxygen.  It would probably not be too difficult considering the closeness of the languages.
 
 h3. Editor Modules
 
-We currently support 2 syntax highlighting modules: SubEthaEdit and TextMate.  Both could be made better, and we could add many more editors to this list.  [[SciTe]]
+We currently support 3 syntax highlighting modules: SubEthaEdit (and Coda), Vim, and TextMate.  All three could be made better, and we could add many more editors to this list.  [[SciTe]]
 
 h3. Tests
 
@@ -19,10 +23,6 @@ h3. CPString
 There are a few methods with empty implementations, and a few missing methods from the NSString class, should be relatively simple for someone to fix.
 
 h2. Medium Projects
-
-h3. Documentation
-
-We need to spruce up the docs in general.  Not just content, but also make them look a little better than they currently are (hopefully the above will solve that issue).  Visit  "http://cappuccino.web44.net/":http://cappuccino.web44.net/ for a Cappuccino Application containing the documentation.  Written by devon.
 
 h3. Tutorials and Screencasts
 
