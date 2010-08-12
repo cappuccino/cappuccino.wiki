@@ -1,5 +1,11 @@
 "TAFT":http://rubyhoedown2008.confreaks.com/05-bryan-liles-lightning-talk-tatft-test-all-the-f-in-time.html!
 
+h2. 0.7
+
+You should be able to just run *rake test* and then use it. If that fails, you can also try *git submodule init && git submodule update*.
+
+h2. Pre 0.7
+
 To use OJUnit with Cappuccino "you need its sources":http://github.com/280north/ojunit/tree/master.
 
 If you are using 0.7b you should check it out into Tools/ojunit. One way to do it is to use git submodules (however "Ross Boucher mentioned this being problematic when switching between branches":http://groups.google.com/group/objectivej/browse_thread/thread/51e90dda89a83639?hl=en  - "see Phillipe Lavalls sollution for a different way":http://www.nice-panorama.com/Programmation/cappuccino/Tutorial-objj-and-ojunit.html)
