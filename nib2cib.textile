@@ -33,3 +33,7 @@ The basic task behind nib2cib is to convert NS-classes to CP-classes.  When you 
 # File Format: nib2cib uses the 280N plist format which is optimized for the web.  The normal plist format works as well, but is not as quickly unarchived online.
 # Naming schemes: nib2cib must change all NS name references to CP name references.
 # Coordinate spaces: Most NS classes put the origin of their coordinate spaces (0,0) at the bottom left, unless they are "flipped" (isFlipped returns YES).  All CP classes behave like flipped NS classes.  nib2cib must thus convert these properties.
+
+So, for each NS-CP pair, we accomplish the conversion in the following way:
+
+# Create an NS-class in Objective-J that inherits from it's CP analogue:
