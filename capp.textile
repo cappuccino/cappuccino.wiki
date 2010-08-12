@@ -2,10 +2,9 @@ h2. Description
 
 _capp_ is a simple project creation tool for Cappuccino applications.  When creating applications, you can choose from a number of pre defined templates described in more detail below. Objective-J and Cappuccino applications don't need to be built in any way to work, but a Rakefile is provided to allow you to create compiled and optimized versions of your application.
 
-h2.Usage
+h2. Usage
 
-
-h4.capp _/path/to/your/app_ [options]
+capp _/path/to/your/app_ [options]
 
 This will create a new Cappuccino project at <i>/path/to/your/app</i>
 
