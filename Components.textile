@@ -1,0 +1,12 @@
+h3. Using image backgrounds with your own CPControl based components
+
+3 part background images can be created in your component in the following way:
+<pre>
+[CPColor colorWithPatternImage: theImage];
+</pre>
+
+where the image is defined with:
+
+<pre>
+theImage = [[CPThreePartImage alloc] initWithImageSlices:[leftImage, centerImage, rightImage] isVertical:NO];
+</pre>
