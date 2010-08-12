@@ -10,6 +10,14 @@ h3. Building a Cappuccino application
 
 The Cappuccino project templates come with a standard "Jakefile" which contains predefined steps for building your Cappuccino application.
 
+The basic build process facilitated by Jake includes:
+
+1. running all .j Objective-J source files through the objjc compiler, which outputs JavaScript
+2. bundling all compiled files into a single .sj archive (per framework/application)
+3. building image "sprites"
+
+Additional build steps, such as [[press]] and [[flatten]] can be added as desired.
+
 h4. Tasks
 
 * "release", "debug" - builds the release or debug versions of the application, respectively. The application is placed in the Build subdirectory of the project.
