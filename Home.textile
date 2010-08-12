@@ -14,6 +14,7 @@ h4. Community
 
 * Subscribe to the "mailing list":http://groups.google.com/group/objectivej/
 * Chat with us directly on the "IRC Channel":irc://irc.freenode.net#cappuccino
+* Check out what "people are working on":[[Current Projects]]
 
 We're just getting setup here on Github, so bear with us as we figure things out.  In the meantime, start playing with the code, and reading the documentation, tutorials, and demo code at:
 
