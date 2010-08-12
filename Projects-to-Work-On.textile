@@ -10,9 +10,13 @@ h3. Editor Modules
 
 We currently support 2 syntax highlighting modules: SubEthaEdit and TextMate.  Both could be made better, and we could add many more editors to this list.  [[SciTe]]
 
+h3. Tests
+
+Write some "ojunit":http://github.com/280north/ojunit tests for Foundation and AppKit. Also, improvements to ojunit itself.
+
 h3. CPString
 
-There are a few methods with empty implementations, and a few missing methods from the NSString class, should be relatively simple for someone to fix. 
+There are a few methods with empty implementations, and a few missing methods from the NSString class, should be relatively simple for someone to fix.
 
 h2. Medium Projects
 
