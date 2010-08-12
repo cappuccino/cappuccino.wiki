@@ -47,3 +47,5 @@ h2. 7. Why Cappuccino?
 h1. Get In Touch
 
 If you're confused about anything, or just want to talk to us about applying, you should stop by our IRC channel (irc.freenode.net#cappuccino). Getting to know us, and giving us a chance to get to know you, will go a long way towards making yourself a good candidate for GSoC.
+
+h5. Thanks to Wordpress for the format of this template.
