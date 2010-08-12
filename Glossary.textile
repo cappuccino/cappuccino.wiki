@@ -1,8 +1,8 @@
-* AppKit - A set APIs for writing GUI applications in Cappuccino
-* Foundation - A set of APIs for performing common tasks in Cappuccino, including collection and network classes. The "standard library" if you will.
+* *AppKit* - A set APIs for writing GUI applications in Cappuccino
+* *Foundation* - A set of APIs for performing common tasks in Cappuccino, including collection and network classes. The "standard library" if you will.
 * "*Jake*":http://github.com/280north/jake - a port of the "Rake":http://rake.rubyforge.org/ (or Make) build tool in JavaScript. Runs on Narwhal.
 * "*Narwhal*":http://narwhaljs.org/ - module system and standard library for JavaScript on the server. Used for Cappuccino's build and command line tools
-* Objective-J - A strict superset of JavaScript and the language used in Cappuccino
+* *Objective-J* - A strict superset of JavaScript and the language used in Cappuccino
 * *[[nib2cib]]* - command line tool for converting Interface Builder nibs into Cappuccino cibs.
 * *[[objj]]* - command line Objective-J interpreter, currently uses Narwhal.
 * *[[objjc]]* - command line compiler for Objective-J. Not usually invoked directly but rather through the other build tools like "Jake".
