@@ -11,7 +11,7 @@ h2. Log Providers
 * CPLogPopup - For browsers, pops up an interactive log display with numerous options.
 * CPLogConsole - For browsers with a window.console object (Firefox, Safari, Chrome, Opera?), prints to console.error, console.warn, etc.
 * CPLogAlert - For browsers, brings up an alert (blocking execution). Allows you to cancel all future CPLogAlerts until reloading application.
-*CPLogPrint - For command line applications, prints to stdout. Currently colorizes the logs (red for "fatal", yellow for "error", etc)
+* CPLogPrint - For command line applications, prints to stdout. Currently colorizes the logs (red for "fatal", yellow for "error", etc)
 
 h2. Registering log providers
 
@@ -29,4 +29,4 @@ CPLogRegister(CPLogPopup);
 
 h2. Writing your own provider
 
-The interface for log providers is very simple: CPLogPrint(aMessage, aLevel, aTitle)
+The interface for log providers is very simple: CPLogProvider(aMessage, aLevel, aTitle)
