@@ -12,7 +12,8 @@ By default objj imports it's frameworks from the installed ones located at $OBJJ
 
 Simply set OBJJ_INCLUDE_PATHS to a colon delimited list of locations to search for frameworks. For example, in .bash_profile or similar config file, add the following:
 
-[code]export OBJJ_INCLUDE_PATHS="$HOME/MyFrameworks"
+[code]
+export OBJJ_INCLUDE_PATHS="$HOME/MyFrameworks"
 [/code]
 
 If you wish to use the built Cappuccino frameworks, until a better solution is available, the easiest way to do this is to manually create a directory of symlinks, such as the following:
