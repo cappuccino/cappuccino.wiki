@@ -8,5 +8,6 @@ h3. Using image backgrounds with your own CPControl based components
 where the image is defined with:
 
 <pre>
-theImage = [[CPThreePartImage alloc] initWithImageSlices:[leftImage, centerImage, rightImage] isVertical:NO];
+theImage = [[CPThreePartImage alloc] initWithImageSlices:[leftImage, centerImage, rightImage] 
+                                                                               isVertical:NO];
 </pre>
