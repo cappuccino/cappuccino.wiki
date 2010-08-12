@@ -8,3 +8,4 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Cappuccino Demos":http://cappuccino.org/learn/demos/ ("Source":http://github.com/280north/cappuccino-demos)
 * [[Alej's Projects page]]
 * "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
+* "CP2JavaWS bridge demos":http://cp2javaws.appspot.com/
