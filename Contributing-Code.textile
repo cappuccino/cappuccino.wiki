@@ -1,9 +1,7 @@
 At Cappuccino we use github's Fork Queue to take code from outside parties, so contributing code is fairly simple.
 
 # You'll want to start by forking the main Cappuccino branch and creating your own copy.  To do this, just click the "fork" button at our "main page":http://github.com/280north/cappuccino/tree/master.  You only need to do this once, but you will occasionally have to merge your branch with the ours with the following command:
-
 $ git merge master
-
 # You can now proceed to make all the appropriate changes on your branch.  As you commit and push code to your branch, they will show up on our Fork Queue.
 # Once you feel the change is ready to be taken into the main branch, report it to the "objectivej-dev mailing list":http://groups.google.com/group/objectivej-dev.  In the email, include a brief description of the bug and the fix, as well as links to the bug on lighthouse as well as links to the appropriate commits on github.  At this point the community will have a chance to comment on the fix on the mailing list and on the github commit page.
 # Once the commit is accepted, we will merge it into the main branch.  Before we can accept any code from you though, we first need you to sign a "Contributor's License Agreement":http://cappuccino.org/contribute/cla.txt and email it to us.
