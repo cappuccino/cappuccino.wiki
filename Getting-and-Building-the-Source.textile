@@ -8,6 +8,7 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 * "Rake 0.8.4":http://rake.rubyforge.org/ is used for building Cappuccino.  There is a good chance that you already have Rake on your system, but it may not be version 0.8.4.  To check, simply type the following into your command line:
 
+ $ git clone git://github.com/280north/cappuccino.git cappuccino
  $ rake --version
 
 You should get something like the following:
@@ -46,7 +47,6 @@ Following this initial build, when you make changes you will want to build using
 
 If you want to reinstall these though, you will have to once again run the "install" command. This is often not necessary since you can link your projects to the built version of the frameworks with the following command:
 
- $ git clone git://github.com/280north/cappuccino.git cappuccino
  $ capp gen -l -f
 
 h2. Trying it Out
