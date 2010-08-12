@@ -25,3 +25,7 @@ More information about this method can be found "here":http://everything2.com/e2
 h2. Code Minimizer
 
 Someone should test the existing solutions that are out there and report back.
+
+h2. Test
+
+A good way to test downloading speeds with suggestions to speed up is to use "Yslow":http://developer.yahoo.com/yslow/
