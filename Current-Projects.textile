@@ -20,5 +20,6 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "OS X Address Book Clone":http://capp-resource-example.heroku.com ("Source":http://github.com/sant0sk1/CappResourceExample)
 * "Deep Drag and Drop Upload Example":http://davidcann.com/deepDropUpload/index.html ("Source":http://github.com/davidcann/deepDropUpload)
 * "ThatMusicApp":http://www.thatmusicapp.com
+* "Chronicle Diary and Journal":http://www.chronicle.im
 
 See also  " http://cloudomatic.com/tag/cappuccino/":http://cloudomatic.com/tag/cappuccino/
