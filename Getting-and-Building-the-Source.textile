@@ -10,7 +10,7 @@ There are a few required tools for getting and building Cappuccino.  Chances are
 
 * "Jake":http://github.com/280north/jake Jake is a JavaScript port of Rake and the build tool used by Cappuccino. This will also be installed via the bootstrap script.
 
-* "gcc":http://gcc.gnu.org/ is used to for its preprocessor.
+* "gcc":http://gcc.gnu.org/ is used for its preprocessor. If you have Mac OS X, it comes with Apple's Developer Tools.
 
 * "Doxygen":http://www.doxygen.org is *optional* and is used for generating the documentation.
 
