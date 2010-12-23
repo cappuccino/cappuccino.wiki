@@ -30,20 +30,6 @@ We can always use more of these.  We're happy to host them here on github and th
 
 h2. Difficult Projects
 
-h3. CPTableView
-
-CPTableView autoresizing needs a total rewrite. 
-We need to minimize the calls to -reloadData and implement more aggressive caching.
-Variable row heights need to be implemented, but we need to make sure it remains performant. 
-
-Initialization of the TableView could use some cleanup, as well as better cib support. 
-
-h3. CPBrowser
-
-Same problem as with NSTableView - as NSMatrix (which only deals with NSCells) won't get integrated into cappuccino. Some start is "in dwts fork":http://github.com/dwt/cappuccino/tree/master 
-I think there is an opportunity to diverge a little from the the NSBrowser API and have a consistent dataSource interface with CPOutlineView as they are both displaying heircachical data. I have a cocoa one I did a couple of years back "here":http://opensource.utr-software.com/source/connection/trunk/CKTableBasedBrowser.h that uses NSTableViews instead. ggh 
-
-
 h3. CPText
 
 The entire text subsystem: CPTextStorage, CPLayoutManager, CPTextContainer, etc.
