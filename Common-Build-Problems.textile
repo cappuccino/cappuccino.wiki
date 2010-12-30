@@ -16,5 +16,4 @@
 * "cc1obj: error: /var/folders/zz/zzzivhrRnAmviuee+++++++++++/-Caches-/com.apple.Xcode.0/SharedPrecompiledHeaders/NativeHost_Prefix-ceqtmfabknwynzftyznkcgpuzhhf/NativeHost_Prefix.pch: No such file or directory
 cc1obj: error: one or more PCH files were found, but they were invalid
 cc1obj: error: use -Winvalid-pch for more information"
-
 ** Trash the folder SharedPrecompiledHeaders/ (or just the NativeHost files in it?) and rebuild.
