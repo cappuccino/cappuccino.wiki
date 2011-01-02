@@ -1,4 +1,4 @@
-Filing bugs is the most important part of contributing to Cappuccino.  It provides a metric for measuring progress and allows the community to know what is being worked on.  "Bugs" in the context of the project refer to everything from broken aspects of the framework, to regressions, to unimplemented features. At Cappuccino we use "GitHub Issues":http://github.com/280north/cappuccino/issues to manage our bugs.  Here are a few helpful tips for filing good bugs:
+Filing bugs is the most important part of contributing to Cappuccino.  It provides a metric for measuring progress and allows the community to know what is being worked on.  "Bugs" in the context of the project refer to everything from broken aspects of the framework, to regressions, to unimplemented features. At Cappuccino we use "GitHub Issues":http://githubissues.heroku.com/#280north/cappuccino/ to manage our bugs.  Here are a few helpful tips for filing good bugs:
 
 1. *Are you up to date?* Make sure your current checkout is up to date.  The bug may have already been fixed and there is no need to report it.
 
