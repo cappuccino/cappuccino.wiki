@@ -21,5 +21,6 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Deep Drag and Drop Upload Example":http://davidcann.com/deepDropUpload/index.html ("Source":http://github.com/davidcann/deepDropUpload)
 * "ThatMusicApp":http://www.thatmusicapp.com
 * "Chronicle Diary and Journal":http://www.chronicle.im
+* "Xeo-CSS":https://www.xeo-css.com/
 
 See also  " http://cloudomatic.com/tag/cappuccino/":http://cloudomatic.com/tag/cappuccino/
