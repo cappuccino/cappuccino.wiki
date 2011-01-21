@@ -17,9 +17,15 @@ If you see a module without a description, feel free to edit the page and add it
 * "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
 * "EKSpinner":https://github.com/elii/EKSpinner -- Animated png loading animations
 * "EKSound":https://github.com/elii/EKSound -- Play audio in your browser via HTML5
+* "GrowlCappuccino":https://github.com/primalmotion/GrowlCappuccino -- Growl, for Cappuccino
 * "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc
+* "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
 * "MapKit":https://github.com/jfahrenkrug/MapKit -- Use google maps in your Cappuccino application
 * "MediaKit":https://github.com/280north/MediaKit -- Media panel with google image / flickr search
+* "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
+* "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
+* "TNKit":https://github.com/primalmotion/TNKit -- Misc widgets and helpers extracted from the Archipel Project
+* "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
 * "WyzihatKit":https://github.com/aljungberg/WyzihatKit -- Rich Text Editor (RTE)
 * "xcode-cappuccino":https://github.com/rbartolome/xcode-cappuccino -- XCode extensions for Cappuccino and Objective-j
