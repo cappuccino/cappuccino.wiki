@@ -34,6 +34,7 @@ If you see a module without a description, feel free to edit the page and add it
 * "RLOfflineDataStore":https://github.com/Me1000/RLOfflineDataStore -- A small wrapper around HTML5 localstorage and sqlstorage
 * "SCAuth":https://github.com/saikat/SCAuth -- Framework for handling authentication on the frontend of your Cappuccino application
 * "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
+* "Thrift / Cappuccino":https://github.com/fpotter/thrift/tree/master/tutorial/cappuccino -- Thrift bindings for Cappuccino
 * "TNKit":https://github.com/primalmotion/TNKit -- Misc widgets and helpers extracted from the Archipel Project
 * "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
 * "WyzihatKit":https://github.com/aljungberg/WyzihatKit -- Rich Text Editor (RTE)
