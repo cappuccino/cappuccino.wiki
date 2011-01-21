@@ -22,6 +22,8 @@ If you see a module without a description, feel free to edit the page and add it
 * "MediaKit":https://github.com/280north/MediaKit -- Media panel with google image / flickr search
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
+* "RLDatePicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino. 
+* "RLOfflineDataStore":https://github.com/Me1000/RLOfflineDataStore -- A small wrapper around HTML5 localstorage and sqlstorage
 * "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
 * "TNKit":https://github.com/primalmotion/TNKit -- Misc widgets and helpers extracted from the Archipel Project
 * "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
