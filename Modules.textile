@@ -11,7 +11,8 @@ If you see a module without a description, feel free to edit the page and add it
 * "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
 * "CappuccinoResource":https://github.com/sant0sk1/CappuccinoResource -- Framework for integrating your Cappuccino app with Ruby on Rails
 * "CoreData - Cappuccino":https://github.com/rbartolome/CoreData-Cappuccino -- A CoreData layer for Cappuccino with XCode support
-* "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items. 
+* "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
+*  "CP2JavaWS":http://sourceforge.net/projects/cp2javaws -- Cappuccino/Java remote services bridge with a GWT like syntax
 * "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
 * "CSRichTextEditor":https://github.com/ryanjafari/CSRichTextEditor -- Rich Text Editor (RTE)
 * "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
