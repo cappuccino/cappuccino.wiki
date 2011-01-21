@@ -4,11 +4,17 @@ If you see a module without a description, feel free to edit the page and add it
 
 * "cappuccino-beaconpush":https://github.com/luddep/cappuccino-beaconpush -- Cappuccino wrapper for the Beacon Push javascript client
 * "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
+* "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino. 
 * "Cappuccino-Extensions":https://github.com/sant0sk1/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
+* "CappuGeo":https://github.com/nciagra/CappuGeo — CoreLocation and MapKit for Cappuccino
 * "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
 * "CappuccinoResource":https://github.com/sant0sk1/CappuccinoResource -- Framework for integrating your Cappuccino app with Ruby on Rails
+* "CoreDate - Cappuccino":https://github.com/rbartolome/CoreData-Cappuccino -- A CoreData layer for Cappuccino with XCode support
+* "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items. 
 * "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
 * "CSRichTextEditor":https://github.com/ryanjafari/CSRichTextEditor -- Rich Text Editor (RTE)
+* "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
+* "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Mutli-browser Drag and drop file upload.
 * "EKActivityIndicatorView":https://github.com/elii/EKActivityIndicatorView -- Display loading animations with ease.
 * "EKGradientView":https://github.com/elii/EKGradientView -- Create simple gradients
 * "EKImageReflection":https://github.com/elii/EKImageReflection -- Create beautiful reflections on images
@@ -22,8 +28,8 @@ If you see a module without a description, feel free to edit the page and add it
 * "MediaKit":https://github.com/280north/MediaKit -- Media panel with google image / flickr search
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
-* "RLDatePicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino. 
 * "RLOfflineDataStore":https://github.com/Me1000/RLOfflineDataStore -- A small wrapper around HTML5 localstorage and sqlstorage
+* "SCAuth":https://github.com/saikat/SCAuth -- Framework for handling authentication on the frontend of your Cappuccino application
 * "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
 * "TNKit":https://github.com/primalmotion/TNKit -- Misc widgets and helpers extracted from the Archipel Project
 * "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
