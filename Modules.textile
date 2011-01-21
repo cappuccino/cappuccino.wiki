@@ -21,6 +21,7 @@ If you see a module without a description, feel free to edit the page and add it
 * "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
 * "EKSpinner":https://github.com/elii/EKSpinner -- Animated png loading animations
 * "EKSound":https://github.com/elii/EKSound -- Play audio in your browser via HTML5
+* "FileUpload":https://github.com/MCF/FileUpload -- A class to perform file upload
 * "GrowlCappuccino":https://github.com/primalmotion/GrowlCappuccino -- Growl, for Cappuccino
 * "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc
 * "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
