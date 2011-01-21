@@ -6,6 +6,7 @@ If you see a module without a description, feel free to edit the page and add it
 * "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
 * "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino. 
 * "Cappuccino-Extensions":https://github.com/sant0sk1/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
+* "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
 * "CappuGeo":https://github.com/nciagra/CappuGeo — CoreLocation and MapKit for Cappuccino
 * "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
 * "CappuccinoResource":https://github.com/sant0sk1/CappuccinoResource -- Framework for integrating your Cappuccino app with Ruby on Rails
