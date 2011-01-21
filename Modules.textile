@@ -1,5 +1,3 @@
-h2(#modules). "Modules":#modules
-
 Feel free to add your own frameworks to this list. Before, have a look at how others have done so, it should be a single item, with a link to the project's source code, and a short description (one line after formatting has been applied).
 
 If you see a module without a description, feel free to edit the page and add it in, any contributions are appreciated.
