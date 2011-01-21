@@ -24,8 +24,8 @@ If you see a module without a description, feel free to edit the page and add it
 * "EKSound":https://github.com/elii/EKSound -- Play audio in your browser via HTML5
 * "FileUpload":https://github.com/MCF/FileUpload -- A class to perform file upload
 * "GrowlCappuccino":https://github.com/primalmotion/GrowlCappuccino -- Growl, for Cappuccino
-* "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc
 * "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
+* "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc
 * "MapKit":https://github.com/jfahrenkrug/MapKit -- Use google maps in your Cappuccino application
 * "MediaKit":https://github.com/280north/MediaKit -- Media panel with google image / flickr search
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
