@@ -22,6 +22,10 @@ h4. Community
 * Check out the [[Current Projects]] people are working on.
 
 
+h3. [[Modules]]
+
+List of available modules / frameworks for Cappuccino
+
 h3. [[Patterns]]
 
 Cookbook area for collecting patterns that are useful in writing cappuccino applications.
