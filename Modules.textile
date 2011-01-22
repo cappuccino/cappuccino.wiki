@@ -2,49 +2,64 @@ Feel free to add your own frameworks to this list. Before, have a look at how ot
 
 If you see a module without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
-* "BeanCounter":https://github.com/chandlerkent/BeanCounter -- Metrics suite for Cappuccino projects.
-* "Blender":https://github.com/chandlerkent/Blender -- A utility to generate Cappuccino theme files from a CSS file
-* "cappuccino-beaconpush":https://github.com/luddep/cappuccino-beaconpush -- Cappuccino wrapper for the Beacon Push javascript client
-* "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
-* "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino. 
-* "Cappuccino-Extensions":https://github.com/sant0sk1/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
+h4(#widgets). "Widgets":#widgets
+* "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino.
 * "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
-* "Cappuccino-Test-Extensions":https://github.com/hammerdr/Cappuccino-Test-Extensions -- Test extensions for OJTest
-* "CappuGeo":https://github.com/nciagra/CappuGeo — CoreLocation and MapKit for Cappuccino
-* "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
-* "CappuccinoResource":https://github.com/sant0sk1/CappuccinoResource -- Framework for integrating your Cappuccino app with Ruby on Rails
-* "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
-* "CoreData - Cappuccino":https://github.com/rbartolome/CoreData-Cappuccino -- A CoreData layer for Cappuccino with XCode support
-* "CP2JavaWS":http://sourceforge.net/projects/cp2javaws -- Cappuccino/Java remote services bridge with a GWT like syntax
-* "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
 * "CSRichTextEditor":https://github.com/ryanjafari/CSRichTextEditor -- Rich Text Editor (RTE)
-* "CuCapp":https://github.com/dparnell/cucapp -- Cucumber for Cappuccino
-* "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
 * "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Mutli-browser Drag and drop file upload.
 * "EKActivityIndicatorView":https://github.com/elii/EKActivityIndicatorView -- Display loading animations with ease.
 * "EKGradientView":https://github.com/elii/EKGradientView -- Create simple gradients
 * "EKImageReflection":https://github.com/elii/EKImageReflection -- Create beautiful reflections on images
-* "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
 * "EKSpinner":https://github.com/elii/EKSpinner -- Animated png loading animations
-* "EKSound":https://github.com/elii/EKSound -- Play audio in your browser via HTML5
 * "FileUpload":https://github.com/MCF/FileUpload -- A class to perform file upload
 * "GrowlCappuccino":https://github.com/primalmotion/GrowlCappuccino -- Growl, for Cappuccino
 * "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
-* "juggernaut-cappuccino":https://github.com/fpotter/juggernaut-cappuccino -- Cappuccino wrapper for the Juggernaut browser-push service.
 * "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc
-* "MapKit":https://github.com/jfahrenkrug/MapKit -- Use google maps in your Cappuccino application
 * "MediaKit":https://github.com/280north/MediaKit -- Media panel with google image / flickr search
+* "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
+* "WyzihatKit":https://github.com/aljungberg/WyzihatKit -- Rich Text Editor (RTE)
+
+h4(#database-backend-related). "Database / backend related":#database-related
+* "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
+* "CappuccinoResource":https://github.com/sant0sk1/CappuccinoResource -- Framework for integrating your Cappuccino app with Ruby on Rails
+* "CoreData - Cappuccino":https://github.com/rbartolome/CoreData-Cappuccino -- A CoreData layer for Cappuccino with XCode support
+* "CP2JavaWS":http://sourceforge.net/projects/cp2javaws -- Cappuccino/Java remote services bridge with a GWT like syntax
+* "RLOfflineDataStore":https://github.com/Me1000/RLOfflineDataStore -- A small wrapper around HTML5 localstorage and sqlstorage
+* "Sparkes":http://github.com/66laps/sparkles -- SPARQL for Cappuccino
+* "Thrift / Cappuccino":https://github.com/fpotter/thrift/tree/master/tutorial/cappuccino -- Thrift bindings for Cappuccino
+* "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
+
+h4(#media). "Media":#media
+* "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
+* "EKSound":https://github.com/elii/EKSound -- Play audio in your browser via HTML5
+
+h4(#location). "Location":#location
+* "MapKit":https://github.com/jfahrenkrug/MapKit -- Use google maps in your Cappuccino application
+* "CappuGeo":https://github.com/nciagra/CappuGeo — CoreLocation and MapKit for Cappuccino
+
+h4(#testing-frameworks). "Testing Frameworks":#testing-frameworks
+* "Cappuccino-Test-Extensions":https://github.com/hammerdr/Cappuccino-Test-Extensions -- Test extensions for OJTest
+* "CuCapp":https://github.com/dparnell/cucapp -- Cucumber for Cappuccino
+* "OJTest":https://github.com/280north/OJTest -- Test suite for Cappuccino
+
+h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
+* "cappuccino-beaconpush":https://github.com/luddep/cappuccino-beaconpush -- Cappuccino wrapper for the Beacon Push javascript client
+* "juggernaut-cappuccino":https://github.com/fpotter/juggernaut-cappuccino -- Cappuccino wrapper for the Juggernaut browser-push service.
+* "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
+
+h4(#ide-extensions). "IDE extensions":#ide-extensions
+* "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
+* "xcode-cappuccino":https://github.com/rbartolome/xcode-cappuccino -- XCode extensions for Cappuccino and Objective-j
+
+h4(#misc). "Misc":#misc
+* "BeanCounter":https://github.com/chandlerkent/BeanCounter -- Metrics suite for Cappuccino projects.
+* "Blender":https://github.com/chandlerkent/Blender -- A utility to generate Cappuccino theme files from a CSS file
+* "Cappuccino-Extensions":https://github.com/sant0sk1/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
+* "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
+* "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
+* "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "mixpanel-cappuccino":https://github.com/fpotter/mixpanel-cappuccino -- A Cappuccino wrapper around MixPanel's Javascript API
-* "OJTest":https://github.com/280north/OJTest -- Test suite for Cappuccino
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
-* "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
-* "RLOfflineDataStore":https://github.com/Me1000/RLOfflineDataStore -- A small wrapper around HTML5 localstorage and sqlstorage
 * "SCAuth":https://github.com/saikat/SCAuth -- Framework for handling authentication on the frontend of your Cappuccino application
-* "Sparkes":http://github.com/66laps/sparkles -- SPARQL for Cappuccino
-* "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
-* "Thrift / Cappuccino":https://github.com/fpotter/thrift/tree/master/tutorial/cappuccino -- Thrift bindings for Cappuccino
 * "TNKit":https://github.com/primalmotion/TNKit -- Misc widgets and helpers extracted from the Archipel Project
-* "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
-* "WyzihatKit":https://github.com/aljungberg/WyzihatKit -- Rich Text Editor (RTE)
-* "xcode-cappuccino":https://github.com/rbartolome/xcode-cappuccino -- XCode extensions for Cappuccino and Objective-j
