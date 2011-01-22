@@ -11,6 +11,7 @@ h4(#widgets). "Widgets":#widgets
 * "EKGradientView":https://github.com/elii/EKGradientView -- Create simple gradients
 * "EKImageReflection":https://github.com/elii/EKImageReflection -- Create beautiful reflections on images
 * "EKSpinner":https://github.com/elii/EKSpinner -- Animated png loading animations
+* "facebookkit":https://github.com/280north/facebookkit -- Objective-J Facebook Connect Framework
 * "FileUpload":https://github.com/MCF/FileUpload -- A class to perform file upload
 * "GrowlCappuccino":https://github.com/primalmotion/GrowlCappuccino -- Growl, for Cappuccino
 * "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
