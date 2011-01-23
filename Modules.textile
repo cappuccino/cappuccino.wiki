@@ -16,6 +16,7 @@ h4(#widgets). "Widgets":#widgets
 * "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
 * "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc
 * "MediaKit":https://github.com/280north/MediaKit -- Media panel with google image / flickr search
+* "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "WyzihatKit":https://github.com/aljungberg/WyzihatKit -- Rich Text Editor (RTE)
 
@@ -59,7 +60,6 @@ h4(#misc). "Misc":#misc
 * "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
 * "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
 * "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
-* "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "mixpanel-cappuccino":https://github.com/fpotter/mixpanel-cappuccino -- A Cappuccino wrapper around MixPanel's Javascript API
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
 * "SCAuth":https://github.com/saikat/SCAuth -- Framework for handling authentication on the frontend of your Cappuccino application
