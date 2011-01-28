@@ -49,9 +49,10 @@ h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
 * "juggernaut-cappuccino":https://github.com/fpotter/juggernaut-cappuccino -- Cappuccino wrapper for the Juggernaut browser-push service.
 * "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
 
-h4(#ide-extensions). "IDE extensions":#ide-extensions
+h4(#ide-extensions). "IDE Rxtentions And Development":#ide-extensions
 * "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
 * "xcode-cappuccino":https://github.com/rbartolome/xcode-cappuccino -- XCode extensions for Cappuccino and Objective-j
+* "Automatically Nib2Cib":https://gist.github.com/799190 --  Script that will automatically nib2cib your nib/xibs when you save them. 
 
 h4(#misc). "Misc":#misc
 * "BeanCounter":https://github.com/chandlerkent/BeanCounter -- Metrics suite for Cappuccino projects.
