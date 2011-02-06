@@ -58,6 +58,7 @@ h4(#misc). "Misc":#misc
 * "BeanCounter":https://github.com/chandlerkent/BeanCounter -- Metrics suite for Cappuccino projects.
 * "Blender":https://github.com/chandlerkent/Blender -- A utility to generate Cappuccino theme files from a CSS file
 * "Cappuccino-Extensions":https://github.com/sant0sk1/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
+* "Cappuccino XML2JSON":https://github.com/Me1000/Cappuccino-XML2JSON -- An Objective-J class for converting XML to a CPDictionary or JS Object.
 * "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
 * "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
 * "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
