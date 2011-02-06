@@ -31,9 +31,9 @@ And answer most of the prompts with "yes". It will install narwhal, browerjs, ja
 
 h2. Building the Source
 
-Before you can build Cappuccino you will need to set up one environment variable: @$CAPP_BUILD@.  Normally, [[capp]] puts build products in their project directory, but Cappuccino expects all products to be in one place.  Put the following in your .bash_login or .profile or wherever you like to place your environment variables:
+Before you build Cappuccino you should set up one environment variable: @$CAPP_BUILD@. By setting this variable, [[capp]] will be able to (optionally) use the version of Cappuccino you build instead of the pre-built version. Put the following in your .bash_login or .profile or wherever you like to place your environment variables:
 
- @$ export CAPP_BUILD="/path/to/wherever/you/want/build/products/to/go"@
+@$ export CAPP_BUILD="/path/to/wherever/you/want/build/products/to/go"@
 
 Now you will want to install the tools and build Cappuccino. Simply perform the following:
 
