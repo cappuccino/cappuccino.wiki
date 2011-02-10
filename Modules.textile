@@ -30,6 +30,7 @@ h4(#database-backend-related). "Database / backend related":#database-related
 * "Sparkes":http://github.com/66laps/sparkles -- SPARQL for Cappuccino
 * "Thrift / Cappuccino":https://github.com/fpotter/thrift/tree/master/tutorial/cappuccino -- Thrift bindings for Cappuccino
 * "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
+* "RestfulCappucino":https://github.com/orlaqp/RestfulCappuccino -- Access RoR RESTful web services, CRUD operations can be Sync or Async
 
 h4(#media). "Media":#media
 * "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
