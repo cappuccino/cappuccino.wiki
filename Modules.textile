@@ -63,8 +63,8 @@ h4(#misc). "Misc":#misc
 * "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
 * "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
 * "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
+* "FastStartLogin":https://github.com/davidcann/FastStartLogin -- Simulate faster load time by letting the user login while Cappuccino is downloading
 * "mixpanel-cappuccino":https://github.com/fpotter/mixpanel-cappuccino -- A Cappuccino wrapper around MixPanel's Javascript API
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
 * "SCAuth":https://github.com/saikat/SCAuth -- Framework for handling authentication on the frontend of your Cappuccino application
 * "TNKit":https://github.com/primalmotion/TNKit -- Misc widgets and helpers extracted from the Archipel Project
-* "FastStartLogin":https://github.com/davidcann/FastStartLogin -- Simulate faster load time by letting the user login while Cappuccino is downloading
