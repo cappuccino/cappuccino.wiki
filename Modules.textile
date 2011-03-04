@@ -43,8 +43,8 @@ h4(#location). "Location":#location
 h4(#testing-frameworks). "Testing Frameworks":#testing-frameworks
 * "Cappuccino-Test-Extensions":https://github.com/hammerdr/Cappuccino-Test-Extensions -- Test extensions for OJTest
 * "CuCapp":https://github.com/dparnell/cucapp -- Cucumber for Cappuccino
-* "OJTest":https://github.com/280north/OJTest -- Test suite for Cappuccino
 * "ojspec":https://github.com/shadowfiend/ojspec -- Port of RSpec to Objective-J
+* "OJTest":https://github.com/280north/OJTest -- Test suite for Cappuccino
 
 h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
 * "cappuccino-beaconpush":https://github.com/luddep/cappuccino-beaconpush -- Cappuccino wrapper for the Beacon Push javascript client
