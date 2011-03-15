@@ -13,6 +13,7 @@ h4. Contributing
 * [[Filing bugs]] is the easiest and most helpful way to contribute.
 * Check out the [[Projects to Work On]]
 * Instructions on [[Getting and Building the Source]] and [[Contributing Code]]
+* Write [[Documentation]]
 * Have a look "at the build server":http://build.cappuccino.org/ to see the state of the current HEAD
 
 h4. Community
