@@ -62,6 +62,7 @@ h4(#misc). "Misc":#misc
 * "Cappuccino-Extensions":https://github.com/sant0sk1/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
 * "Cappuccino XML2JSON":https://github.com/Me1000/Cappuccino-XML2JSON -- An Objective-J class for converting XML to a CPDictionary or JS Object.
 * "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
+* "CPWindow Animations":https://gist.github.com/937268 -- Beautiful customizable open and close animations for CPWindow.
 * "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
 * "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
 * "FastStartLogin":https://github.com/davidcann/FastStartLogin -- Simulate faster load time by letting the user login while Cappuccino is downloading
