@@ -56,3 +56,5 @@ ojtest Tests/AppKit/CGGradientTest.j
 ```
 
 Rinse and repeat.
+
+There is also a bash alias for doing this: https://gist.github.com/955379
