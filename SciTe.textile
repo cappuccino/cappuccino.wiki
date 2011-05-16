@@ -1,5 +1,5 @@
 Here's a modification to the cpp.properties file in the SciTe distribution:
-<pre>
+```
 # Define SciTE settings for C++, C, C#, Ch, Java, IDL, JavaScript, Flash (ActionScript 2) files.
 
 # sma files are Small script (C-like)
@@ -325,5 +325,4 @@ command.go.*.ch=ch -u $(FileNameExt)
 
 command.compile.*.as=mtasc -strict $(FileNameExt)
 command.build.*.as=mtasc -strict *.as
-
-</pre>
+```
