@@ -54,7 +54,7 @@ h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
 h4(#ide-extensions). "IDE Extensions And Development":#ide-extensions
 * "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
 * "xcode-cappuccino":https://github.com/rbartolome/xcode-cappuccino -- XCode extensions for Cappuccino and Objective-j
-* "Automatically Nib2Cib":https://gist.github.com/799190 --  Script that will automatically nib2cib your nib/xibs when you save them. 
+* "Automatically Nib2Cib":https://gist.github.com/799190 --  Script that will automatically nib2cib your nib/xibs when you save them. (NOTE: This functionality is now built in to nib2cib).
 
 h4(#misc). "Misc":#misc
 * "BeanCounter":https://github.com/chandlerkent/BeanCounter -- Metrics suite for Cappuccino projects.
