@@ -131,9 +131,9 @@ Changes:
 - NEW: Open JDK support for installing tool chain
 - Various bug fixes to many classes
 
-Deprecated:
-- setDefaultButton: for CPButton now must be called on CPWindow instead or you can set the button's key equivalent to CPCarriageReturnCharacter
-- Selected theme state for TableView theme state is now CPThemeStateSelectedTableDataView
-- CPAlert deprecated setWindowStyle: in favor of setTheme:
-- CPCollectionView: rectForItemAtIndex: and rectForItemsAtIndexes: have been deprecated
-- Deprecated: Binding to objectValue is no longer the same as binding to value
+- Deprecated:
+    - setDefaultButton: for CPButton now must be called on CPWindow instead or you can set the button's key equivalent to CPCarriageReturnCharacter
+    - Selected theme state for TableView theme state is now CPThemeStateSelectedTableDataView
+    - CPAlert deprecated setWindowStyle: in favor of setTheme:
+    - CPCollectionView: rectForItemAtIndex: and rectForItemsAtIndexes: have been deprecated
+    - Deprecated: Binding to objectValue is no longer the same as binding to value
