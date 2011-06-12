@@ -22,7 +22,6 @@ h4. Community
 * Chat with us directly on the "IRC Channel":irc://irc.freenode.net#cappuccino
 * Check out the [[Current Projects]] people are working on.
 
-
 h3. [[Modules]]
 
 List of available modules / frameworks for Cappuccino
@@ -38,3 +37,7 @@ Tips for optimizing Cappuccino applications.
 h3. [[Code Snippets]]
 
 Bits of useful code. 
+
+h3. [[Releases]]
+
+Changelist for each release
