@@ -39,7 +39,7 @@ Now you will want to install the tools and build Cappuccino. Simply perform the 
 
 @$ cd path/to/cappuccino@
 
-@$ jake sudo-install@
+@$ jake install@
 
 This may take a little while, since it is not only building Cappuccino itself, but all the [[Tools]] as well, and installing them incrementally.  Once it is completed though, you should have all the latest tools installed as well as a freshly built copy of Cappuccino.
 
