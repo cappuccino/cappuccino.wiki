@@ -1,3 +1,0 @@
-When you click a button that saves data, or submits information to somewhere, what event does that button activate?  This page will address these issues.
-
-You can of course do what you want, but probably the easiest way is to just get XMLHttpRequests going, which can be seen "in the flickr example":http://github.com/280north/cappuccino-demos/tree/master in the AppController.j
