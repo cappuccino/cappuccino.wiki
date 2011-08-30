@@ -18,7 +18,7 @@ h2. Getting the Source
 
 Getting the source is easy:
 
-@$ git clone git://github.com/cappuccino/cappuccino.git.git cappuccino@
+@$ git clone git://github.com/cappuccino/cappuccino.git cappuccino@
 
 h2. Bootstrapping
 

@@ -27,7 +27,7 @@ tusk install shrinksafe
 ## clone cappuccino and install it into the local narwhal installation. Directory where you do this
 ## is unimportant, so long you know where it is!
 cd ~/gitrepos
-git clone https://github.com/cappuccino/cappuccino.git.git
+git clone https://github.com/cappuccino/cappuccino.git
 cd cappuccino
 
 ## install cappuccino as tusk package into the local directory as defined above.
