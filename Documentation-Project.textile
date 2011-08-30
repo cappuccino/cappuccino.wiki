@@ -3,7 +3,7 @@ This page holds information about the project to improve Cappuccino documentatio
 h1. In Code
 
 * Add aliases @ignore and @endignore as are more readable than @cond @endcond
-* Doxygen "standard doc style guide":http://wiki.github.com/280north/cappuccino/documentation-style-guide
+* Doxygen "standard doc style guide":http://wiki.github.com/cappuccino/cappuccino/documentation-style-guide
 * Find and fix reason for occasional missing class methods.
 * Look into adding custom header and footer, especially to allow the docs on the website to take on a look and feel more similar to the website (but simpler to make sure readability is not sacrificied)
 * Play with other more intuitive (?) doxygen document layouts (editable by modifying the layout XML)

@@ -31,4 +31,4 @@ What you probably did: Perhaps you forgot to initialize a variable (in init?), t
 
 h2. Access to restricted URI denied" code: "1012
 
-What it means: You are trying to access a resource from another domain. Firefox's security restrictions prevent that. You can either set the   security restrictions to false (See  "Developing locally in Firefox 3":http://wiki.github.com/280north/cappuccino/developing-locally-in-firefox-3), you can mount the code in an application server, or you can use JSONP connections instead of CPURLConnections.
+What it means: You are trying to access a resource from another domain. Firefox's security restrictions prevent that. You can either set the   security restrictions to false (See  "Developing locally in Firefox 3":http://wiki.github.com/cappuccino/cappuccino/developing-locally-in-firefox-3), you can mount the code in an application server, or you can use JSONP connections instead of CPURLConnections.

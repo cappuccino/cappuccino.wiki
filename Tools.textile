@@ -1,4 +1,4 @@
-Objective-J and Cappuccino have a comprehensive set of tools to help you develop, debug, and deploy your Cappuccino applicartion.  You can get these tools by either building them from "source":http://github.com/280north/cappuccino, or by downloading the "latest stable releases":http://cappuccino.org/download.  Below are some brief descriptions and links to more detailed documentation:
+Objective-J and Cappuccino have a comprehensive set of tools to help you develop, debug, and deploy your Cappuccino applicartion.  You can get these tools by either building them from "source":http://github.com/cappuccino/cappuccino.git, or by downloading the "latest stable releases":http://cappuccino.org/download.  Below are some brief descriptions and links to more detailed documentation:
 
 * <b>[[jake]]</b> is a generic build tool (similar to Make, Rake, Ant, Scons, etc) written in JavaScript, used to manage the Cappuccino build processes.
 * <b>[[press]]</b> is run on your built application before deploying to strip unused files.
