@@ -6,7 +6,7 @@ What has to happen is that narwhal and all required packages need to be reinstal
 ## create directory for a new installation of narwhal. This can be any new directory.
 mkdir ~/.narwhal
 cd ~/.narwhal
-git clone git://github.com/280north/narwhal.git
+git clone git://github.com/cappuccino/narwhal.git
 cd narwhal/
 
 ## add the new narwhal bin to the front of the command path.
@@ -27,7 +27,7 @@ tusk install shrinksafe
 ## clone cappuccino and install it into the local narwhal installation. Directory where you do this
 ## is unimportant, so long you know where it is!
 cd ~/gitrepos
-git clone https://github.com/280north/cappuccino.git
+git clone https://github.com/cappuccino/cappuccino.git
 cd cappuccino
 
 ## install cappuccino as tusk package into the local directory as defined above.
@@ -36,7 +36,7 @@ jake install
 
 ## OJTest to run the cappuccino tests. Needs to be installed after cappuccino 
 ## since ojtest has a objective-j dependency.
-tusk install https://github.com/280north/OJTest/zipball/latest
+tusk install https://github.com/cappuccino/OJTest/zipball/latest
 
 ## run all the tests inside the cappuccino installation
 jake test-only

@@ -12,7 +12,7 @@ We currently support 3 syntax highlighting modules: SubEthaEdit (and Coda), Vim,
 
 h3. Tests
 
-Write some "ojunit":http://github.com/280north/ojunit tests for Foundation and AppKit. Also, improvements to ojunit itself.
+Write some "ojunit":http://github.com/cappuccino/ojunit tests for Foundation and AppKit. Also, improvements to ojunit itself.
 
 h3. CPString
 

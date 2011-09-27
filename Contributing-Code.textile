@@ -2,21 +2,21 @@ At Cappuccino we use github's Fork Queue to take code from outside parties, so c
 
 h1. Create your own fork of the repository
 
-1. You'll want to start by forking the main Cappuccino branch and creating your own copy.  To do this, just click the "fork" button at our "main page":http://github.com/280north/cappuccino/tree/master.  You only need to do this once, and you can clone your forked repository to your local machine by doing the following:
+1. You'll want to start by forking the main Cappuccino branch and creating your own copy.  To do this, just click the "fork" button at our "main page":http://github.com/cappuccino/cappuccino/tree/master.  You only need to do this once, and you can clone your forked repository to your local machine by doing the following:
 
  $ git clone git@github.com:yourusername/cappuccino.git
 
 Note that this URL is what is listed as "Your Clone URL" and not "Public Clone URL".
 
-2. This will clone your fork to your local machine, not the 280north master. In order to tell your local repository to sync with the 280north master, you'll want to do the following:
+2. This will clone your fork to your local machine, not the cappuccino master. In order to tell your local repository to sync with the cappuccino master, you'll want to do the following:
 
  $ cd cappuccino
- $ git remote add upstream git://github.com/280north/cappuccino.git
+ $ git remote add upstream git://github.com/cappuccino/cappuccino.git
  $ git fetch upstream
 
 h1. Making changes
 
-3. If there isn't already a ticket in the github "bug tracker":http://github.com/280north/cappuccino/issues, create one.  This will make the bug fixing/feature adding process more open, and guarantee that two people aren't unwittingly working on the same thing. File a bug and comment that you are currently working on it.  For more information on filing bugs, see [[Filing Bugs]].  This is important because every commit should be tied to a bug on github.
+3. If there isn't already a ticket in the github "bug tracker":http://github.com/cappuccino/cappuccino/issues, create one.  This will make the bug fixing/feature adding process more open, and guarantee that two people aren't unwittingly working on the same thing. File a bug and comment that you are currently working on it.  For more information on filing bugs, see [[Filing Bugs]].  This is important because every commit should be tied to a bug on github.
 
 4. You can now proceed to make all the appropriate changes on your own git repository (Please read and follow the "Cappuccino Coding Style Guidelines":http://cappuccino.org/contribute/coding-style.php). After you have written and tested the new code, you need to commit it and push it to your GitHub fork. This will show you which files have changed:
 
@@ -43,7 +43,7 @@ h1. Keeping your fork in sync
 
 <b>Update:</b> GitHub has now released a new Fast Forward option for keeping forks in sync. It's as simple as just clicking the Fast Forward button on your fork, but here is "more info":http://github.com/blog/266-fast-forward-your-fork . When using this, you can ignore step 2, 7, and 8.
 
-7. You'll want to keep your local repository in sync with the 280north master, so you always have the latest version:
+7. You'll want to keep your local repository in sync with the cappuccino master, so you always have the latest version:
 
  $ git pull upstream master
 
