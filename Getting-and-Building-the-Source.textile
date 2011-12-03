@@ -60,4 +60,20 @@ To see if everything worked, you can create a new Cappuccino test project linked
 @$ capp gen TestProject -l@
 
 Now run TestProject/index.html in your favorite browser and you should be all set to start hacking away on Cappuccino!
-If you are using Firefox see "Developing locally in Firefox":http://wiki.github.com/cappuccino/cappuccino/developing-locally-in-firefox-3 for further instructions. 
+If you are using Firefox see "Developing locally in Firefox":http://wiki.github.com/cappuccino/cappuccino/developing-locally-in-firefox-3 for further instructions.
+
+h2. Keeping up to date
+
+To keep your local copy up to date with changes made on Github first get the latest version of the source code:
+
+<pre>
+$ git fetch
+$ git merge origin/master
+</pre>
+
+Rebuild Cappuccino:
+
+<pre>
+$ jake clobber
+$ jake install
+</pre>
