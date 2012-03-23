@@ -18,7 +18,7 @@ h4(#widgets). "Widgets":#widgets
 * "MediaKit":https://github.com/cappuccino/MediaKit -- Media panel with google image / flickr search
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
-* "WyzihatKit":https://github.com/aljungberg/WyzihatKit -- Rich Text Editor (RTE)
+* "WKTextView":https://github.com/wireload/WKTextView -- Rich Text Editor (RTE)
 
 h4(#database-backend-related). "Database / backend related":#database-related
 * "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
@@ -33,6 +33,7 @@ h4(#database-backend-related). "Database / backend related":#database-related
 * "RestfulCappucino":https://github.com/orlaqp/RestfulCappuccino -- Access RoR RESTful web services, CRUD operations can be Sync or Async
 * "CPActiveRecord":https://github.com/nciagra/Cappuccino-Extensions/blob/master/CPActiveRecord.j
 * "Cappusance":https://github.com/daboe01/cappusance -- textual GUI builder with ORM in the spirit of EOF
+* "Ratatosk":https://github.com/wireload/Ratatosk -- a Cappuccino remote object proxy for RESTful APIs with caching, lazy loading, backend independence
 
 h4(#media). "Media":#media
 * "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
