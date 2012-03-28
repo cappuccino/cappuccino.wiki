@@ -11,7 +11,9 @@ Note that this URL is what is listed as "Your Clone URL" and not "Public Clone U
 2. This will clone your fork to your local machine, not the cappuccino master. In order to tell your local repository to sync with the cappuccino master, you'll want to do the following:
 
  $ cd cappuccino
+
  $ git remote add upstream git://github.com/cappuccino/cappuccino.git
+
  $ git fetch upstream
 
 h1. Making changes
@@ -25,6 +27,7 @@ h1. Making changes
 You can do either of the following to commit the files you have changed:
 
  $ git add File1.j File2.j File3.j
+
  $ git commit
 
 or
