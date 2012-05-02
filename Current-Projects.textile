@@ -26,6 +26,7 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Cappuccino Twitter Client":http://github.com/justinfreitag/Cappuccino-Twitter-Client
 * "OS X Address Book Clone":http://capp-resource-example.heroku.com
 * "Spot Specific Apps a la Carte":http://maker.spotspecific.com/
+* "Stock&Dégust'":http://www.stocketdegust.com (french only for the moment)
 
 * "Cappuccino Demos":http://cappuccino.org/learn/demos/ ("Source":http://github.com/cappuccino/cappuccino-demos)
 
