@@ -27,7 +27,7 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "OS X Address Book Clone":http://capp-resource-example.heroku.com
 * "Spot Specific Apps a la Carte":http://maker.spotspecific.com/
 * "Stock&Dégust'":http://www.stocketdegust.com (french only for the moment)
-
+* "STAGE.": http://www.facebook.com/stage.applications (currently in development)
 * "Cappuccino Demos":http://cappuccino.org/learn/demos/ ("Source":http://github.com/cappuccino/cappuccino-demos)
 
 See also  " http://cloudomatic.com/tag/cappuccino/":http://cloudomatic.com/tag/cappuccino/
