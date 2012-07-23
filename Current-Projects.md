@@ -29,5 +29,6 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Stock&Dégust'":http://www.stocketdegust.com (french only for the moment)
 * "STAGE.": [http://www.facebook.com/stage.applications](http://www.facebook.com/stage.applications) (currently in development)
 * "Cappuccino Demos": http://cappuccino.org/learn/demos/ ("Source":http://github.com/cappuccino/cappuccino-demos)
+* "Flatter Files" http://www.flatterfiles.com
 
 See also  " http://cloudomatic.com/tag/cappuccino/":http://cloudomatic.com/tag/cappuccino/
