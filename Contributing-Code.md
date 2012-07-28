@@ -39,7 +39,7 @@ At Cappuccino we use github’s pull requests to integrate code from outside par
 
     **IMPORTANT:** You **must** follow the [Cappuccino Coding Style Guidelines](http://cappuccino.org/contribute/coding-style.php) when submitting code for inclusion in Cappuccino. Please use the `capp_lint` tool (in cappuccino/Tools/capp_lint) to check your code, or if you are using Sublime Text 2 as your editor, you can use the SublimeLinter plugin, which has capp_lint built in. We're sorry, but we cannot accept code that does not conform to our coding guidelines.
 
-1. If your code makes any functional changes to a Foundation class, please add a suitable test in `cappuccino/Tests/Foundation`. If your code makes any functional changes to an AppKit class, please modify an existing test app in `cappuccino/Tests/Manual` or add a new test app if necessary.
+1. If your code makes any functional changes to a Foundation class, please add a suitable test in `cappuccino/Tests/Foundation`. If your code makes any functional changes to an AppKit class, modify or add a suitable test in `cappuccino/Tests/AppKit`. If your change does not unit test well you can modify one of the manual tests in `cappuccino/Tests/Manual` or add a new test app if necessary.
 
 1. After you have written and tested your code, commit your changes. Please give your commit(s) messages that are descriptive as possible.
 
