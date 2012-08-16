@@ -2,6 +2,7 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 
 * "Archipel":http://archipelproject.org
 * "GitHub Issues":http://githubissues.heroku.com/
+* "Lights Off":http://cappuccino.org/learn/demos/LightsOff/
 * "Mockingbird":http://www.gomockingbird.com/
 * "Checkout 3's Enstore":http://enstore.com
 * "almost.at":http://almost.at/
@@ -9,8 +10,6 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Xeo-CSS":https://www.xeo-css.com/
 * "Picnshow":http://www.picnshow.com/
 * "a Cappuccino front end for Rdio®":http://www.uhoo.us/
-
-* "Lights Off":http://cappuccino.org/learn/demos/LightsOff/
 * "AppStore WebApp":http://bryton.hu/AppStore/
 * "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
 * "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
