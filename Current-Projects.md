@@ -1,4 +1,6 @@
-I think it would be a great source of feedback and mutual collaboration if we placed links of our current Cappuccino projects on this page. It could be just so others could look at our code to get ideas, or so they could give of feedback on how something should be done. The projects need not be finished or publishable just plainly there for all to see, comment and collaborate. This, of course, until the official documentation grows enough for someone to start working on cappuccino without too much hassle. 
+This page hosts a sample of ongoing Cappuccino projects for inspiration and for a chance for projects to receive feedback and mutual collaboration.
+
+Feel free to add your own projects to this page. The projects need not be finished or publishable, but they do need to work for all to see, comment and collaborate.
 
 * "Archipel":http://archipelproject.org
 * "GitHub Issues":http://githubissues.heroku.com/
@@ -8,7 +10,7 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "TimeTable":http://timetableapp.com/
 * "Xeo-CSS":https://www.xeo-css.com/
 * "Picnshow":http://www.picnshow.com/
-* "a Cappuccino front end for Rdio®":http://www.uhoo.us/
+* "Cappuccino front end for Rdio®":http://www.uhoo.us/
 * "CP2JavaWS bridge demos":http://cp2javaws.appspot.com/
 * "Movie Notes":http://peepcode.com/system/uploads/screenshots/MovieNotes-20090707-225620.png
 * "GradientApp":http://gradient.jpoz.net/
