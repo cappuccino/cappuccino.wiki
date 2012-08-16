@@ -11,7 +11,6 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Xeo-CSS":https://www.xeo-css.com/
 * "Picnshow":http://www.picnshow.com/
 * "Cappuccino front end for Rdio®":http://www.uhoo.us/
-* "CP2JavaWS bridge demos":http://cp2javaws.appspot.com/
 * "Movie Notes":http://peepcode.com/system/uploads/screenshots/MovieNotes-20090707-225620.png
 * "GradientApp":http://gradient.jpoz.net/
 * "That Big Shop":http://www.thatbigshop.com/
@@ -26,5 +25,10 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
 * "Checkout 3's Enstore":http://enstore.com
 
-
 See also  " http://cloudomatic.com/tag/cappuccino/":http://cloudomatic.com/tag/cappuccino/
+
+### Broken Apps
+
+Are these your apps? They might not be working so please take a look.
+
+* "CP2JavaWS bridge demos":http://cp2javaws.appspot.com/
