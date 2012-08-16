@@ -5,7 +5,6 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "almost.at":http://almost.at/
 * "TimeTable":http://timetableapp.com/
 * "GitHub Issues":http://githubissues.heroku.com/
-* "Chronicle Diary and Journal":http://www.chronicle.im
 * "Archipel":http://archipelproject.org
 * "ThatMusicApp":http://www.thatmusicapp.com
 * "Xeo-CSS":https://www.xeo-css.com/
