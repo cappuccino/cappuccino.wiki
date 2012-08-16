@@ -6,7 +6,6 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "Checkout 3's Enstore":http://enstore.com
 * "almost.at":http://almost.at/
 * "TimeTable":http://timetableapp.com/
-* "ThatMusicApp":http://www.thatmusicapp.com
 * "Xeo-CSS":https://www.xeo-css.com/
 * "Picnshow":http://www.picnshow.com/
 * "a Cappuccino front end for Rdio®":http://www.uhoo.us/
