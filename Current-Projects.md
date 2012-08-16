@@ -4,14 +4,11 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "GitHub Issues":http://githubissues.heroku.com/
 * "Lights Off":http://cappuccino.org/learn/demos/LightsOff/
 * "Mockingbird":http://www.gomockingbird.com/
-* "Checkout 3's Enstore":http://enstore.com
 * "almost.at":http://almost.at/
 * "TimeTable":http://timetableapp.com/
 * "Xeo-CSS":https://www.xeo-css.com/
 * "Picnshow":http://www.picnshow.com/
 * "a Cappuccino front end for Rdio®":http://www.uhoo.us/
-* "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
-* "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
 * "CP2JavaWS bridge demos":http://cp2javaws.appspot.com/
 * "Movie Notes":http://peepcode.com/system/uploads/screenshots/MovieNotes-20090707-225620.png
 * "GradientApp":http://gradient.jpoz.net/
@@ -23,5 +20,9 @@ I think it would be a great source of feedback and mutual collaboration if we pl
 * "STAGE.": [http://www.facebook.com/stage.applications](http://www.facebook.com/stage.applications) (currently in development)
 * "Cappuccino Demos": http://cappuccino.org/learn/demos/ ("Source":http://github.com/cappuccino/cappuccino-demos)
 * "Flatter Files" http://www.flatterfiles.com
+* "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
+* "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
+* "Checkout 3's Enstore":http://enstore.com
+
 
 See also  " http://cloudomatic.com/tag/cappuccino/":http://cloudomatic.com/tag/cappuccino/
