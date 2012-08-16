@@ -1,11 +1,11 @@
 I think it would be a great source of feedback and mutual collaboration if we placed links of our current Cappuccino projects on this page. It could be just so others could look at our code to get ideas, or so they could give of feedback on how something should be done. The projects need not be finished or publishable just plainly there for all to see, comment and collaborate. This, of course, until the official documentation grows enough for someone to start working on cappuccino without too much hassle. 
 
+* "Archipel":http://archipelproject.org
+* "GitHub Issues":http://githubissues.heroku.com/
 * "Mockingbird":http://www.gomockingbird.com/
 * "Checkout 3's Enstore":http://enstore.com
 * "almost.at":http://almost.at/
 * "TimeTable":http://timetableapp.com/
-* "GitHub Issues":http://githubissues.heroku.com/
-* "Archipel":http://archipelproject.org
 * "ThatMusicApp":http://www.thatmusicapp.com
 * "Xeo-CSS":https://www.xeo-css.com/
 * "Picnshow":http://www.picnshow.com/
