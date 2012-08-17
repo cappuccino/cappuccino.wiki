@@ -4,6 +4,7 @@ Feel free to add your own projects to this page. The projects need not be finish
 
 * "Archipel": http://archipelproject.org
 * "GitHub Issues": http://githubissues.heroku.com/
+* "Checkout 3's Enstore": http://enstore.com
 * "Lights Off": http://cappuccino.org/learn/demos/LightsOff/
 * "Mockingbird": http://www.gomockingbird.com/
 * "almost.at": http://almost.at/
@@ -20,7 +21,6 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Spot Specific Apps a la Carte": http://maker.spotspecific.com/
 * "Alos' XYZRadio": http://github.com/Alos/xyzradio/wikis 
 * "DEVONthink web interface": http://www.devon-technologies.com/products/devonthink/
-* "Checkout 3's Enstore": http://enstore.com
 
 See also [http://cloudomatic.com/tag/cappuccino/](http://cloudomatic.com/tag/cappuccino/).
 
