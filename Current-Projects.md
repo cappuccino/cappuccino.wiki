@@ -13,7 +13,6 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Picnshow": http://www.picnshow.com/
 * "Cappuccino front end for Rdio®": http://www.uhoo.us/
 * "GradientApp": http://gradient.jpoz.net/
-* "That Big Shop": http://www.thatbigshop.com/
 * "OS X Address Book Clone": http://capp-resource-example.heroku.com
 * "Stock&Dégust'": http://www.stocketdegust.com (french only for the moment)
 * "Cappuccino Demos": http://cappuccino.org/learn/demos/ ("Source":http://github.com/cappuccino/cappuccino-demos)
