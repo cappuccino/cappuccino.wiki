@@ -29,4 +29,3 @@ Are these your apps? They might not be working so please take a look.
 * "CP2JavaWS bridge demos": http://cp2javaws.appspot.com/
 * "Movie Notes": http://peepcode.com/system/uploads/screenshots/MovieNotes-20090707-225620.png
 * "Cappuccino Twitter Client": http://github.com/justinfreitag/Cappuccino-Twitter-Client
-* "STAGE.": [http://www.facebook.com/stage.applications](http://www.facebook.com/stage.applications) (currently in development)
