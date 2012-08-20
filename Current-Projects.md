@@ -2,6 +2,7 @@ This page hosts a sample of ongoing Cappuccino projects for inspiration and for 
 
 Feel free to add your own projects to this page. The projects need not be finished or publishable, but they do need to work for all to see, comment and collaborate.
 
+* "Enstore Admin": http://enstore.com
 * "Archipel": http://archipelproject.org
 * "GitHub Issues": http://githubissues.heroku.com/
 * "Lights Off": http://cappuccino.org/learn/demos/LightsOff/
