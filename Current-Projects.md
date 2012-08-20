@@ -4,12 +4,12 @@ Feel free to add your own projects to this page. The projects need not be finish
 
 * "Archipel": http://archipelproject.org
 * "GitHub Issues": http://githubissues.heroku.com/
-* "Checkout 3's Enstore": http://enstore.com
 * "Lights Off": http://cappuccino.org/learn/demos/LightsOff/
 * "Mockingbird": http://www.gomockingbird.com/
 * "almost.at": http://almost.at/
 * "TimeTable": http://timetableapp.com/
 * "Xeo-CSS": https://www.xeo-css.com/
+* "Spot Specific Apps a la Carte": http://maker.spotspecific.com/
 * "Picnshow": http://www.picnshow.com/
 * "Cappuccino front end for Rdio®": http://www.uhoo.us/
 * "GradientApp": http://gradient.jpoz.net/
@@ -18,7 +18,6 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Stock&Dégust'": http://www.stocketdegust.com (french only for the moment)
 * "Cappuccino Demos": http://cappuccino.org/learn/demos/ ("Source":http://github.com/cappuccino/cappuccino-demos)
 * "Flatter Files": http://www.flatterfiles.com
-* "Spot Specific Apps a la Carte": http://maker.spotspecific.com/
 * "Alos' XYZRadio": http://github.com/Alos/xyzradio/wikis 
 * "DEVONthink web interface": http://www.devon-technologies.com/products/devonthink/
 
