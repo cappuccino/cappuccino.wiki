@@ -34,6 +34,7 @@ h4(#database-backend-related). "Database / backend related":#database-related
 * "CPActiveRecord":https://github.com/nciagra/Cappuccino-Extensions/blob/master/CPActiveRecord.j
 * "Cappusance":https://github.com/daboe01/cappusance -- textual GUI builder with ORM in the spirit of EOF
 * "Ratatosk":https://github.com/wireload/Ratatosk -- a Cappuccino remote object proxy for RESTful APIs with caching, lazy loading, backend independence
+* "Cryson":https://github.com/spebbe/cryson -- java persistence for Cappuccino. Lazy loading, transactions, bindings.
 
 h4(#media). "Media":#media
 * "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
