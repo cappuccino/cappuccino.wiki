@@ -29,7 +29,7 @@ h4(#database-backend-related). "Database / backend related":#database-related
 * "RLOfflineDataStore":https://github.com/Me1000/RLOfflineDataStore -- A small wrapper around HTML5 localstorage and sqlstorage
 * "Sparkes":https://github.com/galpin/sparkles -- SPARQL for Cappuccino
 * "Thrift / Cappuccino":https://github.com/fpotter/thrift/tree/master/tutorial/cappuccino -- Thrift bindings for Cappuccino
-* "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
+* "VNCCappuccino":https://github.com/ArchipelProject/VNCCappuccino -- VNC, for Cappuccino
 * "RestfulCappucino":https://github.com/orlaqp/RestfulCappuccino -- Access RoR RESTful web services, CRUD operations can be Sync or Async
 * "CPActiveRecord":https://github.com/nciagra/Cappuccino-Extensions/blob/master/CPActiveRecord.j
 * "Cappusance":https://github.com/daboe01/cappusance -- textual GUI builder with ORM in the spirit of EOF
