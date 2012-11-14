@@ -27,7 +27,7 @@ h4(#database-backend-related). "Database / backend related":#database-related
 * "CP2JavaWS":http://sourceforge.net/projects/cp2javaws -- Cappuccino/Java remote services bridge with a GWT like syntax
 * "facebookkit":https://github.com/cappuccino/FacebookKit -- Objective-J Facebook Connect Framework
 * "RLOfflineDataStore":https://github.com/Me1000/RLOfflineDataStore -- A small wrapper around HTML5 localstorage and sqlstorage
-* "Sparkes":http://github.com/66laps/sparkles -- SPARQL for Cappuccino
+* "Sparkes":https://github.com/galpin/sparkles -- SPARQL for Cappuccino
 * "Thrift / Cappuccino":https://github.com/fpotter/thrift/tree/master/tutorial/cappuccino -- Thrift bindings for Cappuccino
 * "VNCCappuccino":https://github.com/primalmotion/VNCCappuccino -- VNC, for Cappuccino
 * "RestfulCappucino":https://github.com/orlaqp/RestfulCappuccino -- Access RoR RESTful web services, CRUD operations can be Sync or Async
