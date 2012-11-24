@@ -7,7 +7,7 @@ h4(#widgets). "Widgets":#widgets
 * "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
 * "CSRichTextEditor":https://github.com/ryanjafari/CSRichTextEditor -- Rich Text Editor (RTE)
 * "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Mutli-browser Drag and drop file upload.
-* "EKActivityIndicatorView":https://github.com/elii/EKActivityIndicatorView -- Display loading animations with ease.
+* "EKActivityIndicatorView":https://github.com/eliaskg/EKActivityIndicatorView -- Display loading animations with ease.
 * "EKGradientView":https://github.com/eliaskg/EKGradientView -- Create simple gradients
 * "EKImageReflection":https://github.com/eliaskg/EKImageReflection -- Create beautiful reflections on images
 * "EKSpinner":https://github.com/eliaskg/EKSpinner -- Animated png loading animations
