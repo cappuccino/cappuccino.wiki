@@ -12,7 +12,7 @@ h4(#widgets). "Widgets":#widgets
 * "EKImageReflection":https://github.com/eliaskg/EKImageReflection -- Create beautiful reflections on images
 * "EKSpinner":https://github.com/eliaskg/EKSpinner -- Animated png loading animations
 * "FileUpload":https://github.com/MCF/FileUpload -- A class to perform file upload
-* "GrowlCappuccino":https://github.com/primalmotion/GrowlCappuccino -- Growl, for Cappuccino
+* "GrowlCappuccino":https://github.com/ArchipelProject/GrowlCappuccino -- Growl, for Cappuccino
 * "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
 * "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc
 * "MediaKit":https://github.com/cappuccino/MediaKit -- Media panel with google image / flickr search
