@@ -53,7 +53,7 @@ h4(#testing-frameworks). "Testing Frameworks":#testing-frameworks
 h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
 * "cappuccino-beaconpush":https://github.com/luddep/cappuccino-beaconpush -- Cappuccino wrapper for the Beacon Push javascript client
 * "juggernaut-cappuccino":https://github.com/fpotter/juggernaut-cappuccino -- Cappuccino wrapper for the Juggernaut browser-push service.
-* "StropheCappuccino":https://github.com/primalmotion/StropheCappuccino -- XMPP Library for Objective-J
+* "StropheCappuccino":https://github.com/ArchipelProject/StropheCappuccino -- XMPP Library for Objective-J
 
 h4(#ide-extensions). "IDE Extensions And Development":#ide-extensions
 * "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
