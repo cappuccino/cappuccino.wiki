@@ -22,6 +22,8 @@ The Tools Package also includes editing modules for the following text editors:
 
 Support for other editors is available as well
 
+* "Sublime Text 2":http://www.sublimetext.com/2
+** "Cappuccino bundle":https://github.com/aparajita/Cappuccino-Sublime (Also available via "Package Control":http://wbond.net/sublime_packages/package_control
 * "TextMate":http://macromates.com/
 ** "Cappuccino.tmbundle":http://github.com/malkomalko/Cappuccino.tmbundle
 * Xcode
