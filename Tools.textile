@@ -1,6 +1,7 @@
 Objective-J and Cappuccino have a comprehensive set of tools to help you develop, debug, and deploy your Cappuccino applicartion.  You can get these tools by either building them from "source":http://github.com/cappuccino/cappuccino.git, or by downloading the "latest stable releases":http://cappuccino.org/download.  Below are some brief descriptions and links to more detailed documentation:
 
 * <b>[[jake]]</b> is a generic build tool (similar to Make, Rake, Ant, Scons, etc) written in JavaScript, used to manage the Cappuccino build processes.
+* <b>[[XCodeCapp]]</b> is an OSX Cocoa application that monitors a Cappuccino project directory for changes and automatically builds your project. It is distributed with Cappuccino.
 * <b>[[press]]</b> is run on your built application before deploying to strip unused files.
 * <b>[[flatten]]</b> inlines all code into one or more JavaScript files, allowing cross-domain loading as well as eliminating dynamic evaluation (eval, etc)
 * <b>[[objjc]]</b> can "compile" Objective-J code down to JavaScript. You will rarely use it directly yourself but it is used by the other build tools (the "jake" scripts)
