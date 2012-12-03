@@ -4,8 +4,12 @@ h1. Installation
 
 Before helping out with documenting Cappuccino you'll need to be able to build the documentation. The following steps will guide you through the installation process. If you don't have the Cappuccino source code already see [[Getting-and-Building-the-Source]] for more information.
 
+If you run [Homebrew](http://mxcl.github.com/homebrew/): <code>brew install doxygen</code>.
+
+Or build Doxygen from source:
+
 # Download doxygen (http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc)
-# Place the Doxygen application in your Applications folder
+# Place the doxygen executable somewhere on your path
 # Run <code>jake docs</code> in the your Cappuccino directory
 
 h1. Style guide
