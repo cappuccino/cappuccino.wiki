@@ -1,12 +1,9 @@
-# Change lists by release
-
-Changes for Cappuccino 0.9.6 (RC2)
-====================================
+# Changes for Cappuccino 0.9.6 (RC2)
 
 *Release date: 2012-08-22*
 
-Foundation and Core
--------------------
+## Foundation and Core
+
 * New: `CFURL.createCopyDeletingLastPathComponent`.
 * New: `CPURL URLByDeletingLastPathComponent`.
 * New: `CFData.bytes()` and `CFData.base64()`.
@@ -51,8 +48,8 @@ Foundation and Core
 * Extend `CPNumberFormatter` CPCoding support and fix rounding default.
 * Fixed: `CPDecimal` would not accept strings such as '.003' or '-.003' (no integer component).
 
-AppKit
-------
+## AppKit
+
 * Much improved support for sheets in general and modal sheets in particular (doc-modal).
 * Better animation of sheet shadow when the sheet animates in our out.
 * `CPPredicateEditor` improvements. Bindings compatibility.
@@ -214,8 +211,8 @@ AppKit
 * Fixed: text field font size while editing was wrong in Internet Explorer.
 * Fixed: text field cut/paste by context menu would not trigger a change notification. Also just regular copy and paste could fail to trigger notifications.
 
-Nib2Cib
--------
+## Nib2Cib
+
 * New: XcodeCapp support for Xcode 4.4 with much improved code generation. The Xcode 4.4 support enables connection of new outlets and actions without restarting Xcode. At the same time Xcode should now be better at recognising the super classes of Cappuccino classes.
 * New: support for User Defined Runtime Attributes in IB.
 * New: support for defining userland NS classes for conversion from IB.
@@ -237,8 +234,8 @@ Nib2Cib
 * Make the default grid color in IB show correctly in `CPTableView`.
 * Make `NSClipView` obey the Draw Background checkbox in IB
 
-Misc
-----
+## Misc
+
 * Improved `capp ThemeDescriptor` template with better tasks, documentation and structure.
 * Stop generating useless XML from doxygen.
 * New `dump_theme` tool to inspect themes.
@@ -251,13 +248,12 @@ Misc
 
 * Fixed: `objcc --includeTypeSignatures` typo.
 
-What's New in Cappuccino 0.9.6 (RC1)
-====================================
+# Cappuccino 0.9.6 (RC1)
 
 *Release date: 2012-04-26*
 
-Foundation and Core
--------------------
+## Foundation and Core
+
 * Faster `CPNotificationCenter removeObserver:`.
 * Complete `isEqual:` support for `CPExpression` and `CPPredicate` subclasses.
 * New: `CPObject performSelector:withObject:`.
@@ -276,8 +272,8 @@ Foundation and Core
 * Fixed: `CFPropertyList.propertyListFromXML` did not properly decode base64 encoded data values.
 * Fixed: `CPKeyedUnarchiver decodeBytesForKey:`.
 
-AppKit
-------
+## AppKit
+
 * Archive default theme attribute values.
 * New: tooltips are now themable.
 * New: some bindings support for `CPPopUpButton`.
@@ -343,8 +339,8 @@ AppKit
 * Fixed: `CPPopover` delegate method `popoverDidClose` could be called before animation finished.
 * Fixed: `CPPopUpButton` exposed an unintended `selectedTag` method.
 
-Nib2Cib
--------
+## Nib2Cib
+
 * Make bold text labels a little taller when converted to avoid cropping the bottom.
 * New: `CPStepper` support.
 * New: `CPTableView` background colour support.
@@ -361,13 +357,13 @@ Nib2Cib
 * Fixed: spinner style progress indicators were nib2cibbed to progress bars.
 * Fixed: spinner progress indicators took on the wrong size in Cappuccino.
 
-Misc
-----
+## Misc
+
 * Fixed #1401: Cappuccino docs wouldn't display properly in Windows.
 
-## 0.9.2:
+# 0.9.2:
 
-## 0.9.1:
+# 0.9.1:
 
 - Fixed: CPSound error in Firefox 
 - Fixed: CPTableView's selection behavior 
@@ -405,7 +401,7 @@ Misc
 - Improved: CPTableView column resizing 
 - Refactored: CPCursor 
 
-## 0.9.0
+# 0.9.0
 
 Changes:
 
