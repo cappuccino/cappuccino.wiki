@@ -18,4 +18,4 @@ Once the bootstrap process is complete you will be able to run `jake`, the JavaS
 
 This will build and install the Cappuccino frameworks.
 
-Once built, you will be able to create new Cappuccino projects with the [[`capp`]] command.
+Once built, you will be able to create new Cappuccino projects with the `[[capp]]` command.
