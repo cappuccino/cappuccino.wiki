@@ -1,3 +1,4 @@
+
 # Cappuccino 0.9.6 (RC2)
 
 *Release date: 2012-08-22*
