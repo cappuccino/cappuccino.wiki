@@ -20,6 +20,7 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Flatter Files":http://www.flatterfiles.com
 * "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
 * "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
+* "R.W. Elephant":http://www.rwelephant.com
 
 h2. Broken Apps
 
