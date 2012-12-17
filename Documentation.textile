@@ -6,8 +6,6 @@ Before helping out with documenting Cappuccino you'll need to be able to build t
 
 If you run "Homebrew":http://mxcl.github.com/homebrew/ : <code>brew install doxygen</code>.
 
-"Link":URL
-
 Or build Doxygen from source:
 
 # Download doxygen (http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc)
