@@ -23,10 +23,6 @@ h3. Community
 * Chat with us directly on the "IRC Channel":irc://irc.freenode.net#cappuccino
 * Check out the [[Current Projects]] people are working on.
 
-h3. [[Learning Cappuccino]]
-
-Unofficial tutorials and how-tos.
-
 h3. [[Modules]]
 
 List of available modules / frameworks for Cappuccino
