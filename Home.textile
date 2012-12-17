@@ -2,7 +2,7 @@
 
 "Cappuccino":http://cappuccino-project.org is an Application Framework designed for creating desktop class applications on the web. Cappuccino is written in <b>Objective-J</b>, a language extension to JavaScript that adds classical inheritance, script importing, and a bunch of other goodies without breaking backwards compatibility.
 
-h4. Getting Started
+h3. Getting Started
 
 * If you're new to Objective-J and Cappuccino, you might want to start by downloading the "Latest Stable Version":http://www.cappuccino-project.org/download and reading through a few of the "tutorials and demos":http://www.cappuccino-project.org/learn/ on the main site. All the demos are "hosted on github":http://github.com/cappuccino/cappuccino-demos as well.
 * There are a number of [[Tools]] you can download that can help you develop, debug, and deploy.
@@ -10,14 +10,14 @@ h4. Getting Started
 * Read the [[FAQ]].
 * Read the [[Glossary]] if you come across terms you don't recognize. And let us know if there's a term missing!
 
-h4. Contributing
+h3. Contributing
 
 * [[Filing bugs]] is the easiest and most helpful way to contribute.
 * Check out the [[Projects to Work On]]
 * Instructions on [[Getting and Building the Source]] and [[Contributing Code]]
 * Write [[Documentation]]
 
-h4. Community
+h3. Community
 
 * Subscribe to the "mailing list":http://groups.google.com/group/objectivej/
 * Chat with us directly on the "IRC Channel":irc://irc.freenode.net#cappuccino
