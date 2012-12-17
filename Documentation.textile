@@ -10,7 +10,7 @@ Or build Doxygen from source:
 
 # Download doxygen (http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc)
 # Place the doxygen executable somewhere on your path
-# Run <code>jake docs</code> in the your Cappuccino directory
+# Run <code>jake docs</code> in your Cappuccino directory
 
 h1. Style guide
 
