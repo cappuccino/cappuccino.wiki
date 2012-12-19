@@ -19,6 +19,7 @@ h4(#widgets). "Widgets":#widgets
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "WKTextView":https://github.com/wireload/WKTextView -- Rich Text Editor (RTE)
+* "Analog clock view": https://github.com/daboe01/LearnTheClock
 
 h4(#database-backend-related). "Database / backend related":#database-related
 * "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
