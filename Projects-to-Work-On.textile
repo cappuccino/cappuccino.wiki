@@ -1,35 +1,27 @@
-There's plenty of work left to be done on Cappuccino.  We'll try to keep this list of projects up to date. This is a great starting off point if you're looking to get involved with the project.
+There’s plenty of work left to be done on Cappuccino.  We’ll try to keep this list of projects up to date. This is a great starting off point if you're looking to get involved with the project.
 
-h2. Easy Projects
+h2. Fixing bugs
 
-h3. Documentation
+There are always bugs to be fixed and features to be implemented, some large, some small. Fixing even the smallest bug is enormously helpful! To find bug reports and feature requests that have been accepted and are waiting for a patch, do this search:
 
-Documentation is of the highest priority right now.  Any help documenting classes would be incredibly helpful.
+"#needs-patch":https://github.com/cappuccino/cappuccino/issues?direction=asc&labels=%23needs-patch&page=1&sort=created&state=open 
 
-h3. Editor Modules
+*Before* you write any code, please read the "contributing guidelines":https://github.com/cappuccino/cappuccino/blob/master/CONTRIBUTING.md, which describe how you should go about submitting changes, as well as the coding style that we adhere to (rather strictly).
 
-We currently support 3 syntax highlighting modules: SubEthaEdit (and Coda), Vim, and TextMate.  All three could be made better, and we could add many more editors to this list.  [[SciTe]]
+h2. Writing test apps (reductions)
 
-h3. Tests
+We have lots of bug reports and pull requests that need *reductions* — minimal test apps that reduce the problem to the minimum amount of code. This helps us to validate the report. Writing reductions is another small thing you can do that helps the project enormously.
 
-Write some "ojunit":http://github.com/cappuccino/ojunit tests for Foundation and AppKit. Also, improvements to ojunit itself.
+To find issues that need reductions, do this search:
 
-h3. CPString
+"#needs-reduction":https://github.com/cappuccino/cappuccino/issues?direction=asc&labels=%23needs-reduction&page=1&sort=created&state=open 
 
-There are a few methods with empty implementations, and a few missing methods from the NSString class, should be relatively simple for someone to fix.
+Once you write a reduction app, put it somewhere like DropBox and give us a link to it in the issue comments.
 
-h2. Medium Projects
+h2. Documentation
 
-h3. Documentation Tool
+The documentation system is based on "doxygen":http://www.stack.nl/~dimitri/doxygen/, and needs a lot of work right now. If you are interested in working on this project, contact aparajita AT cappuccino-project.org.
 
-We are currently using "doxygen":http://www.stack.nl/~dimitri/doxygen/ in Objective-C mode to parse our docs.  This is working alright, but isn't perfect.  It would be nice if someone would add Objective-J support to doxygen.  It would probably not be too difficult considering the closeness of the languages.
+h2. Tutorials and Screencasts
 
-h3. Tutorials and Screencasts
-
-We can always use more of these.  We're happy to host them here on github and then eventually move them to "cappuccino.org":http://cappuccino.org.
-
-h2. Difficult Projects
-
-h3. CPText
-
-The entire text subsystem: CPTextStorage, CPLayoutManager, CPTextContainer, etc.
+We can always use more of these! Even a simple, focused tutorial is useful. We will either link to it on our site or if it’s awesome enough, we’ll integrate with the "Cappuccino":http://cappuccino-project.org web site.
