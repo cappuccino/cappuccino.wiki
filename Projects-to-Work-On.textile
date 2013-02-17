@@ -18,6 +18,12 @@ To find issues that need reductions, do this search:
 
 Once you write a reduction app, put it somewhere like DropBox and give us a link to it in the issue comments.
 
+h2. Becoming a reviewer
+
+Reviewers play a key role in improving Cappuccino. When new issues are reported, they are responsible for triaging the issue: tagging it with appropriate labels to identify its type, status, etc. In addition, reviewers help us to verify that a bug report is accurate and if necessary solicit more information from the bug reporter.
+
+If you would like to become a reviewer, let us know on the Objective-J mailing list.
+
 h2. Documentation
 
 The documentation system is based on "doxygen":http://www.stack.nl/~dimitri/doxygen/, and needs a lot of work right now. If you are interested in working on this project, contact aparajita AT cappuccino-project.org.
