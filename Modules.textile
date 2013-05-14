@@ -6,6 +6,7 @@ h4(#widgets). "Widgets":#widgets
 * "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino.
 * "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
 * "CSRichTextEditor":https://github.com/ryanjafari/CSRichTextEditor -- Rich Text Editor (RTE)
+* "Cup":https://github.com/aparajita/Cup -- Full-featured file upload framework.
 * "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Mutli-browser Drag and drop file upload.
 * "EKActivityIndicatorView":https://github.com/eliaskg/EKActivityIndicatorView -- Display loading animations with ease.
 * "EKGradientView":https://github.com/eliaskg/EKGradientView -- Create simple gradients
