@@ -15,7 +15,7 @@ h4(#widgets). "Widgets":#widgets
 * "FileUpload":https://github.com/MCF/FileUpload -- A class to perform file upload
 * "GrowlCappuccino":https://github.com/ArchipelProject/GrowlCappuccino -- Growl, for Cappuccino
 * "iTunesTabView":https://github.com/primalmotion/iTunesTabView -- An iTunes like tabs widget for Cappuccino
-* "LPKit":https://github.com/luddep/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc ("Updated ArchipelProject fork":https://github.com/ArchipelProject/LPKit)
+* "LPKit":https://github.com/aljungberg/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc ("Alternate ArchipelProject fork":https://github.com/ArchipelProject/LPKit)
 * "MediaKit":https://github.com/cappuccino/MediaKit -- Media panel with google image / flickr search
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
