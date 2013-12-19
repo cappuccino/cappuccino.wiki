@@ -45,7 +45,7 @@ h4(#media). "Media":#media
 
 h4(#location). "Location":#location
 * "MapKit":https://github.com/jfahrenkrug/MapKit -- Use google maps in your Cappuccino application
-* "CappuGeo":https://github.com/nciagra/CappuGeo — CoreLocation and MapKit for Cappuccino
+* "CappuGeo":https://github.com/nickjs/CappuGeo — CoreLocation and MapKit for Cappuccino
 
 h4(#testing-frameworks). "Testing Frameworks":#testing-frameworks
 * "Cappuccino-Test-Extensions":https://github.com/hammerdr/Cappuccino-Test-Extensions -- Test extensions for OJTest
@@ -67,7 +67,7 @@ h4(#ide-extensions). "IDE Extensions And Development":#ide-extensions
 h4(#misc). "Misc":#misc
 * "BeanCounter":https://github.com/chandlerkent/BeanCounter -- Metrics suite for Cappuccino projects.
 * "Blender":https://github.com/chandlerkent/Blender -- A utility to generate Cappuccino theme files from a CSS file
-* "Cappuccino-Extensions":https://github.com/nciagra/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
+* "Cappuccino-Extensions":https://github.com/nickjs/Cappuccino-Extensions -- A collection of extensions for the Cappuccino Application Framework.
 * "Cappuccino XML2JSON":https://github.com/Me1000/Cappuccino-XML2JSON -- An Objective-J class for converting XML to a CPDictionary or JS Object.
 * "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
 * "CPWindow Animations":https://gist.github.com/937268 -- Beautiful customizable open and close animations for CPWindow.
