@@ -6,27 +6,29 @@ A framework bundle is made of up several types of elements:
 * Objective-J code
 * Resources such as images, javascript code, stylesheets, etc.
 * Info.plist which describes the bundle
+* Main Class
 
 ### Objective-J Code
 
 This is the probably the main reason for creating a framework - to share code between applications or create a library that others can use easily with their applications. The source code in a framework is written like any other Objective-J code with a few caveats:
 
-* When using `@import` for a source file within the framework, it is recommended to use the "local" flavor with double-quotes. This indicates to reader that the import comes from within the framework. As a side benefit this makes compiling the framework easier due to some current limitations in the compiler.
+* When using `@import` for a source file within the framework, it is recommended to use the "local" flavor with double-quotes. This indicates to reader that the import comes from within the framework.
 
 ***
 
     @import "MyClass.j"              // best practice
-    @import "MyFramework/MyClass.j"  // might work if your OBJJ_SEARCH_PATHS is setup correctly
-    @import <MyFramework/MyClass.j>  // might work if your OBJJ_SEARCH_PATHS is setup correctly
-    @import <MyClass.j>              // will work but could be confused with another framework
+    @import "MyFramework/MyClass.j"  // requires OBJJ_SEARCH_PATHS contains parent directory
+    @import <MyFramework/MyClass.j>  // requires OBJJ_SEARCH_PATHS contains parent directory
+    @import <MyClass.j>              // doesn't indicate the file is part of the current framework
 
-* All of the sources of the framework must reside in the same directory. The Objj compiler currently cannot compile a framework with sources located in subdirectories that are referenced throughout the framework. This will result in a  "Duplicate Class" error at compile-time.
+* All of the sources of the framework must reside in the same directory. The Objj compiler currently cannot compile a framework with sources located in subdirectories, when those sources are imported by other sources in the framework. This will result in a  "Duplicate Class" error at compile-time.
 
 ## Creating a Framework
 
-### capp
+The easiest way to create a framework is to use capp tool
+    capp gen --template Framework MyFramework
 
-### jake
+Will create a new skeleton in the folder "MyFramework"
 
 ## Using Frameworks
 
