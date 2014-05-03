@@ -1,12 +1,11 @@
 ## Structure of a Framework
 
-A framework is a type of CPBundle that provides shared code and resources for Objective-J applications. The implementation of Frameworks in Cappuccino is similar to Cocoa Frameworks but differs in some ways.
+A framework is a type of CPBundle that provides shared code and resources for Objective-J applications. It is similar to an Application bundle except it doesn't include a main entry point (main.j). The implementation of Frameworks in Cappuccino is similar to Cocoa Frameworks but differs in some ways.
 
 A framework bundle is made of up several types of elements:
 * Objective-J code
 * Resources such as images, javascript code, stylesheets, etc.
 * Info.plist which describes the bundle
-* Main Class
 
 ### Objective-J Code
 
@@ -23,12 +22,21 @@ This is the probably the main reason for creating a framework - to share code be
 
 * All of the sources of the framework must reside in the same directory. The Objj compiler currently cannot compile a framework with sources located in subdirectories, when those sources are imported by other sources in the framework. This will result in a  "Duplicate Class" error at compile-time.
 
+## Resources
+
+The "Resources" directory contains bundle resources. When `CPBundle` is used to load and locate resources, it looks in this directory. The way it does this typically is that it knows what bundle/framework a class was loaded from (since all classes are loaded from bundles).
+
+## Info.plist
+
+## Main Class
+
 ## Creating a Framework
 
 The easiest way to create a framework is to use capp tool
+***    
     capp gen --template Framework MyFramework
 
-Will create a new skeleton in the folder "MyFramework"
+Will create a new skeleton in the folder "MyFramework". Now add any sources and resources you want to include in the framework.
 
 ## Using Frameworks
 
