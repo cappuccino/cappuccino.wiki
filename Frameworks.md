@@ -11,7 +11,7 @@ A framework bundle is made of up several types of elements:
 
 This is the probably the main reason for creating a framework - to share code between applications or create a library that others can use easily with their applications. The source code in a framework is written like any other Objective-J code with a few caveats:
 
-* When using `@import` for a source file within the framework, it is recommended to use the "local" flavor with double-quotes. This indicates to reader that the import comes from within the framework.
+* When using `@import` for a source file within the framework, it is recommended to use the "local" flavor with double-quotes. This indicates to the reader that the import comes from within the framework.
 
 ***
 
@@ -24,7 +24,7 @@ This is the probably the main reason for creating a framework - to share code be
 
 ## Resources
 
-The "Resources" directory contains bundle resources. When `CPBundle` is used to load and locate resources, it looks in this directory. The way it does this typically is that it knows what bundle/framework a class was loaded from (since all classes are loaded from bundles).
+The "Resources" directory contains bundle resources. When `CPBundle` is used to load and locate resources, it looks in this directory. Since all Objj objects are loaded from bundles (either Application or Framework bundles), the Objj runtime knows what bundle each class comes from, and therefore can look to the "owning bundle" to locate resources. This is the default behavior and can be modified by calling CPBundle's methods directly.
 
 ## Info.plist
 
