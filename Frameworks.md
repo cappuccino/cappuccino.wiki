@@ -1,5 +1,3 @@
-## Summary
-
 ## Structure of a Framework
 
 A framework is a type of CPBundle that provides shared code and resources for Objective-J applications. The implementation of Frameworks in Cappuccino is similar to Cocoa Frameworks but differs in some ways.
@@ -11,19 +9,31 @@ A framework bundle is made of up several types of elements:
 
 ### Objective-J Code
 
-This is the probably the main reason for creating the bundle. You want to share code between your applications or create a library that others can use easily with their applications. The source code in a framework is written like any other Objective-J code with a few caveats:
+This is the probably the main reason for creating a framework - to share code between applications or create a library that others can use easily with their applications. The source code in a framework is written like any other Objective-J code with a few caveats:
 
-* When using `@import` within a framework it is recommended to use the "local" flavor with double-quotes for example:
+* When using `@import` for a source file within the framework, it is recommended to use the "local" flavor with double-quotes. This indicates to reader that the import comes from within the framework. As a side benefit this makes compiling the framework easier due to some current limitations in the compiler.
 
 ***
 
-    @import "MyClass.j"
-    @import <MyFramework/MyClass.j> 
-    @import <MyClass.j> 
+    @import "MyClass.j"              // best practice
+    @import "MyFramework/MyClass.j"  // might work if your OBJJ_SEARCH_PATHS is setup correctly
+    @import <MyFramework/MyClass.j>  // might work if your OBJJ_SEARCH_PATHS is setup correctly
+    @import <MyClass.j>              // will work but could be confused with another framework
 
+* All of the sources of the framework must reside in the same directory. The Objj compiler currently cannot compile a framework with sources located in subdirectories that are referenced throughout the framework. This will result in a  "Duplicate Class" error at compile-time.
 
 ## Creating a Framework
 
-## Using the Framework
+### capp
+
+### jake
+
+## Using Frameworks
+
+### OBJJ_SEARCH_PATHS
+
+### Loading a Resource
+
+### 
 
 ## Best Practices for Frameworks 
