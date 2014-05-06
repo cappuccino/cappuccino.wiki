@@ -46,7 +46,7 @@ This is the Objj runtime's equivalent of LD_LIBRARY_PATH on *nix systems and Mac
 
 By default, OBJJ_SEARCH_PATHS is set to "Frameworks" which refers to the "Frameworks" directory in the application bundle, typically in the same directory as "main.j".
 
-In the browser context, it is a global variable with an array of strings. In the CommonJS context it is a shell environment of semicolon-separated paths, also accessible through system.env.
+In the browser context, it is a global variable with an array of strings. In the CommonJS context it is a shell environment of colon-separated paths, also accessible through system.env.
 
 For example, to use a common directory for the Cappuccino frameworks, they can be placed in /Frameworks on the web server. Then any application on the server can access them by setting the following in their index.html file inside `<head>`:
 
