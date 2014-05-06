@@ -13,12 +13,12 @@ This is the probably the main reason for creating a framework - to share code be
 
 * When using `@import` for a source file within the framework, it is recommended to use the "local" flavor with double-quotes. This indicates to the reader that the import comes from within the framework.
 
-***
-
-    @import "MyClass.j"              // best practice
-    @import "MyFramework/MyClass.j"  // requires OBJJ_SEARCH_PATHS contains parent directory
-    @import <MyFramework/MyClass.j>  // requires OBJJ_SEARCH_PATHS contains parent directory
-    @import <MyClass.j>              // doesn't indicate the file is part of the current framework
+```objective-j
+@import "MyClass.j"              // best practice
+@import "MyFramework/MyClass.j"  // requires OBJJ_SEARCH_PATHS contains parent directory
+@import <MyFramework/MyClass.j>  // requires OBJJ_SEARCH_PATHS contains parent directory
+@import <MyClass.j>              // doesn't indicate the file is part of the current framework
+```
 
 * All of the sources of the framework must reside in the same directory. The Objj compiler currently cannot compile a framework with sources located in subdirectories, when those sources are imported by other sources in the framework. This will result in a  "Duplicate Class" error at compile-time.
 
@@ -33,8 +33,10 @@ The "Resources" directory contains bundle resources. When `CPBundle` is used to 
 ## Creating a Framework
 
 The easiest way to create a framework is to use capp tool
-***    
-    capp gen --template Framework MyFramework
+
+```sh 
+capp gen --template Framework MyFramework
+```
 
 Will create a new skeleton in the folder "MyFramework". Now add any sources and resources you want to include in the framework.
 
@@ -50,19 +52,24 @@ In the browser context, it is a global variable with an array of strings. In the
 
 For example, to use a common directory for the Cappuccino frameworks, they can be placed in /Frameworks on the web site. Then any application on that site, can access them by setting the following in their index.html file inside `<head>`:
 
-    <script type="text/javascript">
-            OBJJ_MAIN_FILE = "main.j";
-            OBJJ_INCLUDE_PATHS = ["/Frameworks","Frameworks"];
-     </script>
-
+```html
+<script type="text/javascript">
+    OBJJ_MAIN_FILE = "main.j";
+    OBJJ_INCLUDE_PATHS = ["/Frameworks","Frameworks"];
+</script>
+```
 The second path, without the "/" indicates to also search in the application bundle's "Frameworks" directory if a framework can't be found under "/Frameworks".
 
 In the CommonJS environment, for example the Jakefile, the search paths can be accessed via Javascript or the command line environment:
 
-    var ENV = require("system").env;
-    ENV["OBJJ_SEARCH_PATHS"] = "../../Frameworks:Frameworks";
+```javascript
+var ENV = require("system").env;
+ENV["OBJJ_SEARCH_PATHS"] = "../../Frameworks:Frameworks";
+```
 
-    bash$ OBJJ_SEARCH_PATHS="../../Frameworks:Frameworks" jake install
+```sh
+bash$ OBJJ_SEARCH_PATHS="../../Frameworks:Frameworks" jake install
+```
 
 ### Loading a Resource
 
