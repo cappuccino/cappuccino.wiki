@@ -48,7 +48,7 @@ By default, OBJJ_SEARCH_PATHS is set to "Frameworks" which refers to the "Framew
 
 In the browser context, it is a global variable with an array of strings. In the CommonJS context it is a shell environment of colon-separated paths, also accessible through system.env.
 
-For example, to use a common directory for the Cappuccino frameworks, they can be placed in /Frameworks on the web server. Then any application on the server can access them by setting the following in their index.html file inside `<head>`:
+For example, to use a common directory for the Cappuccino frameworks, they can be placed in /Frameworks on the web site. Then any application on that site, can access them by setting the following in their index.html file inside `<head>`:
 
     <script type="text/javascript">
             OBJJ_MAIN_FILE = "main.j";
