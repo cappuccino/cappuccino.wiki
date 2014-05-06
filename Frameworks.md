@@ -40,10 +40,30 @@ Will create a new skeleton in the folder "MyFramework". Now add any sources and 
 
 ## Using Frameworks
 
-### OBJJ_SEARCH_PATHS
+### OBJJ_SEARCH_PATHS Environment
+
+This is the Objj runtime's equivalent of LD_LIBRARY_PATH on *nix systems and Mac OS X's DYLD_FRAMEWORK_PATH. It is a list of directories to look for frameworks in. 
+
+By default, OBJJ_SEARCH_PATHS is set to "Frameworks" which refers to the "Frameworks" directory in the application bundle, typically in the same directory as "main.j".
+
+In the browser context, it is a global variable with an array of strings. In the CommonJS context it is a shell environment of semicolon-separated paths, also accessible through system.env.
+
+For example, to use a common directory for the Cappuccino frameworks, they can be placed in /Frameworks on the web server. Then any application on the server can access them by setting the following in their index.html file inside <head>:
+
+    <script type="text/javascript">
+            OBJJ_MAIN_FILE = "main.j";
+            OBJJ_INCLUDE_PATHS = ["/Frameworks","Frameworks"];
+     </script>
+
+The second path, without the "/" indicates to also search in the application bundle's "Frameworks" directory if a framework can't be found under "/Frameworks".
+
+In the CommonJS environment, for example the Jakefile, the search paths can be accessed via Javascript or the command line environment:
+
+    var ENV = require("system").env;
+    ENV["OBJJ_SEARCH_PATHS"] = "../../Frameworks:Frameworks";
+
+    bash$ OBJJ_SEARCH_PATHS="../../Frameworks:Frameworks" jake install
 
 ### Loading a Resource
-
-### 
 
 ## Best Practices for Frameworks 
