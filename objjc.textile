@@ -1,1 +1,4 @@
 oh man, the stuff objjc does.
+
+Cappuccino Objective-J 2.0 info can be found here:
+"The New Objective-J 2.0 Compiler":http://www.cappuccino-project.org/blog/2013/05/the-new-objective-j-2-0-compiler.html
