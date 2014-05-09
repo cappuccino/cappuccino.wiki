@@ -3,6 +3,7 @@ Feel free to add your own frameworks to this list. Before, have a look at how ot
 If you see a module without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 h4(#widgets). "Widgets":#widgets
+* "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 * "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino.
 * "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
 * "CPTextView":https://github.com/daboe01/CPTextView -- Rich Text Editor (RTE) framework with CPAttributedString and RTF support
@@ -22,7 +23,6 @@ h4(#widgets). "Widgets":#widgets
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "SpreadSheetTableView":https://github.com/coalkids/SpreadSheetTableView -- Enhanced Cappuccino CPTableView component to enable Excel-style keyboard navigation.
 * "WKTextView":https://github.com/wireload/WKTextView -- Rich Text Editor (RTE)
-* "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 
 h4(#database-backend-related). "Database / backend related":#database-related
 * "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
