@@ -32,7 +32,7 @@ This file is the bundle metadata, it contains key/value pairs of useful things t
 
 Info.plist Key | Example Value | Description
 ---- | ---- | ----
-CPBundleIdentifier | com.mycompany.MyFramework | Unique identifier for the bundle, can be used as a key to store data about the bundle for example user preferences. Best practice is to use reverse-dns notation.
+CPBundleIdentifier | com.mycompany.MyFramework | Unique identifier for the bundle. Intent is to use as a key to store data about the bundle in cookies, databases, local storage etc. Best practice is to use reverse-dns notation to avoid name collisions with other frameworks/applications.
 CPBundleInfoDictionaryVersion | 6.0 | Tells CPBundle what keys it can expect in the dictionary. Probably will always be 6.0.
 CPBundleName | MyFramework | Name of the framework or application
 CPBundlePackageType | FMWK | Type of bundle, should always be FMWK
