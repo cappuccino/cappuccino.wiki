@@ -5,6 +5,7 @@ If you see a module without a description, feel free to edit the page and add it
 h4(#widgets). "Widgets":#widgets
 * "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino.
 * "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
+* "CPTextView":https://github.com/daboe01/CPTextView -- Another Rich Text Editor framework with CPAttributedString and RTF support
 * "CSRichTextEditor":https://github.com/ryanjafari/CSRichTextEditor -- Rich Text Editor (RTE)
 * "Cup":https://github.com/aparajita/Cup -- Full-featured file upload framework.
 * "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Mutli-browser Drag and drop file upload.
@@ -21,7 +22,6 @@ h4(#widgets). "Widgets":#widgets
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "SpreadSheetTableView":https://github.com/coalkids/SpreadSheetTableView -- Enhanced Cappuccino CPTableView component to enable Excel-style keyboard navigation.
 * "WKTextView":https://github.com/wireload/WKTextView -- Rich Text Editor (RTE)
-* "CPTextView":https://github.com/daboe01/CPTextView -- Another Rich Text Editor framework with CPAttributedString and RTF support
 * "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 
 h4(#database-backend-related). "Database / backend related":#database-related
