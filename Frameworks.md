@@ -22,13 +22,23 @@ This is the probably the main reason for creating a framework - to share code be
 
 * All of the sources of the framework must reside in the same directory. The Objj compiler currently cannot compile a framework with sources located in subdirectories, when those sources are imported by other sources in the framework. This will result in a  "Duplicate Class" error at compile-time.
 
-## Resources
+### Resources
 
-The "Resources" directory contains bundle resources. When `CPBundle` is used to load and locate resources, it looks in this directory. Since all Objj objects are loaded from bundles (either Application or Framework bundles), the Objj runtime knows what bundle each class comes from, and therefore can look to the "owning bundle" to locate resources. This is the default behavior and can be modified by calling CPBundle's methods directly.
+The "Resources" directory contains bundle resources. When `CPBundle` is used to load and locate resources, it looks in this directory. Since all Objj classes are loaded from bundles (either Application or Framework bundles), the Objj runtime knows what bundle each class comes from, and therefore can look to the "owning bundle" to locate resources. This is the default behavior and can be modified by calling CPBundle's methods directly.
 
-## Info.plist
+### Info.plist
 
-## Main Class
+This file is the bundle metadata, it contains key/value pairs of useful things to know about the bundle. There are several predefined keys that have special meaning to CPBundle:
+
+Info.plist Key | Example Value | Description
+---- | ---- | ----
+CPBundleIdentifier | com.mycompany.MyFramework | Unique identifier for the bundle, can be used as a key to store data about the bundle for example user preferences. Best practice is to use reverse-dns notation.
+CPBundleInfoDictionaryVersion | 6.0 | Tells CPBundle what keys it can expect in the dictionary. Probably will always be 6.0.
+CPBundleName | MyFramework | Name of the framework or application
+CPBundlePackageType | FMWK | Type of bundle, should always be FMWK
+
+
+You are free to add your own keys and access them by CPBundle's `objectForInfoDictionaryKey:`. This is useful for storing various constant data for the framework rather than hardcode into the sources. For example, it might contain URLs, api keys, etc to access web services the framework is calling.
 
 ## Creating a Framework
 
