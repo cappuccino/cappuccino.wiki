@@ -21,7 +21,6 @@ h4(#widgets). "Widgets":#widgets
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "SpreadSheetTableView":https://github.com/coalkids/SpreadSheetTableView -- Enhanced Cappuccino CPTableView component to enable Excel-style keyboard navigation.
-* "Starrater":https://github.com/angerman/cappuccino-starrater -- A starrater control for Cappuccino
 * "WKTextView":https://github.com/wireload/WKTextView -- Rich Text Editor (RTE)
 * "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 
