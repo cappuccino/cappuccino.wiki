@@ -21,6 +21,7 @@ h4(#widgets). "Widgets":#widgets
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "SpreadSheetTableView":https://github.com/coalkids/SpreadSheetTableView -- Enhanced Cappuccino CPTableView component to enable Excel-style keyboard navigation.
 * "WKTextView":https://github.com/wireload/WKTextView -- Rich Text Editor (RTE)
+* "CPTextView":https://github.com/daboe01/CPTextView -- Another Rich Text Editor framework with CPAttributedString and RTF support
 * "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 
 h4(#database-backend-related). "Database / backend related":#database-related
