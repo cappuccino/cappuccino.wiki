@@ -60,6 +60,7 @@ h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
 * "cappuccino-beaconpush":https://github.com/luddep/cappuccino-beaconpush -- Cappuccino wrapper for the Beacon Push javascript client
 * "juggernaut-cappuccino":https://github.com/fpotter/juggernaut-cappuccino -- Cappuccino wrapper for the Juggernaut browser-push service.
 * "StropheCappuccino":https://github.com/ArchipelProject/StropheCappuccino -- XMPP Library for Objective-J
+* "CPWebSocket":https://github.com/samsonjs/cpwebsocket -- Lightweight wrapper around websockets
 
 h4(#ide-extensions). "IDE Extensions And Development":#ide-extensions
 * "Cappuccino Sublime Text 2":https://github.com/aparajita/Cappuccino-Sublime -- Sublime Text 2 extensions for Cappuccino and Objective J. (Also available through "Package Control":http://wbond.net/sublime_packages/package_control)
