@@ -207,34 +207,34 @@ Objective-J
 -----------
 
 * (5ab346e) New: the keyword `@typedef` has been added to Objective-J. This keyword allows you to define new types for your application.
-* (d3490f6) New: `CFError` has been added to the framework. `CPError` is now toll-freely bridged with `CFError`. This mirrors the implementation in `Cocoa`.
-* (d3490f6) New: `CPURLErrors` and `CFNetworkErrors` have been added to the framework. They respect the same error codes used in `Cocoa`.
+* (d3490f6) New: `CFError` has been added to the framework. `CPError` is now toll-free bridged with `CFError`. This mirrors the implementation in Cocoa.
+* (d3490f6) New: `CPURLErrors` and `CFNetworkErrors` have been added to the framework. They respect the same error codes as in Cocoa.
+* (2411edd) New: faster `objj_msgSend`.
+* (3331778) New: `CFHTTPRequest` now accepts the withCredentials property.
+* (ffcef90) New: `CPURLRequest` now accepts withCredentials.
 
 *Bug Fixes:*
 
-* (ee668df) Fixed: ivars with accessors in a Category failed with duplicate ivar error.
+* (ee668df) Fixed: ivars with accessors in a Category caused a duplicate ivar error.
 * (8c43f4f) Fixed: potential error while skipping whitespace in XML plists.
-* (1dbd41a) Fixed: error in Internet Explorer if Info.plist was served with wrong content type.
-* (2411edd) Fixed: faster `objj_msgSend`
-* (3331778) Fixed: `CFHTTPRequest` now accepts the withCredentials property.
-* (ffcef90) Fixed: `CPURLConnection` now accepts withCredentials.
-* (d629a13) Fixed: issue with InvalidStateError when using `CPURLConnection` in IE11
-* (2f7681f) Fixed: the compiler now shows an error when the error is on the first line of the file.
-* (13fe318) Fixed: `Objective-J` now gives an understandable error when the compiler can not find a protocol in a class declaration.
-* (6f90e76) Fixed: the keyword `@ref` now generates `self.x` for the `ivar x`.
+* (1dbd41a) Fixed: error in Internet Explorer if Info.plist was served with the wrong content type.
+* (d629a13) Fixed: issue with InvalidStateError when using `CPURLConnection` in IE11.
+* (2f7681f) Fixed: the compiler did not show erorrs on the first line of a file.
+* (13fe318) Fixed: `Objective-J` now gives an understandable error when the compiler cannot find a protocol in a class declaration.
+* (6f90e76) Fixed: the keyword `@ref` did not work correctly if the variable was an ivar.
 
 XcodeCapp
 ---------
 
-* (973940f) New: integration of `capp_lint` in `XcodeCapp`.
-* (f14add2) New: added option in `XcodeCapp` for displaying error in notification.
-* (4806c52) New: updating `Cappuccino` from `XcodeCapp`.
-* (b028e62) New: `XcodeCapp` 3.2 and support of objj in `XcodeCapp`.
-* (148960e) New: `XcodeCapp` now has an option to define if XcodeCapp becomes active or not when opening the errors & warnings panel.
+* (973940f) New: integration of `capp_lint` in XcodeCapp.
+* (f14add2) New: added option in XcodeCapp for displaying errors in notifications.
+* (4806c52) New: update Cappuccino from XcodeCapp.
+* (b028e62) New: support of objj in XcodeCapp.
+* (148960e) New: XcodeCapp now has an option to select if it becomes active or not when opening the errors & warnings panel.
 
 *Bug Fixes:*
 
-* (8f5aa0e) Fixed: `XcodeCapp` documentation is outdated.
+* (8f5aa0e) Fixed: XcodeCapp documentation was outdated.
 
 Nib2cib
 -------
@@ -243,53 +243,51 @@ Nib2cib
 
 *Bug Fixes:*
 
-* (4a31467) Fixed: `CPSegementedControl` with `nib2cib` crashes
-* (e7a0e9a) Fixed: `nib2cib` "The built in image NSRadioButton is not supported error".
+* (4a31467) Fixed: `CPSegementedControl` causes an error in `nib2cib`.
+* (e7a0e9a) Fixed: "the built in image NSRadioButton is not supported" error.
 * (b28e0d1) Fixed: `nib2cib` of `CPDatePicker` would not convert enabled state.
 * (c28da78) Fixed: `nib2cib` of segmented control would not convert enabled state.
 
 Misc
 ----
 
-* (fadffee) New: make bootstrap.sh use Github with SSL.
+* (fadffee) New: `bootstrap.sh` now uses SSL.
 * (febce68) New: don't run Travis setup quietly to make it easier to track setup errors.
 * (2e015c9) New: `Doxygen` theme refresh.
-* (6334458) New: unit tests have been added.
+* (6334458) New: `CFPropertyList` unit tests have been added.
 * (79c2576) New: manual `AppKit` tests have been added.
 * (9e918cc) New: ability to perform offline bootstraping.
 * (cd19fc7) New: `capp_lint` is installed with `jake install`.
 * (02f36a1) New: theme kitchen sink manual test to exercise many themable controls in many states at once.
-* (b028e62) New: options -m -I -h added to `objj` to compile several files.
+* (b028e62) New: options `-m`, `-I`, `-h` added to `objj` to compile several files.
 * (64a15db) New: when building your application you can now disable the `CommonJS` build phase by setting the system environement variable `IGNORE_ENV_COMMONJS`.
-* (57d435b) New: `.gitignore` now ignores the `.tm_properties`?
-* (ef4cd6a) New: --theme option for capp tool.
+* (ef4cd6a) New: `--theme` option for capp tool.
+* (06d0357) The Objective-J VIM highlighting has been updated and is similar to the official `Objective-C` VIM highlighting and the official `JavaScript` VIM highlighting.
+* (fdc5ed9) New: the configuration files of `doxygen` have been redesigned. The command `jake docset` has been added.
 
 *Bug Fixes:*
 
-* (fa66c26) Fixed: broken Documentation.
+* (fa66c26) Fixed: broken documentation.
 * (23ff035) Fixed: wrong link to install `homebrew`.
 * (d51f179) Fixed: error when running some XML tests with rhino.
-* (c21d0c6) Fixed: dependency to tusk in `jakefile`.
-* (372372a) Fixed: `capp_lint` doesn't handle protocol.
-* (8d7c47a) Fixed: remove explicit use of Mac OS X 10.5 SDK, replace with latest OS X in `fontinfo`.
-* (7958775) Fixed: bootstrap doesn't handle specific OpenJDK Runtime Environment version.
-* (75a4d8a) Fixed: bootstrap.sh cannot filter the OpenRDK version key out correctly.
-* (06d0357) Fixed: the `Objective-J` VIM highlighting has been updated and is similar to the official `Objective-C` VIM highlighting and the official `JavaScript` VIM highlighting.
-* (a822ec7) Fixed: the command `jake` works in the Cappuccino directory for non-MacOS system.
-* (e155cca) Fixed: old CI scripts have been removed from the Tools directory.
-* (c484e4a) Fixed: `NativeHost` is no longer built by default.
+* (c21d0c6) Fixed: dependency on tusk in `jakefile`.
+* (372372a) Fixed: `capp_lint` didn't handle protocol.
+* (8d7c47a) Remove explicit use of Mac OS X 10.5 SDK, replace with latest OS X in `fontinfo`.
+* (7958775, 75a4d8a) Fixed: `bootstrap.sh` didn't handle specific OpenJDK Runtime Environment version. `bootstrap.sh` could not filter the OpenJDK version key out correctly.
+* (a822ec7) Fixed: `jake` did not work in the Cappuccino directory for non-Mac OS X systems.
+* (e155cca) Old CI scripts have been removed from the Tools directory.
+* (c484e4a) NativeHost is no longer built by default.
 * (c3fc6a0) Fixed: the URL of the current release version of Cappuccino was wrong in the documentation.
 * (e40612a) Fixed: in the `Jakefile` template, the configuration build environment parameter could have multiple values. Now this variable is correctly set by detecting the build environment.
-* (fdc5ed9) Fixed: the configuration files of `doxygen` has been redesigned. The command `jake docset` has been added.
 * (de3eb86) Fixed: some warnings when compiling Cappuccino with `rhino`.
-* (ee688d9) Fixed: showcase of themes are broken
+* (ee688d9) Fixed: showcase of themes was broken.
 
 OJTest
 ------
-* (1ab1ac2) New: Possibility to launch a set of tests from a test file.
-* (9bb55a2) New: Added the methods `+setUp` and `+tearDown`.
-* (410d9ce) New: Added the number of tests launched by `OJTest`.
-* (080b5b7) New: Warnings raised when tests are declared several times.
+* (1ab1ac2) New: ability to launch a set of tests from a test file.
+* (9bb55a2) New: `+setUp` and `+tearDown` methods.
+* (410d9ce) New: print the number of tests launched by `OJTest`.
+* (080b5b7) New: warnings raised when tests are declared several times.
 
 *Bug Fixes:*
 
