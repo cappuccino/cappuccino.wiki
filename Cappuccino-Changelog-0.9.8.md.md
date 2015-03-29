@@ -1,6 +1,6 @@
 ## What's New in Cappuccino 0.9.8
 
-*Release date : 2015-03-15*
+*Release date : 2015-03-29*
 
 Cappuccino 0.9.8 introduces multiline support for CPTextField, Cucapp, XcodeCapp 3.2 and over 300 other changes and improvements.
 
