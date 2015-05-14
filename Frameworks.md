@@ -83,4 +83,35 @@ bash$ OBJJ_SEARCH_PATHS="../../Frameworks:Frameworks" jake install
 
 ### Loading a Resource
 
+Say you have an Info.plist as such:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CPBundleIdentifier</key>
+	<string>net.example.DesignerApp</string>
+	<key>CPBundleName</key>
+	<string>Designer App</string>
+</dict>
+</plist>
+```
+
+Inside the following directory structure:
+```
+ - /Info.plist
+ - /Resources
+ | - /Images
+ | | - icon.png
+ |
+```
+
+Loading a bundle is a simple matter of:
+```objj
+        var bundle = [CPBundle bundleWithIdentifier:"net.example.DesignerApp"];
+        var file = [bundle pathForResource:@"Images/icon.png"];
+        var image = [[CPImage alloc] initWithContentsOfFile:file];
+```
+
 ## Best Practices for Frameworks 
