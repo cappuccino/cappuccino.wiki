@@ -4,7 +4,6 @@ If you see a module without a description, feel free to edit the page and add it
 
 h4(#widgets). "Widgets":#widgets
 * "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
-* "Cappuccino Datepicker":https://github.com/Me1000/Cappuccino-datepicker -- An NSDatePicker like component for Cappuccino.
 * "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
 * "CPTextView":https://github.com/daboe01/CPTextView -- Rich Text Editor (RTE) framework with CPAttributedString and RTF support
 * "CSRichTextEditor":https://github.com/ryanjafari/CSRichTextEditor -- Rich Text Editor (RTE)
