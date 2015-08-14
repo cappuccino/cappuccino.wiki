@@ -21,7 +21,8 @@ h3. Contributing
 h3. Community
 
 * Subscribe to the "mailing list":http://groups.google.com/group/objectivej/
-* Chat with us directly on the "IRC Channel":irc://irc.freenode.net#cappuccino
+* Chat with us directly on our "Gitter room":https://gitter.im/cappuccino/cappuccino (active)
+* Chat with us directly on the "IRC Channel":irc://irc.freenode.net#cappuccino (mostly inactive)
 * Check out the [[Current Projects]] people are working on.
 
 h3. [[Modules]]
