@@ -28,7 +28,7 @@ So, if you do nothing, your application will receive nothing (except, of course,
 
 @end
 ```
-_Remark:_ -removeAllTrackinkAreas is a convenient method (that doesn't exist in Cocoa) that, as you can guess, removes all tracking areas of the view.
+_Remark:_ -removeAllTrackinkAreas is a convenience method (that doesn't exist in Cocoa) that, as you can guess, removes all tracking areas of the view.
 
 ##Cursor management##
 
