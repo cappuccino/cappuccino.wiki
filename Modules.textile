@@ -21,6 +21,7 @@ h4(#widgets). "Widgets":#widgets
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "Lazy CollectionView":https://github.com/daboe01/LazyCollectionView/blob/master/LazyCollectionView.j -- A subclass of CPCollectionView that only puts onscreen items into the DOM.
 * "SpreadSheetTableView":https://github.com/coalkids/SpreadSheetTableView -- Enhanced Cappuccino CPTableView component to enable Excel-style keyboard navigation.
+* "Timeline view":https://github.com/daboe01/TimelineViewTest -- a multilane timeline view with interactive ruler
 * "WKTextView":https://github.com/wireload/WKTextView -- Rich Text Editor (RTE)
 
 h4(#database-backend-related). "Database / backend related":#database-related
