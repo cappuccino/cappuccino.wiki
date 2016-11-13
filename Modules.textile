@@ -5,7 +5,6 @@ If you see a module without a description, feel free to edit the page and add it
 h4(#widgets). "Widgets":#widgets
 * "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 * "cappuccino-starrater":https://github.com/angerman/cappuccino-starrater/tree/v2.0 -- Fully customizable star rater control
-* "CPTextView":https://github.com/daboe01/CPTextView -- Rich Text Editor (RTE) framework with CPAttributedString and RTF support
 * "Cup":https://github.com/aparajita/Cup -- Full-featured file upload framework.
 * "cupDraw":https://github.com/estebanroblesluna/cupDraw -- Framework for creating graphical editors in the spirit of Smalltalk Hotdraw
 * "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Mutli-browser Drag and drop file upload.
