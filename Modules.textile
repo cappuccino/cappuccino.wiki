@@ -79,5 +79,4 @@ h4(#misc). "Misc":#misc
 * "mixpanel-cappuccino":https://github.com/fpotter/mixpanel-cappuccino -- A Cappuccino wrapper around MixPanel's Javascript API
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
 * "SCAuth":https://github.com/saikat/SCAuth -- Framework for handling authentication on the frontend of your Cappuccino application
-* "TNKit":https://github.com/primalmotion/TNKit -- Misc widgets and helpers extracted from the Archipel Project
 * "Digest Authentication Example":https://github.com/purem/cappudigest
