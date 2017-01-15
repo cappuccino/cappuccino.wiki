@@ -13,7 +13,7 @@ h2. 2. Project Proposal
 
 * If you've done any research or have experience in this area, please share some of it.
 
-* Try to identify what you think will be the biggest roadblocks to succesfully completing the project. 
+* Try to identify what you think will be the biggest roadblocks to successfully completing the project. 
 
 * Will this project be part of the core of Cappuccino? Obviously Cappuccino is designed to be a powerful application framework, but it is not all encompassing. A lot of functionality should not be included directly in the project, but would make for a great external framework that could be dropped into Cappuccino projects. Which do you see your idea as?
 
