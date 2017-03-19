@@ -2,7 +2,7 @@ This is a repository of the many Objective-J and Cappuccino tutorials floating a
 
 h3. Written Tutorials
 
-* "Cappuccino Tutorials":http://cappuccino.org/learn/tutorials/ The cappuccino.org tutorials
+* "Cappuccino Tutorials":http://www.cappuccino-project.org/learn/ The cappuccino-project.org tutorials
 * "Think Vitamin Undo Tutorial":http://carsonified.com/blog/features/ajax/add-undo-and-redo-to-your-web-application-with-cappuccino/ Adding undo and redo to your Cappuccino App
 * "LittleTree Tutorials":http://www.littletreesoftware.com/blog/category/tutorials/objectivej/ A nice set of introductory tutorials, especially if you are already familiar with Objective-C and Cocoa.
 * "http://www.nice-panorama.com/Programmation/cappuccino/":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
