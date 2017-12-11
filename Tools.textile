@@ -24,6 +24,7 @@ The Tools Package also includes editing modules for the following text editors:
 Support for other editors is available as well
 
 * "Visual Studio 2010, 2012":http://visualstudiogallery.msdn.microsoft.com/ec609343-ba2c-421d-935c-a827cb10b809
+* "Visual Studio Code":https://marketplace.visualstudio.com/items?itemName=rramsden.cappuccino
 * "Sublime Text 2":http://www.sublimetext.com/2
 ** "Cappuccino bundle":https://github.com/aparajita/Cappuccino-Sublime (Also available via "Package Control":http://wbond.net/sublime_packages/package_control)
 * "TextMate":http://macromates.com/
