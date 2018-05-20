@@ -8,6 +8,7 @@ h3. Getting Started
 * There are a number of [[Tools]] you can download that can help you develop, debug, and deploy.
 * Cappuccino applications often are browser-based front-ends to a server system.  To communicate with the server side scripts and databases, you will likely need some sort of "client-server communications":https://github.com/cappuccino/cappuccino/wiki/Modules#database-related.
 * Check out a "live demo":http://davidsiaw.github.io/cappuccino-demos/ and "a newer live demo":http://davidsiaw.github.io/Cappuccino-Kitchen-Sink/ of widgets in cappuccino
+* Check out our "manual tests": https://cappuccino-testbook.5apps.com/
 * Read the [[FAQ]].
 * Read the [[Glossary]] if you come across terms you don't recognize. And let us know if there's a term missing!
 
