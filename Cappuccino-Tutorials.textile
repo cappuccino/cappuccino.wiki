@@ -3,19 +3,5 @@ This is a repository of the many Objective-J and Cappuccino tutorials floating a
 h3. Written Tutorials
 
 * "Cappuccino Tutorials":http://www.cappuccino-project.org/learn/ The cappuccino-project.org tutorials
-* "Think Vitamin Undo Tutorial":http://carsonified.com/blog/features/ajax/add-undo-and-redo-to-your-web-application-with-cappuccino/ Adding undo and redo to your Cappuccino App
-* "LittleTree Tutorials":http://www.littletreesoftware.com/blog/category/tutorials/objectivej/ A nice set of introductory tutorials, especially if you are already familiar with Objective-C and Cocoa.
-* "http://www.nice-panorama.com/Programmation/cappuccino/":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
-* "How to create a star rater with Cappuccino":http://journal.moritzangermann.com/2009/03/06/revised-how-to-create-a-star-rater-with-cappuccino
-* "Real Life Cappuccino Tutorial":http://blog.springenwerk.com/search/label/Cappuccino Shows step by step how I've built "this real customer application":http://blog.springenwerk.com/2009/09/my-first-cappuccino-app.html
 * "Objective-J and Cappuccino":http://philippe.laval.free.fr/Programmation/Cappuccino/ Includes several tutorials including  Foundation, Appkit, Fun with CPSplitView and Using Data Serialization for Client Server Communication
-* "Intro to Cappuccino :: Quick and Dirty":http://www.wattz.net/article/intro_to_cappuccino/ Creating a simple Cappuccino Nib based app
-* "German Cappuccino Tutorials":http://cappuccinotutorials.wordpress.com/ Cappuccino Tutorials in German Language
-* "Cappuccino Bits series":http://www.icoretech.org/tag/cappuccino/ A set of guides to get the basics of Cappuccino
-* "Cappuccino Notebook":http://cappnotes.worldofkrauss.com/ A collection of articles, thoughts, and examples of our learning of the Cappuccino Web Framework
-* "Basic Nib-based Cappuccino Tutorial":http://blog.springenwerk.com/2010/02/basic-cappuccino-tutorial.html Step by step and it also shows you how to use MapKit with Interface Builder and custom actions and outlets.
 
-h3. Screencasts
-
-* "http://cappuccinocasts.com/":http://cappuccinocasts.com/ - Cappuccino Screencasts, everything from nib2cib to Rails integration.
-* "http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials":http://community.acrylis.net/archives/category/tutorials/cappuccino-tutorials - nib2cib screencasts
