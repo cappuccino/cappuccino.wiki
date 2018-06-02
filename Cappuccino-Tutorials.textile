@@ -2,7 +2,7 @@ This is a repository of the many Objective-J and Cappuccino tutorials floating a
 
 h3. Written Tutorials
 
-* "Cappuccino Tutorials":http://www.cappuccino-project.org/learn/ The cappuccino-project.org tutorials
+* "Official Cappuccino Tutorials":http://www.cappuccino-project.org/learn/ The cappuccino-project.org tutorials
 * "Objective-J and Cappuccino":http://philippe.laval.free.fr/Programmation/Cappuccino/ Includes several tutorials including  Foundation, Appkit, Fun with CPSplitView and Using Data Serialization for Client Server Communication
 * "Springenwerk Cappuccino Tutorial":http://www.springenwerk.com/2010/02/basic-cappuccino-tutorial.html
 * "Undo Tutorial":http://blog.teamtreehouse.com/add-undo-and-redo-to-your-web-application-with-cappuccino Adding undo and redo to your Cappuccino App
