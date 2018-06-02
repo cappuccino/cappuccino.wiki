@@ -4,13 +4,12 @@
 
 h3. Getting Started
 
+* Read the [[FAQ]].
 * If you're new to Objective-J and Cappuccino, you might want to start by downloading the "Latest Stable Version":http://www.cappuccino-project.org/download and reading through a few of the "tutorials":https://github.com/cappuccino/cappuccino/wiki/Cappuccino-Tutorials. The source code of the official demos is "hosted on github":http://github.com/cappuccino/cappuccino-demos.
 * Make sure to check out the "cappuccino cookbook":https://cappuccino-cookbook.5apps.com/
 * There are a number of [[Tools]] you can download that can help you develop, debug, and deploy.
-* Cappuccino applications often are browser-based front-ends to a server system.  To communicate with the server side scripts and databases, you will likely need some sort of "client-server communications":https://github.com/cappuccino/cappuccino/wiki/Modules#database-related.
 * Check out a "live demo":http://davidsiaw.github.io/cappuccino-demos/ and "a newer live demo":http://davidsiaw.github.io/Cappuccino-Kitchen-Sink/ of widgets in cappuccino
 * Check out our "manual tests":https://cappuccino-testbook.5apps.com/
-* Read the [[FAQ]].
 * Read the [[Glossary]] if you come across terms you don't recognize. And let us know if there's a term missing!
 
 h3. Contributing
