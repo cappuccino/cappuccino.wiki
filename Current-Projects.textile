@@ -3,7 +3,6 @@ This page hosts a sample of ongoing Cappuccino projects for inspiration and for 
 Feel free to add your own projects to this page. The projects need not be finished or publishable, but they do need to work for all to see, comment and collaborate.
 
 * "Archipel":http://archipelproject.org
-* "GitHub Issues":http://githubissues.heroku.com/
 * "Lights Off":http://cappuccino.org/learn/demos/LightsOff/
 * "Mockingbird":http://www.gomockingbird.com/
 * "almost.at":http://almost.at/
@@ -21,6 +20,7 @@ h2. Broken Apps
 
 Are these your apps? They might not be working so please take a look.
 
+* "GitHub Issues":http://githubissues.heroku.com/
 * "TimeTable":http://timetableapp.com/
 * "CP2JavaWS bridge demos":http://cp2javaws.appspot.com/
 * "Movie Notes":http://peepcode.com/system/uploads/screenshots/MovieNotes-20090707-225620.png
