@@ -10,6 +10,7 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
 * "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
 * "R.W. Elephant":http://www.rwelephant.com
+* "Optical illusions by Michael Bach":https://michaelbach.de/ot/index.html
 
 h2. Broken Apps
 
