@@ -7,7 +7,6 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Mockingbird":http://www.gomockingbird.com/
 * "Picnshow":http://www.picnshow.com/
 * "Cappuccino front end for Rdio®":http://www.uhoo.us/
-* "Cappuccino Demos":http://github.com/cappuccino/cappuccino-demos
 * "Flatter Files":http://www.flatterfiles.com
 * "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
 * "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
