@@ -3,7 +3,7 @@ This page hosts a sample of ongoing Cappuccino projects for inspiration and for 
 Feel free to add your own projects to this page. The projects need not be finished or publishable, but they do need to work for all to see, comment and collaborate.
 
 * "Archipel":http://archipelproject.org
-* "Lights Off":http://cappuccino.org/learn/demos/LightsOff/
+* "Lights Off":http://cappuccino-project.org/learn/demos/LightsOff/
 * "Mockingbird":http://www.gomockingbird.com/
 * "almost.at":http://almost.at/
 * "Xeo-CSS":https://www.xeo-css.com/
