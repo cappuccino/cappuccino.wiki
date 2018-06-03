@@ -5,7 +5,6 @@ Feel free to add your own projects to this page. The projects need not be finish
 * "Archipel":http://archipelproject.org
 * "Lights Off":http://cappuccino-project.org/learn/demos/LightsOff/
 * "Mockingbird":http://www.gomockingbird.com/
-* "Xeo-CSS":https://www.xeo-css.com/
 * "Spot Specific Apps a la Carte":http://maker.spotspecific.com/
 * "Picnshow":http://www.picnshow.com/
 * "Cappuccino front end for Rdio®":http://www.uhoo.us/
@@ -19,6 +18,7 @@ h2. Broken Apps
 
 Are these your apps? They might not be working so please take a look.
 
+* "Xeo-CSS":https://www.xeo-css.com/
 * "almost.at":http://almost.at/
 * "GitHub Issues":http://githubissues.heroku.com/
 * "TimeTable":http://timetableapp.com/
