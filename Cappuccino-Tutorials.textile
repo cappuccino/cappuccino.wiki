@@ -7,3 +7,7 @@ h3. Written Tutorials
 * "Springenwerk Cappuccino tutorial":http://www.springenwerk.com/2010/02/basic-cappuccino-tutorial.html
 * "Nice-panorama.com Cappuccino tutorial":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
 * "Undo Tutorial":http://blog.teamtreehouse.com/add-undo-and-redo-to-your-web-application-with-cappuccino - Adding undo and redo to your Cappuccino App
+
+h3. Video Tutorials
+
+* "Francisco Tolmasky: Objective-J Language and Cappuccino Frameworks":https://www.youtube.com/watch?v=UwSaR5PsJBQ
