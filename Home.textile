@@ -4,13 +4,13 @@
 
 h3. Getting Started
 
-* Download the "latest starter package":http://www.cappuccino-project.org/download
-* Read a few of the "tutorials":https://github.com/cappuccino/cappuccino/wiki/Cappuccino-Tutorials.
-* Check out the "live cappuccino cookbook tutorials":https://cappuccino-cookbook.5apps.com/
-* Check out a "live demo":https://cappuccino-testbook.5apps.com/#ThemeKitchenSink of the widgets in cappuccino
+* Download the "latest starter package":http://www.cappuccino-project.org/download/.
+* Read a few of the "tutorials":https://github.com/cappuccino/cappuccino/wiki/Cappuccino-Tutorials/.
+* Check out the "live cappuccino cookbook tutorials":https://cappuccino-cookbook.5apps.com/.
+* Check out a "live demo":https://cappuccino-testbook.5apps.com/#ThemeKitchenSink of the widgets in cappuccino.
 * Check out our "manual tests":https://cappuccino-testbook.5apps.com/
-* Read the [[Glossary]] if you come across terms you don't recognize. And let us know if there's a term missing!
-* There are a number of [[Tools]] you can download that can help you develop, debug, and deploy.
+* Read the [[Glossary]] if you come across terms you don't recognize.
+* There are a number of [[Tools]] you can download.
 * Read the [[FAQ]].
 
 h3. Contributing
