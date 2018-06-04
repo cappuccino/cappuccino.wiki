@@ -1,8 +1,6 @@
 * "Calendar View":http://gist.github.com/102737
-* "UploadButton":http://gist.github.com/38069 - this file upload button code has been updated "here":http://github.com/MCF/FileUpload
 * "CPViewController & CPNavigationController":http://gist.github.com/158757
 * "CPPropertyAnimation":http://gist.github.com/151545
 * "CPLightbox":http://gist.github.com/120813
 * "CPLocalizedString":http://gist.github.com/152167
-* "CPTooltip":http://gist.github.com/180177
 * "DatePicker":http://github.com/Me1000/Cappuccino-datepicker/tree/master 
