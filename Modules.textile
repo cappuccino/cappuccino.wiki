@@ -6,7 +6,7 @@ h4(#widgets). "Widgets":#widgets
 * "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 * "Cup":https://github.com/aparajita/Cup -- Full-featured file upload framework.
 * "cupDraw":https://github.com/estebanroblesluna/cupDraw -- Framework for creating graphical editors in the spirit of Smalltalk Hotdraw
-* "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Mutli-browser Drag and drop file upload.
+* "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Cross-browser Drag and drop file upload.
 * "EKActivityIndicatorView":https://github.com/eliaskg/EKActivityIndicatorView -- Display loading animations with ease.
 * "EKGradientView":https://github.com/eliaskg/EKGradientView -- Create simple gradients
 * "EKImageReflection":https://github.com/eliaskg/EKImageReflection -- Create beautiful reflections on images
