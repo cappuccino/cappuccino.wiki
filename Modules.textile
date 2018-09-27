@@ -44,7 +44,7 @@ h4(#media). "Media":#media
 
 h4(#location). "Location":#location
 * "MapKit":https://github.com/jfahrenkrug/MapKit -- Use google maps in your Cappuccino application
-* "MapKit":https://github.com/cacaodev/MapKit -- Another MapKit framework with OS 10.9 features and API. 
+* "MapKit":https://github.com/cacaodev/MapKit -- MapKit / google maps framework with annotations, overlays, shape renderers, directions, routes, reverse geoloc. 
 * "CappuGeo":https://github.com/nickjs/CappuGeo — CoreLocation and MapKit for Cappuccino
 
 h4(#testing-frameworks). "Testing Frameworks":#testing-frameworks
