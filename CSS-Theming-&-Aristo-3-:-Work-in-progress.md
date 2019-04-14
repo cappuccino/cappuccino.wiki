@@ -21,11 +21,11 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 >             html, body, h1, p {
 >                 margin: 0;
 >                 padding: 0;
-
+> 
 >                 // Use optimizeLegibility for text precision ; auto for standard rendering
 >                 text-rendering: optimizeLegibility;
 >             }
-
+> 
 >             /* We need a body wrapper because Cappuccino is unhappy if we change the body element */
 >             #cappuccino-body {
 >                 /* Position it absolutely so it will fill the height without content */
@@ -33,34 +33,34 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 >                 top: 0;
 >                 bottom: 0;
 >                 width: 100%;
-
+> 
 >                 /* Put it at the bottom of the stack so it doesn't interfere with UI */
 >                 z-index: 0;
 >             }
-
+> 
 >             #cappuccino-body .container {
 >                 display: table;
 >                 margin: 0 auto;
 >                 height: 100%;
 >             }
-
+> 
 >             #cappuccino-body .content {
 >                 display: table-cell;
 >                 height: 100%;
 >                 vertical-align: top;
 >             }
-
+> 
 >             #loading {
 >                 position: relative;
 >                 top: 35%;
 >             }
-
+> 
 >             #loading-text {
 >                 height: 1.5em;
 >                 color: #555;
 >                 font: normal bold 36px/36px Arial, sans-serif;
 >             }
-
+> 
 >             #progress-indicator {
 >                 padding: 0px;
 >                 height: 16px;
@@ -68,19 +68,19 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 >                 border-radius: 18px;
 >                 background-color: white;
 >             }
-
+> 
 >             #progress-bar {
 >                 position: relative;
 >                 top: -1px;
 >                 left: -1px;
 >                 display: block;
 >                 height: 18px;
-
+> 
 >                 /* Compensate for moving the bar left 1px to overlap the indicator border */
 >                 border-right: 1px solid #555;
 >                 background-color: #555;
 >             }
-
+> 
 >             #noscript {
 >                 position: relative;
 >                 top: 35%;
@@ -92,7 +92,7 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 >                 text-align: center;
 >                 font: bold 24px Arial, sans-serif;
 >             }
-
+> 
 >             #noscript a {
 >                 color: #98c0ff;
 >                 text-decoration: none;
