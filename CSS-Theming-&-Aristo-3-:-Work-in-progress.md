@@ -6,6 +6,6 @@ For now, in order to test Aristo3, you have to include those PR's :
 
 #2688, #2689, #2701, #2719, #2760, #2761, #2777, #2827, #2828
 
-- CPButton : #2829
+- CPButton : #2829 (only standard size push buttons are finished)
 
 To be continued...
