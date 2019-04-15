@@ -10,6 +10,7 @@ For now, in order to test Aristo3, you have to include those PR's :
 - CPButton : #2829 (only standard size push buttons are finished)
 - CPCheckBox : should be OK without modification
 - CPRadio : should be OK without modification
+- CPTextField : #2832
 
 Add the following declarations in your Info.plist : 
 
