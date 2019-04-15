@@ -8,8 +8,8 @@ For now, in order to test Aristo3, you have to include those PR's :
 
 - Aristo3 theme : #2830 (a highly "in progress" work, please be kind on this one)
 - CPButton : #2829 (only standard size push buttons are finished)
-- CPCheckBox : should be OK without modification
-- CPRadio : should be OK without modification
+- CPCheckBox : should be OK without modification (but needs new CPButton)
+- CPRadio : should be OK without modification (but needs new CPButton)
 - CPTextField : #2832
 - CPSearchField : #2833 (this one needs #2777 !)
 
