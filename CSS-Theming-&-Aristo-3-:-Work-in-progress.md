@@ -8,6 +8,7 @@ For now, in order to test Aristo3, you have to include those PR's :
 
 - Aristo3 theme : #2830 (a highly "in progress" work, please be kind on this one)
 - CPButton : #2829 (only standard size push buttons are finished)
+- CPCheckBox : should be OK without modification
 
 Add the following declarations in your Info.plist : 
 
