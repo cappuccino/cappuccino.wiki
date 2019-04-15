@@ -11,6 +11,7 @@ For now, in order to test Aristo3, you have to include those PR's :
 - CPCheckBox : should be OK without modification
 - CPRadio : should be OK without modification
 - CPTextField : #2832
+- CPSearchField : #2833 (this one needs #2777 !)
 
 Add the following declarations in your Info.plist : 
 
