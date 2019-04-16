@@ -13,6 +13,10 @@ For now, in order to test Aristo3, you have to include those PR's :
 - CPTextField : #2832
 - CPSearchField : #2833 (this one needs #2777 !)
 - CPBox : #2834
+- Menus : #2836
+- CPScrollView : #2837
+- CPSegmentedControl : #2838
+- CPSlider : #2839
 
 Add the following declarations in your Info.plist : 
 
