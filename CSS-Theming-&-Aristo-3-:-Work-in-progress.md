@@ -21,6 +21,7 @@ For now, in order to test Aristo3, you have to include those PR's :
 - CPSlider : #2839
 - CPSplitView : #2840 (be cautious, not yet ready for prime time...)
 - CPTabView : #2841
+- Windows : #2842
 
 Add the following declarations in your Info.plist : 
 
