@@ -159,7 +159,7 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 
 
 ## Known problems 
-- check marks of check boxes placed in a table cell does not follow the box (@jasperdeb)
+- check marks of check boxes placed in a table cell don't follow the box (@jasperdeb)
 - CPBox setFillColor with a CPColor does not work (@jasperdeb)
 - CPBox setBorderType:CPLineBorder does not work (@jasperdeb)
 - When a CPSearchField is used in an automatic layout, the magnifying glass in the center of textfield does not follow the changed width of the field. In Cocoa the position of the magnifying glass is updated when the size changes. (@jasperdeb)
