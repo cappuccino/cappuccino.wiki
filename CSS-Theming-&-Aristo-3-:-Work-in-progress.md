@@ -158,7 +158,7 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 >         </style>
 
 
-Know problems : 
+## Know problems 
 - check marks of check boxes placed in a table cell does not follow the box (@jasperdeb)
 - CPBox setFillColor with a CPColor does not work (@jasperdeb)
 - CPBox setBorderType:CPLineBorder does not work (@jasperdeb)
