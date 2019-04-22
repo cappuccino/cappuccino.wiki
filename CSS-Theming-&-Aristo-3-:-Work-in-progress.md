@@ -2,7 +2,7 @@ You can find on this page the current state of CSS Theming & Aristo 3 CSS theme 
 
 I'll adapt this page as often as possible, so you'll be able to test what's ready (or testable even if not finished).
 
-As list of know problems can be found at the end of this page.
+As list of known problems can be found at the end of this page.
 
 Globally, only standard size controls are done. Other sizes will come later (small & mini).
 
@@ -158,7 +158,7 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 >         </style>
 
 
-## Know problems 
+## Known problems 
 - check marks of check boxes placed in a table cell does not follow the box (@jasperdeb)
 - CPBox setFillColor with a CPColor does not work (@jasperdeb)
 - CPBox setBorderType:CPLineBorder does not work (@jasperdeb)
