@@ -2,6 +2,8 @@ You can find on this page the current state of CSS Theming & Aristo 3 CSS theme 
 
 I'll adapt this page as often as possible, so you'll be able to test what's ready (or testable even if not finished).
 
+As list of know problems can be found at the end of this page.
+
 Globally, only standard size controls are done. Other sizes will come later (small & mini).
 
 For now, in order to test Aristo3, you have to include those PR's : 
@@ -156,4 +158,10 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 >         </style>
 
 
-To be continued...
+Know problems : 
+- check marks of check boxes placed in a table cell does not follow the box (@jasperdeb)
+- CPBox setFillColor with a CPColor does not work (@jasperdeb)
+- CPBox setBorderType:CPLineBorder does not work (@jasperdeb)
+- When a CPSearchField is used in an automatic layout, the magnifying glass in the center of textfield does not follow the changed width of the field. In Cocoa the position of the magnifying glass is updated when the size changes. (@jasperdeb)
+- CPTokenField the letters g and j fall of the tokenfield. (@jasperdeb)
+- CPCheckBox as an element in a CPTableView the animation is also there when the data in the CPTableView is (re)loaded. (@jasperdeb)
