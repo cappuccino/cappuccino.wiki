@@ -159,9 +159,11 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 
 
 ## Known problems 
-- check marks of check boxes placed in a table cell don't follow the box (@jasperdeb)
+- [Should now be OK] check marks of check boxes placed in a table cell don't follow the box (@jasperdeb)
 - CPBox setFillColor with a CPColor does not work (@jasperdeb)
 - CPBox setBorderType:CPLineBorder does not work (@jasperdeb)
 - When a CPSearchField is used in an automatic layout, the magnifying glass in the center of textfield does not follow the changed width of the field. In Cocoa the position of the magnifying glass is updated when the size changes. (@jasperdeb)
 - CPTokenField the letters g and j fall of the tokenfield. (@jasperdeb)
 - CPCheckBox as an element in a CPTableView the animation is also there when the data in the CPTableView is (re)loaded. (@jasperdeb)
+- CPSearchField without placeholder text is not working (@timhowell01)
+- autosave seems to brake split views, tables, … during initialization (@didierkorthoudt)
