@@ -168,5 +168,5 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 - CPSearchField without placeholder text is not working (@timhowell01)
 - autosave seems to brake split views, tables, … during initialization (@didierkorthoudt)
 
-A simple Python 3.6+ script is available to [download necessary Pull Requests as patches](https://gist.github.com/enquora/397b9eb6cab013cdd2e4d524c7ab0e42#file-get_aristo3_patches-py) for application to a test repository
+A simple Python script is available to [download necessary Pull Requests as patches](https://gist.github.com/enquora/397b9eb6cab013cdd2e4d524c7ab0e42#file-get_aristo3_patches-py) for application to a test repository
 
