@@ -170,3 +170,8 @@ For optimal rendering, update your index(-debug).html file, replacing the <style
 
 A simple Python script is available to [download necessary Pull Requests as patches](https://gist.github.com/enquora/397b9eb6cab013cdd2e4d524c7ab0e42#file-get_aristo3_patches-py) for application to a test repository
 
+## capp_env Aristo3 "Work in Progress"
+
+Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
+
+Version as of 2019-04-28 : http://www.segi.be/capptests/work.zip
