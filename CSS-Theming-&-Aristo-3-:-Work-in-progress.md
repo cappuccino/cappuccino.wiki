@@ -178,7 +178,7 @@ Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment
 
 What's new : 
 - CPSearchField fixes : 
-  - Consistent behavior with modern Cocoa when loosing then getting back key first responder (when changing key window)
+  - Consistent behavior with modern Cocoa when losing then getting back key first responder (when changing key window)
   - When a search action is set, "return" now selects the input characters
   - When clicking on the cancel search cross (or "esc"), the field looses its first key responder status (consistent with Cocoa)
   - Correct animation of the magnifier and placeholder text when entering the field (the input caret now appears AFTER the end of the animation)
