@@ -174,4 +174,23 @@ A simple Python script is available to [download necessary Pull Requests as patc
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
 
-Version as of 2019-04-28 : http://www.segi.be/capptests/work.zip
+### 2019-04-30
+
+What's new : 
+- CPSearchField fixes : 
+  - Consistent behavior with modern Cocoa when loosing then getting back key first responder (when changing key window)
+  - When a search action is set, "return" now selects the input characters
+  - When clicking on the cancel search cross (or "esc"), the field looses its first key responder status (consistent with Cocoa)
+  - Correct animation of the magnifier and placeholder text when entering the field (the input caret now appears AFTER the end of the animation)
+  - Correct tracking areas management
+
+- CPMenu fixes (for the search menu but also for all menus) : 
+  - When an item is selected, passing the mouse over an inactive item deselects the first one (consistent with Cocoa)
+  - When using keyboard arrows to navigate the menu, now stops at first/last active item (consistent with Cocoa)
+  - When typing characters, now correctly filters them (blocking them from being also entered in the search field)
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190430.zip
+
+### 2019-04-28 
+
+- First distribution : http://www.segi.be/capptests/work.zip
