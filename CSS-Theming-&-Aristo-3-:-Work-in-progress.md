@@ -29,133 +29,6 @@ For now, in order to test Aristo3, you have to include those PR's :
 Add the following declarations in your Info.plist : 
 
 - CPDefaultTheme : Aristo3
-- CPSystemFontFace : SFNSText, Helvetica Neue
-- CPSystemFontSize : 13
-
-For optimal rendering, update your index(-debug).html file, replacing the <style>...</style> statement with : 
-
->         <style type="text/css">
->             html, body, h1, p {
->                 margin: 0;
->                 padding: 0;
-> 
->                 // Use optimizeLegibility for text precision ; auto for standard rendering
->                 text-rendering: optimizeLegibility;
->             }
-> 
->             /* We need a body wrapper because Cappuccino is unhappy if we change the body element */
->             #cappuccino-body {
->                 /* Position it absolutely so it will fill the height without content */
->                 position: absolute;
->                 top: 0;
->                 bottom: 0;
->                 width: 100%;
-> 
->                 /* Put it at the bottom of the stack so it doesn't interfere with UI */
->                 z-index: 0;
->             }
-> 
->             #cappuccino-body .container {
->                 display: table;
->                 margin: 0 auto;
->                 height: 100%;
->             }
-> 
->             #cappuccino-body .content {
->                 display: table-cell;
->                 height: 100%;
->                 vertical-align: top;
->             }
-> 
->             #loading {
->                 position: relative;
->                 top: 35%;
->             }
-> 
->             #loading-text {
->                 height: 1.5em;
->                 color: #555;
->                 font: normal bold 36px/36px Arial, sans-serif;
->             }
-> 
->             #progress-indicator {
->                 padding: 0px;
->                 height: 16px;
->                 border: 5px solid #555;
->                 border-radius: 18px;
->                 background-color: white;
->             }
-> 
->             #progress-bar {
->                 position: relative;
->                 top: -1px;
->                 left: -1px;
->                 display: block;
->                 height: 18px;
-> 
->                 /* Compensate for moving the bar left 1px to overlap the indicator border */
->                 border-right: 1px solid #555;
->                 background-color: #555;
->             }
-> 
->             #noscript {
->                 position: relative;
->                 top: 35%;
->                 padding: 1em 1.5em;
->                 border: 5px solid #555;
->                 border-radius: 16px;
->                 background-color: white;
->                 color: #555;
->                 text-align: center;
->                 font: bold 24px Arial, sans-serif;
->             }
-> 
->             #noscript a {
->                 color: #98c0ff;
->                 text-decoration: none;
->             }
->         
->         @font-face {
->             font-family: 'SFNSText';
->             src: local(".SFNSText-Light"), url("Resources/fonts/SFNSText-Light.woff") format("woff");
->             font-weight: 300
->         }
->         @font-face {
->             font-family: 'SFNSText';
->             src: local(".SFNSText-Medium"), url("Resources/fonts/SFNSText-Medium.woff") format("woff");
->             font-weight: 500
->         }
->         @font-face {
->             font-family: 'SFNSDisplay';
->             src: local(".SFNSDisplay-Light"), url("Resources/fonts/SFNSDisplay-Light.woff") format("woff");
->             font-weight: 300
->         }
->         @font-face {
->             font-family: 'SFNSDisplay';
->             src: local(".SFNSDisplay-Medium"), url("Resources/fonts/SFNSDisplay-Medium.woff") format("woff");
->             font-weight: 500
->         }
->         @font-face {
->             font-family: 'SFNSText';
->             src: local(".SFNSText"), url("Resources/fonts/SFNSText-Regular.woff") format("woff");
->             font-weight: 400
->         }
->         @font-face {
->             font-family: 'SFNSText';
->             src: local(".SFNSText-Bold"), url("Resources/fonts/SFNSText-Bold.woff") format("woff");
->             font-weight: 600
->         }
->         @font-face {
->             font-family: 'SFNSDisplay';
->             src: local(".SFNSDisplay"), url("Resources/fonts/SFNSDisplay-Regular.woff") format("woff");
->             font-weight: 400
->         }
->         @font-face {
->             font-family: 'SFNSDisplay';
->             src: local(".SFNSDisplay-Bold"), url("Resources/fonts/SFNSDisplay-Bold.woff") format("woff");
->             font-weight: 600
->         }
->         </style>
 
 
 ## Known problems 
@@ -173,6 +46,16 @@ A simple Python script is available to [download necessary Pull Requests as patc
 ## capp_env Aristo3 "Work in Progress"
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
+
+### 2019-05-05
+
+What's new : 
+- CPSearchField is now available in the 3 control sizes (regular, small, mini) and should be fully operational.
+- CPFont is now themed. That means that you don't have to add anything to your Info.plist (beside specifying Aristo3 as default theme), nor to your index(-debug).html (if you had done this with previous release, please step back as this could interfere). CSS font definition is now done automatically at runtime, based on the theme. Remark : if you specify the system font in your Info.plist, this will have priority over theme values (so you keep your font).
+- I've started to clean up font definitions in the theme descriptors to that controls effectively use system font (in the correct size)
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190505.zip
+
 
 ### 2019-04-30
 
