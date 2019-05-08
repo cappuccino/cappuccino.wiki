@@ -6,7 +6,7 @@ As list of known problems can be found at the end of this page.
 
 Globally, only standard size controls are done. Other sizes will come later (small & mini).
 
-For now, in order to test Aristo3, you have to include those PR's : 
+For now, in order to test Aristo3, you have to include those PR's (or use the capp_env archive below) : 
 
 #2688, #2689, #2701, #2719, #2760, #2761, #2777, #2827, #2828, #2831, #2835
 
@@ -34,16 +34,25 @@ Add the following declarations in your Info.plist :
 ## Known problems 
 - CPBox setFillColor with a CPColor does not work (@jasperdeb)
 - CPBox setBorderType:CPLineBorder does not work (@jasperdeb)
-- When a CPSearchField is used in an automatic layout, the magnifying glass in the center of textfield does not follow the changed width of the field. In Cocoa the position of the magnifying glass is updated when the size changes. (@jasperdeb)
 - CPTokenField the letters g and j fall of the tokenfield. (@jasperdeb)
 - CPCheckBox as an element in a CPTableView the animation is also there when the data in the CPTableView is (re)loaded. (@jasperdeb)
-- autosave seems to break split views, tables, … during initialization (@didierkorthoudt)
+- autosave seems to break tables, … during initialization (@didierkorthoudt)
 
 A simple Python script is available to [download necessary Pull Requests as patches](https://gist.github.com/enquora/397b9eb6cab013cdd2e4d524c7ab0e42#file-get_aristo3_patches-py) for application to a test repository
 
 ## capp_env Aristo3 "Work in Progress"
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
+
+### 2019-05-08
+
+What's new : 
+- CPSplitView should be ready for tests. Some optimization needs to be done (and code clean up), and Aristo2 compatibility is not yet fixed.
+- Please note that CPSplitView follows now the modern Cocoa way but without CPSplitViewController (so also without NSSplitViewItem). Please refer to the documentation (https://developer.apple.com/documentation/appkit/nssplitview?language=objc) for new methods (arrangedSubviews, arrangesAllSubviews, -addArrangedSubview:, insertArrangedSubview:atIndex:, -removeArrangedSubview:). Holding priorities are not implemented as we don't have (yet) auto layout in Cappuccino.
+- Of course, CPSplitView is 100% CSS based.
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190508.zip
+
 
 ### 2019-05-05
 
