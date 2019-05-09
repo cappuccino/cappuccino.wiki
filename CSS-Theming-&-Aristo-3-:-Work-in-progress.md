@@ -44,6 +44,15 @@ A simple Python script is available to [download necessary Pull Requests as patc
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
 
+### 2019-05-09
+
+What's new : 
+- CPSplitView now provides a correct pane divider, with the same look&feel as Cocoa.
+- CPButton now correctly displays its label
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190509.zip
+
+
 ### 2019-05-08
 
 What's new : 
