@@ -21,7 +21,7 @@ For now, in order to test Aristo3, you have to include those PR's (or use the ca
 - CPScrollView : #2837
 - CPSegmentedControl : #2838
 - CPSlider : #2839
-- CPSplitView : #2840 (be cautious, not yet ready for prime time...)
+- CPSplitView : #2840
 - CPTabView : #2841
 - Windows : #2842
 - Tables : #2843
@@ -43,6 +43,17 @@ A simple Python script is available to [download necessary Pull Requests as patc
 ## capp_env Aristo3 "Work in Progress"
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
+
+### 2019-05-14
+
+What's new : 
+- CPSplitView should be now retro-compatible with Aristo2
+- CPSplitView should be optimized in terms of performances
+- CPSplitView code cleaned
+- CPSearchField : if you set " " (a single space) as placeholder, it will left align the magnifier even when not editing (this is a disruption from Cocoa but it permits you to choose your search field look)
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190514.zip
+
 
 ### 2019-05-09
 
