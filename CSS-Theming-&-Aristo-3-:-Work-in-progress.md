@@ -27,6 +27,7 @@ What's new :
 - XcodeCapp : this version includes a new file in the "Cocoa Classes" project folder called "AppKit.h" needed to be able to bind a delegate for a CPButtonBar
 - Menus : finalized menus with pure CSS marks (submenu, on and mixed states), in all 3 sizes
 - Window buttons : specific Cappuccino window buttons (so they can't be confused with platform buttons) with platform specific layouts (left aligned on Mac, right aligned on Windows)
+- Many little fixes here and there...
 
 This version can be downloaded here : http://www.segi.be/capptests/work-20190801.zip
 And XcodeCapp here : http://www.segi.be/capptests/XcodeCapp.zip
