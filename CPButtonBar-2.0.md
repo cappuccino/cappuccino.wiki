@@ -16,4 +16,8 @@ You can also create a button bar by code with `initWithFrame` method.
 
 # Available buttons
 
+You can only use specific buttons provided by a CPButtonBar.
+
+Compatibility with previous implementation is done by supporting the following class methods (that should be avoided) : `+(id)plusButton`, `+(id)minusButton` and `+(id)actionPopupButton`.
+
 *** Work in progress ***
