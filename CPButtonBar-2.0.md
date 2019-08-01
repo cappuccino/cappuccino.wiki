@@ -6,6 +6,8 @@ Even if button bars are aimed to be used into CPSplitView, they can also be used
 
 # How to use it
 
-The simplest way is to add a custom view 
+The simplest way is to add a custom view to a split view view or to a window, to specify `CPButtonBar` as the custom view class and to bind its `delegate` outlet to your code.
+
+The delegate has to implement `- (void)populateButtonBar:(CPButtonBar)aButtonBar` in order to populate the button bar with "buttons".
 
 *** Work in progress ***
