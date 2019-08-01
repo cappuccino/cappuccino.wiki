@@ -4,6 +4,13 @@ With the introduction of CSS theming and Aristo3 theme, CPButtonBar has been dee
 
 Even if button bars are aimed to be used into CPSplitView, they can also be used to provide control & status bar to any window.
 
+CPButtonBar can now be used with one of the three provided styles :
+* CPButtonBarLegacyStyle : bordered button bar and buttons, gray background
+* CPButtonBarModernStyle : bordered button bar (not buttons), gray background
+* CPButtonBarSmoothStyle : unbordered button bar and buttons, translucide background
+
+The style to be used can be specified using `- (void)setStyle:(CPButtonBarStyle)style` (or specifying a "user defined runtime attribute" `style` in IB with numeric value 1, 2 or 3 (corresponding to legacy, modern and smooth style).
+
 # How to use it
 
 The simplest way is to add a custom view to a split view view or to a window, to specify `CPButtonBar` as the custom view class and to bind its `delegate` outlet to your code.
