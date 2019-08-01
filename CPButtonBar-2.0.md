@@ -10,4 +10,10 @@ The simplest way is to add a custom view to a split view view or to a window, to
 
 The delegate has to implement `- (void)populateButtonBar:(CPButtonBar)aButtonBar` in order to populate the button bar with "buttons".
 
+You can use `user defined runtime attributes` to control some behaviors (see below).
+
+You can also create a button bar by code with `initWithFrame` method.
+
+# Available buttons
+
 *** Work in progress ***
