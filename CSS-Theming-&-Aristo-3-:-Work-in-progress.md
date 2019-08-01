@@ -4,28 +4,6 @@ I'll adapt this page as often as possible, so you'll be able to test what's read
 
 As list of known problems can be found at the end of this page.
 
-Globally, only standard size controls are done. Other sizes will come later (small & mini).
-
-For now, in order to test Aristo3, you have to include those PR's (or use the capp_env archive below) : 
-
-#2688, #2689, #2701, #2719, #2760, #2761, #2777, #2827, #2828, #2831, #2835
-
-- Aristo3 theme : #2830 (a highly "in progress" work, please be kind on this one)
-- CPButton : #2829 (only standard size push buttons are finished)
-- CPCheckBox : should be OK without modification (but needs new CPButton)
-- CPRadio : should be OK without modification (but needs new CPButton)
-- CPTextField : #2832
-- CPSearchField : #2833 (this one needs #2777 !)
-- CPBox : #2834
-- Menus : #2836
-- CPScrollView : #2837
-- CPSegmentedControl : #2838
-- CPSlider : #2839
-- CPSplitView : #2840
-- CPTabView : #2841
-- Windows : #2842
-- Tables : #2843
-
 Add the following declarations in your Info.plist : 
 
 - CPDefaultTheme : Aristo3
@@ -38,11 +16,21 @@ Add the following declarations in your Info.plist :
 - CPCheckBox as an element in a CPTableView the animation is also there when the data in the CPTableView is (re)loaded. (@jasperdeb)
 - autosave seems to break tables, … during initialization (@didierkorthoudt)
 
-A simple Python script is available to [download necessary Pull Requests as patches](https://gist.github.com/enquora/397b9eb6cab013cdd2e4d524c7ab0e42#file-get_aristo3_patches-py) for application to a test repository
-
 ## capp_env Aristo3 "Work in Progress"
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
+
+### 2019-08-01
+
+What's new : 
+- CPButtonBar 2.0 (see documentation)
+- XcodeCapp : this version includes a new file in the "Cocoa Classes" project folder called "AppKit.h" needed to be able to bind a delegate for a CPButtonBar
+- Menus : finalized menus with pure CSS marks (submenu, on and mixed states), in all 3 sizes
+- Window buttons : specific Cappuccino window buttons (so they can't be confused with platform buttons) with platform specific layouts (left aligned on Mac, right aligned on Windows)
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190801.zip
+And XcodeCapp here : http://www.segi.be/capptests/XcodeCapp.zip
+
 
 ### 2019-05-14
 
