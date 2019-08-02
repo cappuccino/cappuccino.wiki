@@ -28,6 +28,7 @@ You can use "user defined runtime attributes" in IB to control some behaviors (s
 
 You can also create a button bar by code with `initWithFrame` method.
 
+ 
 # Available buttons
 
 You can only use specific buttons provided by a CPButtonBar.
@@ -95,29 +96,32 @@ or
 ## Flexible space
 
 `- (id)flexibleSpace`
-
+ 
+ 
 # Available methods
 
 ## Managing buttons
 
-### Setting the buttons
+### Set the buttons
 
 `- (void)setButtons:(CPArray)buttons`
 
-### Adding a button
+### Add a button
 
 `- (void)addButton:(id)button`
 
-### Getting the buttons
+### Get the buttons
 
 `- (CPArray)buttons`
 
 ## Controlling the appearance
 
-### Choosing the button bar style
+### Choose the button bar style
 
 `- (void)setStyle:(CPButtonBarStyle)style`
 
+### Add or remove borders to buttons
 
+`- (void)setButtonsAreBordered:(BOOL)shouldBeBordered`
 
 *** Work in progress ***
