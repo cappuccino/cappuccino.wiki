@@ -43,7 +43,7 @@ Here are the various items you can use with the new CPButtonBar :
 
 `- (id)buttonWithImage:(CPImage)image alternateImage:(CPImage)alternateImage`
 
-The provided images should be 16x16. For better rendering, use double resolution images (32x32 declared as 16x16) or, even better, pure CSS images (not always easy).
+The provided images should be 16x16. For better rendering, use double resolution images (32x32 declared as 16x16) or, even better, pure CSS images (not always easy). The alternate image is used when the button is pushed.
 
 ## Template image button
 
@@ -61,13 +61,19 @@ BTW, `- (id)plusButton` just returns `buttonWithTemplateImage:CPAddTemplateImage
 
 `- (id)pulldownButtonWithImage:(CPImage)image alternateImage:(CPImage)alternateImage`
 
+Provides a pulldown menu button. See `buttonWithImage` for more information.
+
 ## Template image pulldown menu
 
 `- (id)pulldownButtonWithTemplateImage:(CPTemplateImage)templateImage`
 
+Provides a pulldown menu button based on standard images. See `buttonWithTemplateImage` for more information.
+
 ## Textual pulldown menu
 
 `- (id)pulldownButtonWithTitle:(CPString)aTitle`
+
+Provides a pulldown menu button using `aTitle` as label.
 
 ## Textual popup button
 
