@@ -79,9 +79,13 @@ Provides a pulldown menu button using `aTitle` as label.
 
 `- (id)popUpButton`
 
+Provides a popup menu button that will adapt its width to the selected item.
+
 ## Search field
 
 `- (id)searchFieldWithPlaceholder:(CPString)placeholder minWidth:(int)minWidth maxWidth:(int)maxWidth`
+
+Provides a search field that can be either fixed width (just specify the needed width in both minWidth and maxWidth) or flexible (that is it will adapt its width between minWidth and maxWidth, regarding available space).
 
 ## Fixed width label
 
@@ -91,17 +95,27 @@ or
 
 `- (id)labelWithTitle:(CPString)aTitle width:(int)aWidth`
 
+Provides a fixed width label. With the first method, the width of the label is exactly the width of the provided title ; with the second method, the width is fixed to the provided width.
+
 ## Adaptative width label
 
 `- (id)adaptativeLabelWithTitle:(CPString)aTitle`
+
+Provides a label that will adapt its width when the title changes.
 
 ## Separator
 
 `- (id)separator`
 
+Draws a vertical separator. When using "legacy style", separators are not displayed as buttons are bordered.
+
 ## Flexible space
 
 `- (id)flexibleSpace`
+
+Provides a flexible space that will adapt its width to the available space. If multiple flexible spaces are used in a button bar, available space is distributed equally between them.
+
+Flexible spaces enable complex layouts for your button bars, like on those two examples : 
  
  
 # Available methods
