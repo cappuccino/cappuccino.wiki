@@ -1,8 +1,8 @@
 CPButtonBar is a special AppKit widget as it doesn't exist in Cocoa...
 
-With the introduction of CSS theming and Aristo3 theme, CPButtonBar has been deeply reworked to provide more ease of use and more capabilities.
+With the introduction of CSS theming and the Aristo3 theme, CPButtonBar has been completely reworked to provide more ease of use and more capabilities.
 
-Even if button bars are aimed to be used into CPSplitView, they can also be used to provide control & status bar to any window.
+Even if button bars are aimed to be used inside CPSplitView, they can also be used to provide control & status bar to any window.
 
 CPButtonBar can now be used with one of the three provided styles :
 * CPButtonBarLegacyStyle : bordered button bar and buttons, gray background
@@ -16,7 +16,7 @@ CPButtonBar can now be used with one of the three provided styles :
   ![Smooth BB](http://www.segi.be/capptests/CPButtonBar/bbSmooth.png)
   ![Smooth BB](http://www.segi.be/capptests/CPButtonBar/bbSmooth2.png)
 
-The style to be used can be specified using `- (void)setStyle:(CPButtonBarStyle)style` (or specifying a "user defined runtime attribute" `style` in IB with numeric value 1, 2 or 3 (corresponding to legacy, modern and smooth style).
+The style can be specified using `- (void)setStyle:(CPButtonBarStyle)style` (or specifying a "user defined runtime attribute" `style` in IB with numeric value 1, 2 or 3 (corresponding to legacy, modern and smooth style).
 
 # How to use it
 
