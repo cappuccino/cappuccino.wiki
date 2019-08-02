@@ -6,8 +6,15 @@ Even if button bars are aimed to be used into CPSplitView, they can also be used
 
 CPButtonBar can now be used with one of the three provided styles :
 * CPButtonBarLegacyStyle : bordered button bar and buttons, gray background
+
+  ![Legacy BB](http://www.segi.be/capptests/CPButtonBar/bbLegacy.png)
 * CPButtonBarModernStyle : bordered button bar (not buttons), gray background
+
+  ![Modern BB](http://www.segi.be/capptests/CPButtonBar/bbModern.png)
 * CPButtonBarSmoothStyle : unbordered button bar and buttons, translucide background
+
+  ![Smooth BB](http://www.segi.be/capptests/CPButtonBar/bbSmooth.png)
+  ![Smooth BB](http://www.segi.be/capptests/CPButtonBar/bbSmooth2.png)
 
 The style to be used can be specified using `- (void)setStyle:(CPButtonBarStyle)style` (or specifying a "user defined runtime attribute" `style` in IB with numeric value 1, 2 or 3 (corresponding to legacy, modern and smooth style).
 
