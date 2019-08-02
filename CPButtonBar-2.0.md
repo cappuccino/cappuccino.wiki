@@ -178,17 +178,25 @@ Style must be a valid value for CPButtonBarStyle :
 
 If you want to set the style of your button bar via IB, just add a "User Defined Runtime Attribute" named `style`, of type `Number` and specify the corresponding value (1, 2 or 3).
 
+Predefined styles set values for the 3 next properties (borders, top separator and transparency). You can, if you want, set them by your own (please note that Aristo3 doesn't support the combination top separator + transparent background).
+
 ### Add or remove borders to buttons
 
 `- (void)setButtonsAreBordered:(BOOL)shouldBeBordered`
+
+Legacy style uses bordered buttons, modern and smooth styles don't.
 
 ### Add or remove top separator
 
 `- (void)setDrawsSeparator:(BOOL)shouldDrawSeparator`
 
+Legacy and modern styles draw a top separator, smooth style doesn't.
+
 ### Set transparency
 
 `- (void)setIsTransparent:(BOOL)shouldBeTransparent`
+
+Legacy and modern styles use plain background, smooth style uses a transparent (translucide) one.
 
 ## Resize controls
 
