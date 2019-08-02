@@ -33,7 +33,9 @@ You can also create a button bar by code with `initWithFrame` method.
 
 You can only use specific buttons provided by a CPButtonBar.
 
-Compatibility with previous implementation is done by supporting the following class methods (that should be avoided) : `+(id)plusButton`, `+(id)minusButton` and `+(id)actionPopupButton`.
+Compatibility with previous implementation is done by supporting the following class methods (that should be avoided) : 
+
+`+(id)plusButton`, `+(id)minusButton` and `+(id)actionPopupButton`.
 
 In CPButtonBar 2.0, you don't ask the class for buttons anymore but you have to ask your instance. That is : instead of doing `myPlusButton = [CPButtonBar plusButton]`, you have to do `myPlusButton = [myButtonBar plusButton]`.
 
@@ -61,7 +63,7 @@ BTW, `- (id)plusButton` just returns `buttonWithTemplateImage:CPAddTemplateImage
 
 `- (id)pulldownButtonWithImage:(CPImage)image alternateImage:(CPImage)alternateImage`
 
-Provides a pulldown menu button. See `buttonWithImage` for more information.
+Provides a pulldown menu button. See `buttonWithImage` for more information. Please note that your images must not include the down arrow (as this was the case with previous implementation).
 
 ## Template image pulldown menu
 
@@ -109,13 +111,28 @@ Provides a label that will adapt its width when the title changes.
 
 Draws a vertical separator. When using "legacy style", separators are not displayed as buttons are bordered.
 
+Typical usage : `[myButtonBar addButton:[myButtonBar separator]];`
+
+  ![Separator](http://www.segi.be/capptests/CPButtonBar/separator.png)
+
 ## Flexible space
 
 `- (id)flexibleSpace`
 
 Provides a flexible space that will adapt its width to the available space. If multiple flexible spaces are used in a button bar, available space is distributed equally between them.
 
+Typical usage : `[myButtonBar addButton:[myButtonBar flexibleSpace]];`
+
 Flexible spaces enable complex layouts for your button bars, like on those two examples : 
+
+* 2 buttons on the left, a flexible space, 1 pulldown button on the right
+
+  ![Flexible 1](http://www.segi.be/capptests/CPButtonBar/flex1.png)
+
+* 2 buttons on the left, a flexible space, 1 flexible label at the center, a flexible space, 1 pulldown button on the right
+
+  ![Flexible 2](http://www.segi.be/capptests/CPButtonBar/flex2.png)
+
  
  
 # Available methods
