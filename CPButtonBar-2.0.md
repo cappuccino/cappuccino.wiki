@@ -124,4 +124,28 @@ or
 
 `- (void)setButtonsAreBordered:(BOOL)shouldBeBordered`
 
+### Add or remove top separator
+
+`- (void)setDrawsSeparator:(BOOL)shouldDrawSeparator`
+
+### Set transparency
+
+`- (void)setIsTransparent:(BOOL)shouldBeTransparent`
+
+## Resize controls
+
+## Automatic resize control
+
+`- (void)setAutomaticResizeControl:(BOOL)shouldAutomaticallyAddResizeControl`
+
+## Manual resize control
+
+`- (void)setHasLeftResizeControl:(BOOL)shouldHaveLeftResizeControl`
+`- (void)setHasRightResizeControl:(BOOL)shouldHaveRightResizeControl`
+
+### Delegating
+
+`- (void)setDelegate:(id <CPButtonBarDelegate>)aDelegate`
+
+
 *** Work in progress ***
