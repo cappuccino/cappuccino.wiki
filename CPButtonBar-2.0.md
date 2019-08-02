@@ -200,9 +200,24 @@ Legacy and modern styles use plain background, smooth style uses a transparent (
 
 ## Resize controls
 
+If your button bar is part of a split view, it can display resize controls that "extend" the dividers.
+
+If you use IB to design your split view and add your button bar, connection between the two will be done automatically.
+If you create them by code, you have to "attach" your button bar to your split view (remember that your button bar must be a subview of an arranged subview of the split view), by using : 
+
+`[mySplitView attachButtonBar:myButtonBar];`
+
+At that moment, your button bar is able to display resize controls.
+
+Important : by default, Aristo3 doesn't show resize controls (whereas Aristo2 does).
+
+So, if you want them (or some of them), use the following methods (or add "User Defined Runtime Attributes" in IB).
+
 ## Automatic resize control
 
 `- (void)setAutomaticResizeControl:(BOOL)shouldAutomaticallyAddResizeControl`
+
+If you set automatic resize control, when attaching the button bar to a split view, the split view will automatically determine which resize control(s) must be added.
 
 ## Manual resize control
 
@@ -210,9 +225,12 @@ Legacy and modern styles use plain background, smooth style uses a transparent (
 
 `- (void)setHasRightResizeControl:(BOOL)shouldHaveRightResizeControl`
 
+Those two methods let you decide if you want a left resize control, a right one, both or none.
+
 ### Delegating
 
 `- (void)setDelegate:(id <CPButtonBarDelegate>)aDelegate`
 
+The delegate must implement `- (void)populateButtonBar:(CPButtonBar)buttonBar;`.
 
-*** Work in progress ***
+If you're using the adapted version of XCodeCapp that you can find [here](http://www.segi.be/capptests/XcodeCapp.zip), you can link your button bar to its delegate via IB (a delegate outlet should be present).
