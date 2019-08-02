@@ -1,6 +1,6 @@
 CPButtonBar is a special AppKit widget as it doesn't exist in Cocoa...
 
-With the introduction of CSS theming and Aristo3 theme, CPButtonBar has been deeply reworked to provide more ease to use and more capabilities.
+With the introduction of CSS theming and Aristo3 theme, CPButtonBar has been deeply reworked to provide more ease of use and more capabilities.
 
 Even if button bars are aimed to be used into CPSplitView, they can also be used to provide control & status bar to any window.
 
@@ -33,5 +33,67 @@ You can also create a button bar by code with `initWithFrame` method.
 You can only use specific buttons provided by a CPButtonBar.
 
 Compatibility with previous implementation is done by supporting the following class methods (that should be avoided) : `+(id)plusButton`, `+(id)minusButton` and `+(id)actionPopupButton`.
+
+In CPButtonBar 2.0, you don't ask the class for buttons anymore but you have to ask your instance. That is : instead of doing `myPlusButton = [CPButtonBar plusButton]`, you have to do `myPlusButton = [myButtonBar plusButton]`.
+
+Here are the various items you can use with the new CPButtonBar : 
+
+## Image button
+
+`- (id)buttonWithImage:(CPImage)image alternateImage:(CPImage)alternateImage`
+
+The provided images should be 16x16. For better rendering, use double resolution images (32x32 declared as 16x16) or, even better, pure CSS images (not always easy).
+
+## Template image button
+
+`- (id)buttonWithTemplateImage:(CPTemplateImage)templateImage`
+
+where template image is : 
+* CPAddTemplateImage : a plus (+) sign
+* CPRemoveTemplateImage : a minus (-) sign
+* CPActionTemplateImage : a gearing
+* (more to come in the future)
+
+BTW, `- (id)plusButton` just returns `buttonWithTemplateImage:CPAddTemplateImage`, etc.
+
+## Image pulldown menu
+
+`- (id)pulldownButtonWithImage:(CPImage)image alternateImage:(CPImage)alternateImage`
+
+## Template image pulldown menu
+
+`- (id)pulldownButtonWithTemplateImage:(CPTemplateImage)templateImage`
+
+## Textual pulldown menu
+
+`- (id)pulldownButtonWithTitle:(CPString)aTitle`
+
+## Textual popup button
+
+`- (id)popUpButton`
+
+## Search field
+
+`- (id)searchFieldWithPlaceholder:(CPString)placeholder minWidth:(int)minWidth maxWidth:(int)maxWidth`
+
+## Fixed width label
+
+`- (id)labelWithTitle:(CPString)aTitle`
+
+or
+
+`- (id)labelWithTitle:(CPString)aTitle width:(int)aWidth`
+
+## Adaptative width label
+
+`- (id)adaptativeLabelWithTitle:(CPString)aTitle`
+
+## Separator
+
+`- (id)separator`
+
+## Flexible space
+
+`- (id)flexibleSpace`
 
 *** Work in progress ***
