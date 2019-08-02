@@ -24,7 +24,7 @@ Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment
 
 What's new : 
 - CPButtonBar 2.0 (see [documentation](https://github.com/cappuccino/cappuccino/wiki/CPButtonBar-2.0))
-- XcodeCapp : this version includes a new file in the "Cocoa Classes" project folder called "AppKit.h" needed to be able to bind a delegate for a CPButtonBar
+- XcodeCapp : this version includes a new file in the "Cocoa Classes" project folder called "AppKit.h" needed to be able to bind a delegate for a CPButtonBar. Important : you have to reset your project file using the little "cyclic arrow" of XcodeCapp, once per project
 - Menus : finalized menus with pure CSS marks (submenu, on and mixed states), in all 3 sizes
 - Window buttons : specific Cappuccino window buttons (so they can't be confused with platform buttons) with platform specific layouts (left aligned on Mac, right aligned on Windows)
 - Many little fixes here and there...
