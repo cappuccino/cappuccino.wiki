@@ -143,19 +143,40 @@ Flexible spaces enable complex layouts for your button bars, like on those two e
 
 `- (void)setButtons:(CPArray)buttons`
 
+Replaces all current buttons with the provided array of buttons.
+
+Typical usage : `[myButtonBar setButtons:@[aFirstButton, aSecondButton, [myButtonBar flexibleSpace], aLastButton]];`
+
+Note that you can, after setting an array of buttons, use `addButton` to add more buttons.
+
 ### Add a button
 
 `- (void)addButton:(id)button`
 
+Adds a button to the current array of buttons.
+
+Typical usage : `[myButtonBar addButton:aLastLastButton];`
+
 ### Get the buttons
 
 `- (CPArray)buttons`
+
+Returns the current array of buttons.
 
 ## Controlling the appearance
 
 ### Choose the button bar style
 
 `- (void)setStyle:(CPButtonBarStyle)style`
+
+Sets the visual style of the button bar.
+
+Style must be a valid value for CPButtonBarStyle : 
+* CPButtonBarLegacyStyle (= 1)
+* CPButtonBarModernStyle (= 2)
+* CPButtonBarSmoothStyle (= 3)
+
+If you want to set the style of your button bar via IB, just add a "User Defined Runtime Attribute" named `style`, of type `Number` and specify the corresponding value (1, 2 or 3).
 
 ### Add or remove borders to buttons
 
@@ -178,6 +199,7 @@ Flexible spaces enable complex layouts for your button bars, like on those two e
 ## Manual resize control
 
 `- (void)setHasLeftResizeControl:(BOOL)shouldHaveLeftResizeControl`
+
 `- (void)setHasRightResizeControl:(BOOL)shouldHaveRightResizeControl`
 
 ### Delegating
