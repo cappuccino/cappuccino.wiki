@@ -96,4 +96,28 @@ or
 
 `- (id)flexibleSpace`
 
+# Available methods
+
+## Managing buttons
+
+### Setting the buttons
+
+`- (void)setButtons:(CPArray)buttons`
+
+### Adding a button
+
+`- (void)addButton:(id)button`
+
+### Getting the buttons
+
+`- (CPArray)buttons`
+
+## Controlling the appearance
+
+### Choosing the button bar style
+
+`- (void)setStyle:(CPButtonBarStyle)style`
+
+
+
 *** Work in progress ***
