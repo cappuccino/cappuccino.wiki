@@ -99,8 +99,7 @@ If you pass `nil` as short title, the button uses the title as label.
 
 Typical usage : 
 
-`
-    var popupMenu = [aButtonBar popUpButton];
+`    var popupMenu = [aButtonBar popUpButton];
 
     [popupMenu addItemWithTitle:@"Auto"                              shortTitle:nil      action:nil keyEquivalent:nil];
     [popupMenu addItemWithTitle:@"All variables, local, global, etc" shortTitle:@"All"   action:nil keyEquivalent:nil];
