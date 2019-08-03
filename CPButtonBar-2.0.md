@@ -83,6 +83,29 @@ Provides a pulldown menu button using `aTitle` as label.
 
 Provides a popup menu button that will adapt its width to the selected item.
 
+To populate your popup menu, you can use the standard methods : 
+
+`- (void)addItem:(CPMenuItem)anItem`
+
+`- (void)addItemWithTitle:(CPString)aTitle`
+
+or the new specific method : 
+
+`- (CPMenuItem)addItemWithTitle:(CPString)aTitle shortTitle:(CPString)aShortTitle action:(SEL)anAction keyEquivalent:(CPString)aKeyEquivalent`
+
+Using this, the menu displays the title but the button displays the short title.
+
+If you pass `nil` as short title, the button uses the title as label.
+
+Typical usage : 
+
+`
+    var popupMenu = [aButtonBar popUpButton];
+
+    [popupMenu addItemWithTitle:@"Auto"                              shortTitle:nil      action:nil keyEquivalent:nil];
+    [popupMenu addItemWithTitle:@"All variables, local, global, etc" shortTitle:@"All"   action:nil keyEquivalent:nil];
+    [popupMenu addItemWithTitle:@"Debug things only"                 shortTitle:@"Debug" action:nil keyEquivalent:nil];`
+
 ## Search field
 
 `- (id)searchFieldWithPlaceholder:(CPString)placeholder minWidth:(int)minWidth maxWidth:(int)maxWidth`
