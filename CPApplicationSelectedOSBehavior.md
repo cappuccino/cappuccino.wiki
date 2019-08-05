@@ -15,6 +15,7 @@ During application start (after loading default theme and before loading the mai
 * Else, if the `Info.plist` file of the application contains a key named `CPApplicationOSBehavior`, of type `String`, its value (which must be `CPApplicationLegacyOSBehavior` or `CPApplicationFollowOSBehavior`) will be used.
 
 A new class method of CPApplication has been added : 
+
 `+ (void)setOSBehavior:(CPApplicationOSBehavior)anOSBehavior`
 
 When called with a valid CPApplicationOSBehavior value, the method will set the `CPApplicationSelectedOSBehavior` accordingly and post the `CPApplicationOSBehaviorDidChangeNotification` notification.
