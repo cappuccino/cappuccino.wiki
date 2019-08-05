@@ -7,7 +7,12 @@ This variable can have two values :
 
 Right now, only windows buttons (close, minify, zoom) use this parameter. If set to `CPApplicationFollowOSBehavior`, when running on Windows, buttons will show on the top right of the window (instead of top left) and will have a Windows-like look & feel.
 
-TODO: insert an illustration of both modes
+Legacy behavior:
+![Mac](http://www.segi.be/capptests/CPButtonBar/OSB-Mac.png)
+
+Follow behavior (on a Windows machine):
+![Win](http://www.segi.be/capptests/CPButtonBar/OSB-Win.png)
+
 
 During application start (after loading default theme and before loading the main Cib), the application will try to determine the value of `CPApplicationSelectedOSBehavior` : 
 * Default value is `CPApplicationLegacyOSBehavior` ;
