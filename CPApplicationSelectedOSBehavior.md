@@ -1,0 +1,22 @@
+# CPApplicationSelectedOSBehavior
+In order to tailor UX-UI based on the platform running an application (MacOS or Windows, other platforms being seen as MacOS), a new global variable is declared : `CPApplicationSelectedOSBehavior`.
+
+This variable can have two values : 
+* `CPApplicationLegacyOSBehavior` : this is the default value and represents usual behavior (platform independence) ;
+* `CPApplicationFollowOSBehavior` : this permit to tailor UX-UI based on the platform running the application.
+
+Right now, only windows buttons (close, minify, zoom) use this parameter. If set to `CPApplicationFollowOSBehavior`, when running on Windows, buttons will show on the top right of the window (instead of top left) and will have a Windows-like look & feel.
+
+TODO: insert an illustration of both modes
+
+During application start (after loading default theme and before loading the main Cib), the application will try to determine the value of `CPApplicationSelectedOSBehavior` : 
+* Default value is `CPApplicationLegacyOSBehavior` ;
+* If a standard user default named `CPApplicationOSBehavior` is found, its value (which must be `@"CPApplicationLegacyOSBehavior"` or `@"CPApplicationFollowOSBehavior"`) will be used ;
+* Else, if the `Info.plist` file of the application contains a key named `CPApplicationOSBehavior`, of type `String`, its value (which must be `CPApplicationLegacyOSBehavior` or `CPApplicationFollowOSBehavior`) will be used.
+
+A new class method of CPApplication has been added : 
+`+ (void)setOSBehavior:(CPApplicationOSBehavior)anOSBehavior`
+
+When called with a valid CPApplicationOSBehavior value, the method will set the `CPApplicationSelectedOSBehavior` accordingly and post the `CPApplicationOSBehaviorDidChangeNotification` notification.
+
+AppKit widgets can then register as observers of this notification in order to adapt their UX-UI regarding the value of `CPApplicationSelectedOSBehavior`.
