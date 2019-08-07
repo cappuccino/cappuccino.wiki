@@ -10,7 +10,7 @@ Following are specific commands:
 
 h2. gen PATH [options]
 
-This will create a new Cappuccino project at <i>PATH</i>
+Create a new Cappuccino project at <i>PATH</i>
 
 h4. Options
 
