@@ -1,13 +1,13 @@
-Objective-J and Cappuccino have a comprehensive set of tools to help you develop, debug, and deploy your Cappuccino applicartion.  You can get these tools by either building them from "source":http://github.com/cappuccino/cappuccino.git, or by downloading the "latest stable releases":http://cappuccino.org/download.  Below are some brief descriptions and links to more detailed documentation:
+Objective-J and Cappuccino provide a comprehensive set of tools to help develop, debug, and deploy Cappuccino applications.  These tools are installable either by building them from "source":http://github.com/cappuccino/cappuccino.git, or by downloading the "latest stable releases":http://cappuccino.org/download.  Below are brief descriptions and links to more detailed documentation:
 
 * <b>[[jake]]</b> is a build tool (similar to Make, Rake, Ant, Scons, etc) written in JavaScript, used to manage the Cappuccino build processes.
 * <b>[[XCodeCapp]]</b> is an macOS-only Cocoa application that monitors one or more Cappuccino project directories and automatically Xcode Interface Builder documents to Cappuccino equivalents. It is distributed with Cappuccino.
 * <b>[[press]]</b> is run on a compiled application (generally before deploying) to strip unused files.
 * <b>[[flatten]]</b> inlines all code into one or more JavaScript files, allowing cross-domain loading as well as eliminating dynamic evaluation (eval, etc)
-* <b>[[objjc]]</b> can "compile" Objective-J code down to JavaScript. You will rarely use it directly yourself but it is used by the other build tools (the "jake" scripts)
-* <b>[[nib2cib]]</b> is a tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's own cib format.
-* <b>[[capp]]</b> is a tool for generating Cappuccino projects ("capp gen") and setting configuration variables ("capp config")
-* <b>[[objj]]</b> lets you run Objective-J right on the command line, either interactively or loaded from a file.
+* <b>[[objjc]]</b> translates (transpiles) Objective-J code into JavaScript. It is used by other build tools (the "jake" scripts) and rarely called independently
+* <b>[[nib2cib]]</b> is a tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's equivalent (web-browser compatible) cib format.
+* <b>[[capp]]</b> is a tool for generating new Cappuccino projects (optionally using pre-defined project templates - "capp gen") and setting environment variables ("capp config")
+* <b>[[objj]]</b> runs Objective-J on the command line, either interactively or loaded from a file.
 * <b>[[ojunit]] and [[ojtest]]</b> is a simple xUnit-style test framework written in Objective-J.
 * <b>"narwhal":https://github.com/280north/narwhal</b> is a command-line JavaScript environment on which all of Cappuccino's tools are built.
 
