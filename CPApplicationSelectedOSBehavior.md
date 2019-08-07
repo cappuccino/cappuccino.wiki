@@ -29,3 +29,5 @@ A new class method of CPApplication has been added :
 When called with a valid CPApplicationOSBehavior value, the method will set the `CPApplicationSelectedOSBehavior` accordingly and post the `CPApplicationOSBehaviorDidChangeNotification` notification.
 
 AppKit widgets can then register as observers of this notification in order to adapt their UX-UI regarding the value of `CPApplicationSelectedOSBehavior`.
+
+The utility variable `CPApplicationShouldMimicWindows` (boolean) is maintained by `CPApplication` and can be used in your code. It will be `YES` if `CPApplicationSelectedOSBehavior` is equal to `CPApplicationFollowOSBehavior` and if your application is running on a Windows platform.
