@@ -38,10 +38,10 @@ h4. Possible keys
 
 * user.name 
 * user.email 
-* organization.name (such as "280 North, Inc.") 
-* organization.url (such as "http://cappuccino.org") 
-* organization.email (such as "feedb...@280north.com") 
-* organization.identifier this is the reverse domain identifier
+* organization.name (e.g. "The Cappuccino Project") 
+* organization.url (e.g. "http://cappuccino.dev") 
+* organization.email (e.g. "noreply@cappuccino.dev") 
+* organization.identifier this is a reverse domain identifier (e.g. _dev.cappuccino_ for an app published by http://cappuccino.dev)
 
 h4. Examples
 
