@@ -5,7 +5,7 @@ Objective-J and Cappuccino provide a comprehensive set of tools to help develop,
 * <b>[[press]]</b> is run on a compiled application (generally before deploying) to strip unused files.
 * <b>[[flatten]]</b> inlines all code into one or more JavaScript files, allowing cross-domain loading as well as eliminating dynamic evaluation (eval, etc)
 * <b>[[objjc]]</b> translates (transpiles) Objective-J code into JavaScript. It is used by other build tools (the "jake" scripts) and rarely called independently
-* <b>[[nib2cib]]</b> is a tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder nibs and xibs to Cappuccino's equivalent (web-browser compatible) cib format.
+* <b>[[nib2cib]]</b> is a tool for converting "Interface Builder":http://en.wikipedia.org/wiki/Interface_Builder (Xcode's visual interface design tool) nibs and xibs to Cappuccino's equivalent (web-browser compatible) cib format.
 * <b>[[capp]]</b> is a tool for generating new Cappuccino projects (optionally using pre-defined project templates - "capp gen") and setting environment variables ("capp config")
 * <b>[[objj]]</b> runs Objective-J on the command line, either interactively or loaded from a file.
 * <b>[[ojunit]] and [[ojtest]]</b> is a simple xUnit-style test framework written in Objective-J.
