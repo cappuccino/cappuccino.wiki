@@ -20,6 +20,16 @@ Add the following declarations in your Info.plist :
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
 
+### 2019-08-07
+
+What's new : 
+- Some code cleaning in CPButtonBar
+- Introduction of "OS Behavior". See [documentation](https://github.com/cappuccino/cappuccino/wiki/CPApplicationSelectedOSBehavior)
+- Adaptation of window title bar : buttons (close/minimize/zoom) and title behaviors (and Windows specific version)
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190807.zip
+
+
 ### 2019-08-01
 
 What's new : 
