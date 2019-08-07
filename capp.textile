@@ -14,7 +14,7 @@ This will create a new Cappuccino project at <i>PATH</i>
 
 h4. Options
 
-* *-l* By default, a set of the latest Cappuccino frameworks are installed with your project.  Specifying the *-l* flag will instead create a set of symbolic links to your own built frameworks from source (ie. your $CAPP_BUILD or $STEAM_BUILD directory).
+* *-l* By default, a set of the latest Cappuccino frameworks are to the Frameworks directory of the project at the specified path.  Running the command with the *-l* flag creates a set of symbolic links to the core frameworks built from source (ie. your $CAPP_BUILD or $STEAM_BUILD directory).
 * *-t, --template* Specify what project template to use. By default the _Application_ template is chosen. Currently the following templates exist:
 ** Application - An empty application with an application controller class.
 ** ThemeDescriptor - A special project for creating custom Cappuccino themes.
