@@ -1,6 +1,6 @@
 h2. Description
 
-_capp_ is a simple project creation tool for Cappuccino applications.  When creating applications, you can choose from a number of pre defined templates described in more detail below. Objective-J and Cappuccino applications don't need to be built in any way to work, but a Rakefile is provided to allow you to create compiled and optimized versions of your application. Usage:
+_capp_ is a simple command line tool for initial creation of Cappuccino applications.  A number of pre-defined templates (described in more detail below) are available. Cappuccino (web browser) and Objective-J (command line) applications can be run from the project directory as-is but a basic Jakefile is provided which defines _jake_ tasks which generate compiled and otherwise optimized versions of the application.
 
 h2. Usage
 
