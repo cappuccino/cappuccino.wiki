@@ -31,3 +31,5 @@ When called with a valid CPApplicationOSBehavior value, the method will set the 
 AppKit widgets can then register as observers of this notification in order to adapt their UX-UI regarding the value of `CPApplicationSelectedOSBehavior`.
 
 The utility variable `CPApplicationShouldMimicWindows` (boolean) is maintained by `CPApplication` and can be used in your code. It will be `YES` if `CPApplicationSelectedOSBehavior` is equal to `CPApplicationFollowOSBehavior` and if your application is running on a Windows platform.
+
+For development testing purpose, you can add a boolean flag `CPApplicationSimulateWindowsOS` to the Info.plist of your application (this should be removed in your release). If set to `YES`, when computing the value of `CPApplicationShouldMimicWindows`, CPApplication will simulate a Windows platform.
