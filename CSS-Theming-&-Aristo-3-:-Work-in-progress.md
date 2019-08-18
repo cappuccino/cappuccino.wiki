@@ -20,6 +20,15 @@ Add the following declarations in your Info.plist :
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
 
+### 2019-08-18
+
+What's new : 
+- Sheets are now working and are 100% CSS based
+- CPPopover can now use the background color you put on the view that will be popped. You can use a "User Defined Runtime Attribute" on your view named "backgroundColor", of type "color". Alpha is working.
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190818.zip
+
+
 ### 2019-08-07
 
 What's new : 
