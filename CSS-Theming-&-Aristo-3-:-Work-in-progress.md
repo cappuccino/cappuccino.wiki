@@ -20,6 +20,14 @@ Add the following declarations in your Info.plist :
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
 
+### 2019-08-19
+
+What's new : 
+- Fix in CPButton (when created from code)
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190819.zip
+
+
 ### 2019-08-18
 
 What's new : 
