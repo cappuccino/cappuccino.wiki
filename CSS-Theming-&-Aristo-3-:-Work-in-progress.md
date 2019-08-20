@@ -10,8 +10,6 @@ Add the following declarations in your Info.plist :
 
 
 ## Known problems 
-- CPBox setFillColor with a CPColor does not work (@jasperdeb)
-- CPBox setBorderType:CPLineBorder does not work (@jasperdeb)
 - CPTokenField the letters g and j fall of the tokenfield. (@jasperdeb)
 - CPCheckBox as an element in a CPTableView the animation is also there when the data in the CPTableView is (re)loaded. (@jasperdeb)
 - autosave seems to break tables, … during initialization (@didierkorthoudt)
@@ -19,6 +17,14 @@ Add the following declarations in your Info.plist :
 ## capp_env Aristo3 "Work in Progress"
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
+
+### 2019-08-20
+
+What's new : 
+- CPBox is now conform to modern Cocoa NSBox. Pay attention that, in modern Cocoa, only primary, separator and custom box types are valid. setBorderType is deprecated. If you want to customize the fill color and/or the border color (and other border attributes like width and corner radius), you have to select CPBoxCustom as box type and CPLineBorder as border type (even if setBorderType is deprecated, thank you Apple). The new "setTransparent:" is implemented. Please note that CSS theming will only be used for non custom boxes.
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190820.zip
+
 
 ### 2019-08-19
 
