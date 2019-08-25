@@ -24,6 +24,15 @@ In order to use it :
 - nib2cib your xibs
 - if you use XcodeCapp, you can change the « Additional Toolchain Paths » default path to : `PATH_TO_WHERE_YOU_SAVED_THE_WORK_ENVIRONMENT/work/narwhal/bin`
 
+### 2019-08-25
+
+What's new : 
+- CPPopUpButton (pulldowns and popups) now play more nicely with non standard heights
+- CPButton now implement all types of buttons (as in IB) : Push, Square, Gradient, Textured rounded, Round rect, Recessed, Inline, Bevel and Textured. For now, only bordered versions are available (unbordered are coming soon).
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190825.zip
+
+
 ### 2019-08-20
 
 What's new : 
