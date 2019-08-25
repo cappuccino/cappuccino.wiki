@@ -17,6 +17,12 @@ Add the following declarations in your Info.plist :
 ## capp_env Aristo3 "Work in Progress"
 
 Here is a built Aristo3 capp_env archive. It's a clone of my own dev environment (so with plenty of debug messages, ...).
+In order to use it : 
+- Download the working environment somewhere on your machine
+- use capp_env to activate it : `source PATH_TO_WHERE_YOU_SAVED_THE_WORK_ENVIRONMENT/work/bin/activate`
+- use capp to link to Aristo3 : `capp gen -l -f --force PATH_TO_YOUR_PROJECT`
+- nib2cib your xibs
+- if you use XcodeCapp, you can change the « Additional Toolchain Paths » default path to : `PATH_TO_WHERE_YOU_SAVED_THE_WORK_ENVIRONMENT/work/narwhal/bin`
 
 ### 2019-08-20
 
