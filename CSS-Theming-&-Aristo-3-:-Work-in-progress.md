@@ -30,7 +30,7 @@ What's new :
 - Fixed a problem when using setTextColor on cell based table cells
 - Fixed a problem when using `setPosition:ofDividerAtIndex:` on a split view created by code
 
-This version can be downloaded here : http://www.segi.be/capptests/work-20190825.zip
+This version can be downloaded here : http://www.segi.be/capptests/work-20190905.zip
 
 
 ### 2019-08-25
