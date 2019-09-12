@@ -24,7 +24,7 @@ h4(#widgets). "Widgets":#widgets
 
 h4(#database-backend-related). "Database / backend related":#database-related
 * "cappuccino-couchdb":https://github.com/topfunky/cappuccino-couchdb -- A class for working with CouchDB documents from Cappuccino/Objective-J
-* "CappuccinoResource":https://github.com/sant0sk1/CappuccinoResource -- Framework for integrating your Cappuccino app with Ruby on Rails
+* "CappuccinoResource":https://github.com/jerodsanto/CappuccinoResource -- Framework for integrating your Cappuccino app with Ruby on Rails
 * "CoreData - Cappuccino":https://github.com/rbartolome/CoreData-Cappuccino -- A CoreData layer for Cappuccino with XCode support
 * "CP2JavaWS":http://sourceforge.net/projects/cp2javaws -- Cappuccino/Java remote services bridge with a GWT like syntax
 * "facebookkit":https://github.com/cappuccino/FacebookKit -- Objective-J Facebook Connect Framework
