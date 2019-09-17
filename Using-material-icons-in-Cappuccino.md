@@ -1,5 +1,3 @@
-# Using material icons in Cappuccino
-
 With the help of CSS Theming, you can now easily use Material Icons ([Doc from Google](https://material.io/resources/icons/?icon=work&style=baseline)) as CPImage.
 
 For example, to add a gear icon (named `settings` in Material Icons) to a button, simply use : 
