@@ -24,6 +24,18 @@ In order to use it :
 - nib2cib your xibs
 - if you use XcodeCapp, you can change the « Additional Toolchain Paths » default path to : `PATH_TO_WHERE_YOU_SAVED_THE_WORK_ENVIRONMENT/work/narwhal/bin`
 
+### 2019-09-17
+
+What's new : 
+- Fixed a problem when a CPSplitView was decoded from a CIB file (thus, created within IB)
+- Fixed missing up & down arrows in too long menus
+- Added a new CPButton method ```- (void)setHoveredImage:(CPImage)anImage``` that permit to specify an image to be displayed when the mouse is over the button
+- Added the ability to use Google Material Icons (see https://material.io/resources/icons/?icon=work&style=baseline) as CPImage, even with animation capabilities. See documentation here : https://github.com/cappuccino/cappuccino/wiki/Using-material-icons-in-Cappuccino
+- Added the ability to use such Material Icons images directly in IB everywhere you can use template images. Just use, as image name and instead of, for example, ```NSActionTemplate```, ```name@MaterialIcons``` where ```name``` is the name of the icon (```settings``` for example).
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20190917.zip
+
+
 ### 2019-09-05
 
 What's new : 
