@@ -24,6 +24,16 @@ In order to use it :
 - nib2cib your xibs
 - if you use XcodeCapp, you can change the « Additional Toolchain Paths » default path to : `PATH_TO_WHERE_YOU_SAVED_THE_WORK_ENVIRONMENT/work/narwhal/bin`
 
+### 2019-11-07
+
+What's new : 
+- CPDatePicker graphical calendar should be OK (not yet graphical clock, nor textual date pickers)
+- Fixed (yet another) problem with split views during Cib decoding
+- many little fixes
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20191107.zip
+
+
 ### 2019-09-17
 
 What's new : 
