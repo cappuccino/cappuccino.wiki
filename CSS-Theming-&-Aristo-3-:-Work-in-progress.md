@@ -24,6 +24,14 @@ In order to use it :
 - nib2cib your xibs
 - if you use XcodeCapp, you can change the « Additional Toolchain Paths » default path to : `PATH_TO_WHERE_YOU_SAVED_THE_WORK_ENVIRONMENT/work/narwhal/bin`
 
+### 2020-02-01
+
+What's new : 
+- CPDatePicker should be fully operational with active clock hands ;-)  Use CPDatePickerTest manual test to play with it...
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20200201.zip
+
+
 ### 2019-11-07
 
 What's new : 
