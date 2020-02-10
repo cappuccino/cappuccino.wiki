@@ -24,6 +24,14 @@ In order to use it :
 - nib2cib your xibs
 - if you use XcodeCapp, you can change the « Additional Toolchain Paths » default path to : `PATH_TO_WHERE_YOU_SAVED_THE_WORK_ENVIRONMENT/work/narwhal/bin`
 
+### 2020-02-10
+
+What's new : 
+- CPTextField should now be 100% done. All types of borders (none, bezeled, rounded, bordered), background colors, initial caret positioning, all control sizes, ...
+
+This version can be downloaded here : http://www.segi.be/capptests/work-20200210.zip
+
+
 ### 2020-02-01
 
 What's new : 
