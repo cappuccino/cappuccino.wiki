@@ -27,7 +27,7 @@ h2. Ruby on Rails
 
 There are two great options for working with Rails as a back-end:
 
-* "CPActiveRecord":http://github.com/nciagra/Cappuccino-Extensions/tree/master/CPActiveRecord/
+* "CPActiveRecord":https://github.com/nickjs/Cappuccino-Extensions/blob/master/CPActiveRecord.j
 * "CappuccinoResource":http://github.com/sant0sk1/CappuccinoResource/
 
 h2. CouchDB
