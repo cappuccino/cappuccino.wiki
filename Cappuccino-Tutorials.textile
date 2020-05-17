@@ -6,6 +6,7 @@ h3. Written Tutorials
 * "Objective-J and Cappuccino":http://philippe.laval.free.fr/Programmation/Cappuccino/ Includes several tutorials including  Foundation, Appkit, Fun with CPSplitView and Using Data Serialization for Client Server Communication
 * "Springenwerk Cappuccino tutorial":http://www.springenwerk.com/2010/02/basic-cappuccino-tutorial.html
 * "Nice-panorama.com Cappuccino tutorial":http://www.nice-panorama.com/Programmation/cappuccino/ - A good set of short topics to quickly teach you the various technologies in Cappuccino
+* http://beginnercappuccino.blogspot.com/
 * "Undo Tutorial":http://blog.teamtreehouse.com/add-undo-and-redo-to-your-web-application-with-cappuccino - Adding undo and redo to your Cappuccino App
 
 h3. Video Tutorials
