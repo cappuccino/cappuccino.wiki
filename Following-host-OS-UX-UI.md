@@ -6,7 +6,7 @@ You can pass two values :
 * `CPApplicationLegacyOSBehavior` : this is the default value and represents usual behavior (platform independence) ;
 * `CPApplicationFollowOSBehavior` : this permits to tailor UX-UI based on the platform running the application.
 
-Right now, only windows buttons (close, minify, zoom) use this parameter. If set to `CPApplicationFollowOSBehavior`, when running on Windows, buttons will show on the top right of the window (instead of top left) and will have a Windows-like look & feel.
+Right now, only windows buttons (close, minify, zoom) use this parameter. If set to `CPApplicationFollowOSBehavior`, when running on Windows, buttons will show on the top right of the window (instead of top left) and will have a Windows-like look & feel (when using Aristo3 theme).
 
 Legacy behavior:
 
