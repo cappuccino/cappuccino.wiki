@@ -18,19 +18,15 @@ Follow behavior (on a Windows machine):
 ![Win](http://www.segi.be/capptests/CPButtonBar/OSB-Win.png)
 
 
-During application start (after loading default theme and before loading the main Cib), the application will try to determine the value of `CPApplicationSelectedOSBehavior` : 
+During application start (after loading default theme and before loading the main Cib), the application will try to determine the value of `OSBehavior` : 
 * Default value is `CPApplicationLegacyOSBehavior` ;
 * If a standard user default named `CPApplicationOSBehavior` is found, its value (which must be `@"CPApplicationLegacyOSBehavior"` or `@"CPApplicationFollowOSBehavior"`) will be used ;
 * Else, if the `Info.plist` file of the application contains a key named `CPApplicationOSBehavior`, of type `String`, its value (which must be `CPApplicationLegacyOSBehavior` or `CPApplicationFollowOSBehavior`) will be used.
 
-A new class method of CPApplication has been added : 
+When called with a valid CPApplicationOSBehavior value, `setOSBehavior` will post the `CPApplicationOSBehaviorDidChangeNotification` notification.
 
-`+ (void)setOSBehavior:(CPApplicationOSBehavior)anOSBehavior`
+AppKit widgets can then register as observers of this notification in order to adapt their UX-UI regarding the value of `[CPApp OSBehavior]`.
 
-When called with a valid CPApplicationOSBehavior value, the method will set the `CPApplicationSelectedOSBehavior` accordingly and post the `CPApplicationOSBehaviorDidChangeNotification` notification.
+The utility method `[CPApp shouldMimicWindows]` (boolean) can be used in your code. It will return `YES` if `OSBehavior` is equal to `CPApplicationFollowOSBehavior` and if your application is running on a Windows platform.
 
-AppKit widgets can then register as observers of this notification in order to adapt their UX-UI regarding the value of `CPApplicationSelectedOSBehavior`.
-
-The utility variable `CPApplicationShouldMimicWindows` (boolean) is maintained by `CPApplication` and can be used in your code. It will be `YES` if `CPApplicationSelectedOSBehavior` is equal to `CPApplicationFollowOSBehavior` and if your application is running on a Windows platform.
-
-For development testing purpose, you can add a boolean flag `CPApplicationSimulateWindowsOS` to the Info.plist of your application (this should be removed in your release). If set to `YES`, when computing the value of `CPApplicationShouldMimicWindows`, CPApplication will consider that your application runs on a Windows platform.
+For development testing purpose, you can add a boolean flag `CPApplicationSimulateWindowsOS` to the Info.plist of your application (this should be removed in your release). If set to `YES`, when computing the value of `[CPApp shouldMimicWindows]`, CPApplication will consider that your application runs on a Windows platform (whatever the real platform).
