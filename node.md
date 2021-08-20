@@ -43,6 +43,8 @@ There are many tools that not yet ready and are not working. Some examples are:
 2. capp_lint
 3. ...
 
+## Build your own project
+
 To build your own project with this new version you need to update you Jakefile.
 Please check what a new Jakefile looks like by generate a new project as described above.
 
