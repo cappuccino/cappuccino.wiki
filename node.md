@@ -38,7 +38,7 @@ jake install
 ```
 The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. They are also available in the `CAPP_BUILD` directory.
 
-There are many tools that not yet ready and are not working. Some examples are:
+There are many tools that are not yet ready and are not working. Some examples are:
 1. OJTest
 2. capp_lint
 3. ...
