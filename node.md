@@ -1,0 +1,49 @@
+We have now an early alpha version of the Cappuccino frameworks for Node.js
+
+## Install from `npm`
+To try it out please do the following:
+1. Make sure your have Node.js installed.
+2. Make sure you can install global npm modules. We recommend you run `npm set prefix ~/.npm` to set the install location in your home directory. Default is `/usr/local/` and requires running everything with `sudo`.
+3. Make sure to setup the `PATH` environment variable for the above install location. If the recommended way above is used you should add the line `export PATH="$HOME/.npm/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file.
+4. Restart your shell.
+5. Run `npm install -g @objj/cappuccino`.
+
+You should now have the Node version installed.
+Type `which capp` and check that the installed version points to the above prefix path.
+If the recommended way above is used it should point to `~/.npm/bin/capp`.
+You might need to restart the shell before it finds the correct path.
+
+To generate a new project try:
+```bash
+capp gen HelloWorld
+cd HelloWorld
+python3 -m http.server
+```
+Go to `http://localhost:8000` in your browser.
+
+The Cappuccino frameworks will be installed at `~/.npm/lib/node_modules/@objj/cappuccino/dist/cappuccino/Frameworks` and `~/.npm/lib/node_modules/@objj/cappuccino/dist/objective-j/Frameworks`
+
+## Install from source
+
+To build Cappuccino from source make sure the environment variable `CAPP_BUILD` is set.
+If it is not set you can make sure it is by adding the line export `CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
+
+Do the following in the Terminal:
+```bash
+git clone https://github.com/cappuccino/cappuccino.git
+cd cappuccino
+git checkout node
+npm install
+jake install
+```
+The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. They are also available in the `CAPP_BUILD` directory.
+
+There are many tools that not yet ready and are not working. Some examples are:
+1. OJTest
+2. capp_lint
+3. ...
+
+To build your own project with this new version you need to update you Jakefile.
+Please check what a new Jakefile looks like by generate a new project as described above.
+
+Some more information is available at the "Node.js version" section in the Readme file at https://github.com/cappuccino/cappuccino/tree/node
