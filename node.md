@@ -45,7 +45,7 @@ There are many tools that are not yet ready and are not working. Some examples a
 
 ## Build your own project
 
-To build your own project with this new version you need to update you Jakefile.
+To build your own project with this new version you need to update your Jakefile.
 Please check what a new Jakefile looks like by generate a new project as described above.
 
 Some more information is available at the "Node.js version" section in the Readme file at https://github.com/cappuccino/cappuccino/tree/node
