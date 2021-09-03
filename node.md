@@ -38,10 +38,14 @@ jake install
 ```
 The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. They are also available in the `CAPP_BUILD` directory.
 
-There are many tools that are not yet ready and are not working. Some examples are:
-1. OJTest
-2. capp_lint
-3. ...
+To run the test cases after the above `jake install` type the following in the Terminal:
+```bash
+jake test-only
+```
+
+There are some tools that are not yet ready and are not working. Some examples are:
+1. capp_lint
+2. ...
 
 ## Build your own project
 
