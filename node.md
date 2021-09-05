@@ -19,7 +19,7 @@ capp gen HelloWorld
 cd HelloWorld
 python3 -m http.server
 ```
-Go to `http://localhost:8000` in your browser.
+Go to `http://localhost:8000` in your browser to run the application.
 
 The Cappuccino frameworks will be installed at `~/.npm/lib/node_modules/@objj/cappuccino/dist/cappuccino/Frameworks` and `~/.npm/lib/node_modules/@objj/cappuccino/dist/objective-j/Frameworks`
 
