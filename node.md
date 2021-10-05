@@ -1,4 +1,4 @@
-We have now an early alpha version of the Cappuccino frameworks for Node.js
+We have now an alpha version of the Cappuccino frameworks for Node.js
 
 ## Install from `npm`
 To try it out please do the following:
@@ -23,10 +23,11 @@ Go to `http://localhost:8000` in your browser to run the application.
 
 The Cappuccino frameworks will be installed at `~/.npm/lib/node_modules/@objj/cappuccino/dist/cappuccino/Frameworks` and `~/.npm/lib/node_modules/@objj/cappuccino/dist/objective-j/Frameworks`
 
-## Install from source
+## Install from source after installed with `npm`
 
-To build Cappuccino from source make sure the environment variable `CAPP_BUILD` is set.
-If it is not set you can make sure it is by adding the line export `CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
+To build Cappuccino from source you can set the environment variable `CAPP_BUILD` to where the build directory should be.
+If it is not set you can make sure it is all the time by adding the line `export CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
+If you don't set `CAPP_BUILD` it will create a `Build` directory in the repository.
 
 Do the following in the Terminal:
 ```bash
@@ -36,9 +37,37 @@ git checkout node
 npm install
 jake install
 ```
-The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. They are also available in the `CAPP_BUILD` directory.
+
+The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. Tools will be in `dist/cappuccino/bin` and `dist/objective-j/bin`. They are also available in the build directory.
+The tools are also installed in the above prefix path.
 
 To run the test cases after the above `jake install` type the following in the Terminal:
+```bash
+jake test-only
+```
+
+## Install from source without install with `npm`
+
+You don't need to first install with `npm`. It will allow you to have different versions installed at the same time. It is also a lot cleaner as nothing is installed at a global scope like `/usr/local/` or at your npm prefix path.
+
+To build Cappuccino from source you can set the environment variable `CAPP_BUILD` to where the build directory should be.
+If it is not set you can make sure it is all the time by adding the line `export CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
+If you don't set `CAPP_BUILD` it will create a `Build` directory in the repository.
+
+Do the following in the Terminal:
+```bash
+git clone https://github.com/cappuccino/cappuccino.git
+cd cappuccino
+git checkout node
+npm install
+jake dist
+```
+
+The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. Tools will be in `dist/cappuccino/bin` and `dist/objective-j/bin`. They are also available in the build directory.
+
+Make sure to setup the `PATH` environment variable for the above two paths to the tools locations. You could add the line `export PATH="$PWD/dist/cappuccino/bin:$PWD/dist/objective-j/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file. Don't forget to restart your shell.
+
+To run the test cases after the above `jake dist` type the following in the Terminal:
 ```bash
 jake test-only
 ```
