@@ -89,7 +89,7 @@ We have introduced a new `dist` directory where everything is installed. There a
 
 ### Is the Node version the same as the latest master?
 
-There is no change at all to the AppKit or the Foundation. So there are no changes to how your app will run against the frameworks. The only change is the tools how we build things like `jake` and `nib2cib` etc. The way they build things are still exactly the same. It is only narwhal that is replaced with Node. What is for example how we read and write a file etc. So code is replace in the tools to use Node api instead of Narwhal api. One major thing is also that Node is asynchronous by default. This means that we had to add support for `async` / `await` to be able to handle some cases in the tools in an elegant way.
+There is no change at all to the AppKit or the Foundation. So there are no changes to how your app will run against the frameworks. The only change is the tools that build things like `jake` and `nib2cib` etc. The way they build things are still exactly the same. It is only narwhal that is replaced with Node. What is for example how we read and write a file etc. So code is replace in the tools to use Node api instead of Narwhal api. One major thing is also that Node is asynchronous by default. This means that we had to add support for `async` / `await` to be able to handle some cases in the tools in an elegant way.
 
 ### How can I use this new cool `async` / `await` support in my project?
 
