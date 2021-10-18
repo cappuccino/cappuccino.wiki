@@ -79,6 +79,30 @@ There are some tools that are not yet ready and are not working. Some examples a
 ## Build your own project
 
 To build your own project with this new version you need to update your Jakefile.
-Please check what a new Jakefile looks like by generate a new project as described above.
+Please check what a new Jakefile looks like by generate a new project with the tool `capp gen …` as described above.
+
+## FAQ
+
+### Where is everything installed now when the `narwhal` directory does not exist anymore?
+
+We have introduced a new `dist` directory where everything is installed. There are two places where it can exist. If you have downloaded the repository from Github a local `dist` directory will be at the root of the repository. There can also be a global `dist` directory if you install with `npm install @objj/cappuccino` or build with `jake install`. It will be placed at the `npm` prefix path. Check `npm prefix -g` to find out where (Example: `~/.npm`/lib/node_modules/@objj/cappuccino/dist). If you want to build without installing in the global `dist` directory you can build with `jake dist`. It will only install in the local `dist` directory and is an excellent way of keeping a sandboxed version.
+
+### Is the Node version the same as the latest master?
+
+There is no change at all to the AppKit or the Foundation. So there are no changes to how your app will run against the frameworks. The only change is the tools how we build things like `jake` and `nib2cib` etc. The way they build things are still exactly the same. It is only narwhal that is replaced with Node. What is for example how we read and write a file etc. So code is replace in the tools to use Node api instead of Narwhal api. One major thing is also that Node is asynchronous by default. This means that we had to add support for `async` / `await` to be able to handle some cases in the tools in an elegant way.
+
+### How can I use this new cool `async` / `await` support in my project?
+
+The new `async` / `await` support is only available in the Node version and is based on [`async` / `await` for Javascript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await). Syntax has also been added to declare an Objective-J method as an `async` method. This is best shown as an example:
+```Objective-J
+- (async CPView)getMyView {
+    var aView = await [self loadTopView];
+
+    if (aView) {
+        [self addViewAsTop:aView];
+    } else {
+        aView = [[CPView alloc] initWithFrame:CGRectZero];
+}
+```
 
 Some more information is available at the "Node.js version" section in the Readme file at https://github.com/cappuccino/cappuccino/tree/node
