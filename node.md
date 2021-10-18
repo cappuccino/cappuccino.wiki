@@ -4,12 +4,12 @@ We have now an alpha version of the Cappuccino frameworks for Node.js
 To try it out please do the following:
 1. Make sure your have Node.js installed.
 2. Make sure you can install global npm modules. We recommend you run `npm set prefix ~/.npm` to set the install location in your home directory. Default is `/usr/local/` and requires running everything with `sudo`.
-3. Make sure to setup the `PATH` environment variable for the above install location. If the recommended way above is used you should add the line `export PATH="$HOME/.npm/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file.
+3. Make sure to setup the `PATH` environment variable for the above install location. If the recommended way above is used you should add the line `export PATH="$HOME/.npm/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file.
 4. Restart your shell.
-5. Run `npm install -g @objj/cappuccino`.
+5. Run `npm install -g @objj/cappuccino`.
 
 You should now have the Node version installed.
-Type `which capp` and check that the installed version points to the above prefix path.
+Type `which capp` and check that the installed version points to the above prefix path.
 If the recommended way above is used it should point to `~/.npm/bin/capp`.
 You might need to restart the shell before it finds the correct path.
 
@@ -51,7 +51,7 @@ jake test-only
 You don't need to first install with `npm`. It will allow you to have different versions installed at the same time. It is also a lot cleaner as nothing is installed at a global scope like `/usr/local/` or at your npm prefix path.
 
 To build Cappuccino from source you can set the environment variable `CAPP_BUILD` to where the build directory should be.
-If it is not set you can make sure it is all the time by adding the line `export CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
+If it is not set you can make sure it is all the time by adding the line `export CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
 If you don't set `CAPP_BUILD` it will create a `Build` directory in the repository.
 
 Do the following in the Terminal:
@@ -65,7 +65,7 @@ jake dist
 
 The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. Tools will be in `dist/cappuccino/bin` and `dist/objective-j/bin`. They are also available in the build directory.
 
-Make sure to setup the `PATH` environment variable for the above two paths to the tools locations. You could add the line `export PATH="$PWD/dist/cappuccino/bin:$PWD/dist/objective-j/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file. Don't forget to restart your shell.
+Make sure to setup the `PATH` environment variable for the above two paths to the tools locations. You could add the line `export PATH="$PWD/dist/cappuccino/bin:$PWD/dist/objective-j/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file. Don't forget to restart your shell.
 
 To run the test cases after the above `jake dist` type the following in the Terminal:
 ```bash
@@ -85,7 +85,7 @@ Please check what a new Jakefile looks like by generate a new project with the t
 
 ### Where is everything installed now when the `narwhal` directory does not exist anymore?
 
-We have introduced a new `dist` directory where everything is installed. There are two places where it can exist. If you have downloaded the repository from Github a local `dist` directory will be at the root of the repository. There can also be a global `dist` directory if you install with `npm install @objj/cappuccino` or build with `jake install`. It will be placed at the `npm` prefix path. Check `npm prefix -g` to find out where (Example: `~/.npm`/lib/node_modules/@objj/cappuccino/dist). If you want to build without installing in the global `dist` directory you can build with `jake dist`. It will only install in the local `dist` directory and is an excellent way of keeping a sandboxed version.
+We have introduced a new `dist` directory where everything is installed. There are two places where it can exist. If you have downloaded the repository from Github a local `dist` directory will be at the root of the repository. There can also be a global `dist` directory if you install with `npm install @objj/cappuccino` or build with `jake install`. It will be placed at the `npm` prefix path. Check `npm prefix -g` to find out where (Example: `~/.npm`/lib/node_modules/@objj/cappuccino/dist). If you want to build without installing in the global `dist` directory you can build with `jake dist`. It will only install in the local `dist` directory and is an excellent way of keeping a sandboxed version.
 
 ### Is the Node version the same as the latest master?
 
@@ -115,3 +115,7 @@ The Node version is stable and is used by multiple developers in their projects.
 ### Does the Node version work with Xcode 13?
 
 There has been some changes in how some tools in Xcode are working. This has caused the tool `nib2cib` to fail when working with Xcode 12/13. The Node version of the tool `nib2cib` has been adapted to handle the changes and does work with Xcode 13.
+
+### What version of JavaScript syntax can be used with the Node version?
+
+The Node version still only supports ES5 syntax for JavaScript with the exception of `async` / `await` that is supported. It is high up on the todo list to support newer Javascript syntax. It is supported to use modern JavaScript by importing a separate JavaScript file from your Objective-J file with the regular `@import "MyModernJavascriptFile.js";`
