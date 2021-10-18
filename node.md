@@ -93,7 +93,7 @@ There is no change at all to the AppKit or the Foundation. So there are no chang
 
 ### How can I use this new cool `async` / `await` support in my project?
 
-The new `async` / `await` support is only available in the Node version and is based on [`async` / `await` for Javascript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await). Syntax has also been added to declare an Objective-J method as an `async` method. This is best shown as an example:
+The new `async` / `await` support is only available in the Node version and is based on [`async` / `await` for Javascript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await). Syntax has been added to declare an Objective-J method as an `async` method. This is best shown as an example:
 ```Objective-J
 - (async CPView)getMyView {
     var aView = await [self loadTopView];
@@ -101,8 +101,19 @@ The new `async` / `await` support is only available in the Node version and is b
     if (aView) {
         [self addViewAsTop:aView];
     } else {
-        aView = [[CPView alloc] initWithFrame:CGRectZero];
+        aView = [[CPView alloc] initWithFrame:CGRectMake(0, 0, 200, 200)];
+    }
+
+    return aView;
 }
 ```
+
+### Is the Node version stable?
+
+The Node version is stable and is used by multiple developers in their projects. Some tools are not yet converted to Node but the most common are. When all tools are converted the Node version will move from an alpha version to a beta version.
+
+### Does the Node version work with Xcode 13?
+
+There has been some changes in how some tools in Xcode are working. This has caused the tool `nib2cib` to fail when working with Xcode 12/13. The Node version of the tool `nib2cib` has been adapted to handle the changes and does work with Xcode 13.
 
 Some more information is available at the "Node.js version" section in the Readme file at https://github.com/cappuccino/cappuccino/tree/node
