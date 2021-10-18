@@ -115,5 +115,3 @@ The Node version is stable and is used by multiple developers in their projects.
 ### Does the Node version work with Xcode 13?
 
 There has been some changes in how some tools in Xcode are working. This has caused the tool `nib2cib` to fail when working with Xcode 12/13. The Node version of the tool `nib2cib` has been adapted to handle the changes and does work with Xcode 13.
-
-Some more information is available at the "Node.js version" section in the Readme file at https://github.com/cappuccino/cappuccino/tree/node
