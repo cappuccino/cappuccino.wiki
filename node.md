@@ -1,6 +1,6 @@
 We have now an alpha version of the Cappuccino frameworks for Node.js
 
-## Install from `npm`
+## Install from `npm` and install it globally
 To try it out please do the following:
 1. Make sure your have Node.js installed.
 2. Make sure you can install global npm modules. We recommend you run `npm set prefix ~/.npm` to set the install location in your home directory. Default is `/usr/local/` and requires running everything with `sudo`.
@@ -23,7 +23,7 @@ Go to `http://localhost:8000` in your browser to run the application.
 
 The Cappuccino frameworks will be installed at `~/.npm/lib/node_modules/@objj/cappuccino/dist/cappuccino/Frameworks` and `~/.npm/lib/node_modules/@objj/cappuccino/dist/objective-j/Frameworks`
 
-## Install from source after installed with `npm`
+## Install from source globally after installed with `npm`
 
 To build Cappuccino from source you can set the environment variable `CAPP_BUILD` to where the build directory should be.
 If it is not set you can make sure it is all the time by adding the line `export CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
@@ -46,7 +46,7 @@ To run the test cases after the above `jake install` type the following in the T
 jake test-only
 ```
 
-## Install from source without install with `npm`
+## Install locally from source without install with `npm`
 
 You don't need to first install with `npm`. It will allow you to have different versions installed at the same time. It is also a lot cleaner as nothing is installed at a global scope like `/usr/local/` or at your npm prefix path.
 
