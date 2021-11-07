@@ -60,6 +60,7 @@ git clone https://github.com/cappuccino/cappuccino.git
 cd cappuccino
 git checkout node
 npm install
+export PATH="$PWD/dist/cappuccino/bin:$PWD/dist/objective-j/bin:$PATH"
 jake dist
 ```
 
