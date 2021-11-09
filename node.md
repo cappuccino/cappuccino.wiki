@@ -13,6 +13,9 @@ Type `which capp` and check that the installed version points to the above pref
 If the recommended way above is used it should point to `~/.npm/bin/capp`.
 You might need to restart the shell before it finds the correct path.
 
+```diff
+- Due to a bug "generate a new project" does not work here. Please continue to "Install from source ..." below to get it to work
+```
 To generate a new project try:
 ```bash
 capp gen HelloWorld
