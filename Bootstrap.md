@@ -1,4 +1,4 @@
-This is the generic bootstrap steps (the simplified version):
+This is the generic bootstrap steps for loading a Cappuccino application (the simplified version):
 1. index.html is read and parsed by the browser
 2. The file `Frameworks/Objective-J/Objective-J.js` is read and executed. It will setup the Objective-J runtime.
 3. The file `./Info.plist` is read and parsed to get stuff like path to main file (usually `main.j`), is it prebuilt etc...
