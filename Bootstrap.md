@@ -8,4 +8,4 @@ This is the generic bootstrap steps (the simplified version):
 7. For each imported file continue on step 5 and building a dependent tree of all source files.
 8. When the last files without any imports are read and if needed parsed by the Objective-J compiler. Usually `Foundation/CPObject.j` and some other similar classes. The load system now starts execute each source file from the leafs of the recursive tree that is built when loading all the imported files above. If the source files are not pre built the compiler will generate the compiled javascript code from the previously generated AST tree before executing it.
 9. The dependency tree is walked back down to the main file.
-10. When the main file is executed as the last file the load system will check if there exists a main function. The function is called.
+10. When the main file is executed as the last file the load system will check if there exists a `main` function. The function is called.
