@@ -17,6 +17,7 @@ nib2cib converts nibs and xibs that you supply to it on the command line to Capp
 Note: currently this only works on Mac OS X since it uses ibtool.
 
 h1. Support
+
 If `nib2cib` fails without producing a useful error message, confirm the source xib builds for 'macOS 10.10 and Later:
 * Open the xib in Interface Builder (Xcode)
 * Choose the 'Identity and Type' inspection panel
