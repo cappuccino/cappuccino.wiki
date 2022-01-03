@@ -1,4 +1,5 @@
-We now have a beta version of the Cappuccino frameworks working under Node.js (replacing the Narwhal/Java toolchain)
+We now have a beta version of the Cappuccino frameworks working under Node.js.
+This is a full alternative to the JVM-based Narwhal toolchain and deprecates it.
 It is feature complete and suitable (in some cases) for production use.
 
 ## Install from `npm` and install it globally
