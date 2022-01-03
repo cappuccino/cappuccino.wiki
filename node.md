@@ -1,4 +1,4 @@
-We have now an alpha version of the Cappuccino frameworks for Node.js
+We have now an beta version of the Cappuccino frameworks for Node.js
 
 ## Install from `npm` and install it globally
 To try it out please do the following:
