@@ -68,7 +68,7 @@ jake dist
 
 The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. Tools will be in `dist/cappuccino/bin` and `dist/objective-j/bin`. They are also available in the build directory.
 
-Make sure to setup the `PATH` environment variable for the above two paths to the tools locations. You could add the line `export PATH="$PWD/dist/cappuccino/bin:$PWD/dist/objective-j/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file. Don't forget to restart your shell.
+Make sure to setup the `PATH` environment variable for the above two paths to the tools locations. You could add the line `export PATH="<PathToCappuccino>/dist/cappuccino/bin:<PathToCappuccino>/dist/objective-j/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file. Don't forget to restart your shell.
 
 To run the test cases after the above `jake dist` type the following in the Terminal:
 ```bash
