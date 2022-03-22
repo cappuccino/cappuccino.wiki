@@ -40,6 +40,10 @@ npm install
 jake install
 ```
 
+Type `which capp` and check that the installed version points to the above prefix path.
+If the recommended way above is used it should point to `~/.npm/bin/capp`.
+You might need to restart the shell before it finds the correct path.
+
 The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. Tools will be in `dist/cappuccino/bin` and `dist/objective-j/bin`. They are also available in the build directory.
 The tools are also installed in the above prefix path.
 
