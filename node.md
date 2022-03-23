@@ -37,6 +37,7 @@ git clone https://github.com/cappuccino/cappuccino.git
 cd cappuccino
 git checkout node
 npm install
+npm update
 jake install
 ```
 
