@@ -2,10 +2,8 @@ This page hosts a sample of ongoing Cappuccino projects for inspiration and for 
 
 Feel free to add your own projects to this page. The projects need not be finished or publishable, but they do need to work for all to see, comment and collaborate.
 
-* "Archipel":http://archipelproject.org
 * "Lights Off":http://cappuccino-project.org/learn/demos/LightsOff/
 * "Mockingbird":http://www.gomockingbird.com/
-* "Picnshow":http://www.picnshow.com/
 * "Flatter Files":http://www.flatterfiles.com
 * "Alos' XYZRadio":http://github.com/Alos/xyzradio/wikis 
 * "DEVONthink web interface":http://www.devon-technologies.com/products/devonthink/
@@ -16,6 +14,8 @@ h2. Broken Apps
 
 Are these your apps? They might not be working so please take a look.
 
+* "Archipel":http://archipelproject.org
+* "Picnshow":http://www.picnshow.com/
 * "Cappuccino front end for Rdio®":http://www.uhoo.us/
 * "Spot Specific Apps a la Carte":http://maker.spotspecific.com/
 * "Xeo-CSS":https://www.xeo-css.com/
