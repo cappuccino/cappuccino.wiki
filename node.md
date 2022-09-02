@@ -130,4 +130,5 @@ There have been some changes in how some tools in Xcode are working. This has ca
 
 ### What version of JavaScript syntax can be used with the Node version?
 
-The Node version still only supports ES5 syntax for JavaScript with the exception of `async` / `await` that is supported. It is high up on the todo list to support newer Javascript syntax. It is supported to use modern JavaScript by importing a separate JavaScript file from your Objective-J file with the regular `@import "MyModernJavascriptFile.js";`
+The Node version still only supports ES5 syntax for JavaScript with the exception of `async` / `await` that is supported. It is high up on the todo list to support newer Javascript syntax. It is supported to use modern JavaScript by importing a separate JavaScript file from your Objective-J file with the regular `@import "MyModernJavascriptFile.js";`<br />
+If you checkout `es2022` rather than `node`, ES2022 syntax can be used.
