@@ -5,6 +5,7 @@
 h3. Getting Started
 
 * Download the new [[Node]] (beta) version
+* Download the new [[Node]] (beta) version with the new compiler/parser supporting the latest version of Javascript (ECMAScript 2022)
 * Download the "latest starter package":http://www.cappuccino-project.org/download/.
 * Read a few of the "tutorials":https://github.com/cappuccino/cappuccino/wiki/Cappuccino-Tutorials/.
 * Check out the "live cappuccino cookbook tutorials":https://cappuccino-cookbook.5apps.com/.
