@@ -41,6 +41,8 @@ npm update
 jake install
 ```
 
+We also have a beta version of our new compiler/parser that supports ECMAScript 2022. To try it do `git checkout es2022` in the instructions above instead of `git checkout node`.
+
 Type `which capp` and check that the installed version points to the above prefix path.
 If the recommended way above is used it should point to `~/.npm/bin/capp`.
 You might need to restart the shell before it finds the correct path.
@@ -70,6 +72,8 @@ npm install
 export PATH="$PWD/dist/cappuccino/bin:$PWD/dist/objective-j/bin:$PATH"
 jake dist
 ```
+
+We also have a beta version of our new compiler/parser that supports ECMAScript 2022. To try it do `git checkout es2022` in the instructions above instead of `git checkout node`.
 
 The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. Tools will be in `dist/cappuccino/bin` and `dist/objective-j/bin`. They are also available in the build directory.
 
