@@ -1,6 +1,7 @@
 We now have a beta version of the Cappuccino frameworks working under Node.js.  
 This is a comprehensive alternative to the JVM-based Narwhal toolchain and, as such, deprecates it.  
-It is feature complete and now suitable (in some cases) for production use.  
+It is feature complete and now suitable (in some cases) for production use.
+It includes our new compiler/parser that supports ECMAScript 2022.
 
 ## Install from `npm` and install it globally
 To try it out please do the following:
@@ -41,8 +42,6 @@ npm update
 jake install
 ```
 
-We also have a beta version of our new compiler/parser that supports ECMAScript 2022. To try it do `git checkout es2022` in the instructions above instead of `git checkout node`.
-
 Type `which capp` and check that the installed version points to the above prefix path.
 If the recommended way above is used it should point to `~/.npm/bin/capp`.
 You might need to restart the shell before it finds the correct path.
@@ -72,8 +71,6 @@ npm install
 export PATH="$PWD/dist/cappuccino/bin:$PWD/dist/objective-j/bin:$PATH"
 jake dist
 ```
-
-We also have a beta version of our new compiler/parser that supports ECMAScript 2022. To try it do `git checkout es2022` in the instructions above instead of `git checkout node`.
 
 The Cappuccino frameworks will be installed at `dist/cappuccino/Frameworks` and `dist/objective-j/Frameworks`. Tools will be in `dist/cappuccino/bin` and `dist/objective-j/bin`. They are also available in the build directory.
 
@@ -130,5 +127,4 @@ There have been some changes in how some tools in Xcode are working. This has ca
 
 ### What version of JavaScript syntax can be used with the Node version?
 
-The Node version still only supports ES5 syntax for JavaScript with the exception of `async` / `await` that is supported. It is high up on the todo list to support newer Javascript syntax. It is supported to use modern JavaScript by importing a separate JavaScript file from your Objective-J file with the regular `@import "MyModernJavascriptFile.js";`<br />
-If you checkout `es2022` rather than `node`, [ES2022](https://262.ecma-international.org) syntax can be used.
+The Node version supports ES2022 syntax for JavaScript along with `async` / `await`.
