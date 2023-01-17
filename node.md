@@ -121,7 +121,7 @@ For more info on new language features please check [ea2022](https://github.com/
 
 ### Is the Node version stable?
 
-The Node version is stable and is used by multiple developers in their projects. Some tools are not yet converted to Node but the most common are. When all tools are converted the Node version will move from an alpha version to a beta version.
+The Node version is stable and is used by multiple developers in their projects. Some tools are not yet converted to Node but the most common are. When all tools are converted the Node version will move from a beta version to a major version.
 
 ### Does the Node version work with Xcode 13?
 
