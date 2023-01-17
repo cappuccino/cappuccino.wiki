@@ -117,6 +117,8 @@ The new `async` / `await` support is only available in the Node version and is b
 }
 ```
 
+For more info on new language features please check [ea2022](https://github.com/cappuccino/cappuccino/wiki/es2022)
+
 ### Is the Node version stable?
 
 The Node version is stable and is used by multiple developers in their projects. Some tools are not yet converted to Node but the most common are. When all tools are converted the Node version will move from an alpha version to a beta version.
