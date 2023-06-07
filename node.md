@@ -3,7 +3,7 @@ This is a comprehensive alternative to the JVM-based Narwhal toolchain and, as s
 It is feature complete and now suitable (in some cases) for production use.
 It includes our new compiler/parser that supports ECMAScript 2022.
 
-## Install from `npm` and install it globally
+## Install using `npm` package for all user accounts
 To try it out please do the following:
 1. Install Node.js, if not already present. The Cappuccino project targets the current LTS version of Node.js. Other versions may work, but are not necessarily tested.  Use either the [canonical installer](https://nodejs.org/en/download/) or the operating system package manager of your choice. Be really sure your Node (including npm) is [the active LTS version](https://nodejs.org/en/about/releases/).
 2. Make sure you can install global npm modules. We recommend you run `npm set prefix ~/.npm` to set the install location in your home directory; default otherwise is `/usr/local/` and requires running everything with `sudo`.
@@ -26,7 +26,7 @@ Go to `http://localhost:8000` in your browser to run the application.
 
 The Cappuccino frameworks will be installed at `~/.npm/lib/node_modules/@objj/cappuccino/dist/cappuccino/Frameworks` and `~/.npm/lib/node_modules/@objj/cappuccino/dist/objective-j/Frameworks`
 
-## Install from source for all users after having installed with `npm`
+## Install from source for all users after installing `npm` package
 
 To build Cappuccino from source you can set the environment variable `CAPP_BUILD` to where the build directory should be.
 If it is not set you can make sure it is all the time by adding the line `export CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
@@ -54,7 +54,7 @@ To run the test cases after the above `jake install` type the following in the T
 jake test-only
 ```
 
-## Install locally from source without previously installing using `npm` method.
+## Install for current user only from source without previously installing `npm` package.
 
 You don't need to first install with `npm`. It will allow you to have different versions installed at the same time. It is also a lot cleaner as nothing is installed at a global scope like `/usr/local/` or at your npm prefix path.
 
