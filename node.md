@@ -3,7 +3,7 @@ This is a comprehensive alternative to the JVM-based Narwhal toolchain and, as s
 It is feature complete and now suitable (in some cases) for production use.
 It includes our new compiler/parser that supports ECMAScript 2022.
 
-## Install for all user accounts using `npm` package
+## Install using `npm` package for all user accounts
 To try it out please do the following:
 1. Install Node.js, if not already present. The Cappuccino project targets the current LTS version of Node.js. Other versions may work, but are not necessarily tested.  Use either the [canonical installer](https://nodejs.org/en/download/) or the operating system package manager of your choice. Be really sure your Node (including npm) is [the active LTS version](https://nodejs.org/en/about/releases/).
 2. Make sure you can install global npm modules. We recommend you run `npm set prefix ~/.npm` to set the install location in your home directory; default otherwise is `/usr/local/` and requires running everything with `sudo`.
