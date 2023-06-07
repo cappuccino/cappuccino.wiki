@@ -26,7 +26,7 @@ Go to `http://localhost:8000` in your browser to run the application.
 
 The Cappuccino frameworks will be installed at `~/.npm/lib/node_modules/@objj/cappuccino/dist/cappuccino/Frameworks` and `~/.npm/lib/node_modules/@objj/cappuccino/dist/objective-j/Frameworks`
 
-## Install from source for all users after installing `npm` package
+## Install from source for all user accounts after installing `npm` package
 
 To build Cappuccino from source you can set the environment variable `CAPP_BUILD` to where the build directory should be.
 If it is not set you can make sure it is all the time by adding the line `export CAPP_BUILD="/path/to/cappuccino/build/directory"` to your `.zshrc` or equivalent config file. Don't forget to restart your shell.
