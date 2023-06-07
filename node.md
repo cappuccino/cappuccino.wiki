@@ -123,9 +123,10 @@ For more info on new language features please check [ea2022](https://github.com/
 
 The Node version is stable and is used by multiple developers in their projects. Some tools are not yet converted to Node but the most common are. When all tools are converted the Node version will move from a beta version to a major version.
 
-### Does the Node version work with Xcode 13?
+### Does the Node version work with the latest version of Xcode?
 
-There have been some changes in how some tools in Xcode are working. This has caused the tool `nib2cib` to fail when working with Xcode 12/13. The Node version of the tool `nib2cib` has been adapted to handle the changes and does work with Xcode 13 and later.
+The Node branch offers the same integration with Xcode/Interface Builder as the Narwhal branch.
+Cappuccino's `nib2cib` tool uses Apple's `ibtool` and `plutil` to perform intermediate transformations of xibs prior to converting them to cib format. Recent versions of Xcode (with which the two Apple utilities are packaged) have caused this intermediate transformation to fail when the xib's deployment target is set to a value more recent than 'macOS 12.2 and later'. Resetting the xib's 'Builds for' value to 'macOS 12.2 and later' or any previous value will circumvent this behaviour. The setting has no effect on the xib/cib behaviour when used for Cappuccino. The problem has been permanently corrected by [Pull Request 3056](https://github.com/cappuccino/cappuccino/pull/3056) and tested with Xcode versions up to and including 15.0
 
 ### What version of JavaScript syntax can be used with the Node version?
 
