@@ -54,7 +54,7 @@ To run the test cases after the above `jake install` type the following in the T
 jake test-only
 ```
 
-## Install for current user only from source without previously installing `npm` package.
+## Install from source for current user only without previously installing `npm` package.
 
 You don't need to first install with `npm`. It will allow you to have different versions installed at the same time. It is also a lot cleaner as nothing is installed at a global scope like `/usr/local/` or at your npm prefix path.
 
