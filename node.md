@@ -6,7 +6,7 @@ It includes our new compiler/parser that supports ECMAScript 2022.
 ## Install using `npm` package for all user accounts
 To try it out please do the following:
 1. Install Node.js, if not already present. The Cappuccino project targets the current LTS version of Node.js. Other versions may work, but are not necessarily tested.  Use either the [canonical installer](https://nodejs.org/en/download/) or the operating system package manager of your choice. Be really sure your Node (including npm) is [the active LTS version](https://nodejs.org/en/about/releases/).
-2. Make sure you can install global npm modules. We recommend you run `npm set prefix ~/.npm` to set the install location in your home directory; default otherwise is `/usr/local/` and requires running everything with `sudo`.
+2. Make sure you can install global npm modules. We recommend you run `npm set prefix ~/.npm` to set the install location in your home directory; default otherwise is `/usr/local/` that might requires running everything with `sudo`. It depends on what OS version you are using.
 3. Make sure to setup the `PATH` environment variable for the above install location. If the recommended way above is used you should add the line `export PATH="$HOME/.npm/bin:$PATH"` as last line in your `.zshrc` file or equivalent config file.
 4. Restart your shell.
 5. Run `npm install -g @objj/cappuccino`
