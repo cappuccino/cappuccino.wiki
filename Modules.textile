@@ -60,7 +60,7 @@ h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
 * "CPWebSocket":https://github.com/samsonjs/cpwebsocket -- Lightweight wrapper around websockets
 
 h4(#ide-extensions). "IDE Extensions And Development":#ide-extensions
-* "Cappuccino Sublime Text 2":https://github.com/aparajita/Cappuccino-Sublime -- Sublime Text 2 extensions for Cappuccino and Objective J. (Also available through "Package Control":http://wbond.net/sublime_packages/package_control)
+* "Cappuccino Sublime Text 2":https://github.com/vhbit/Cappuccino-Sublime -- Sublime Text 2 extensions for Cappuccino and Objective J. (Also available through "Package Control":http://wbond.net/sublime_packages/package_control)
 * "Cappuccino.tmbundle":https://github.com/malkomalko/Cappuccino.tmbundle -- Textmate bundle for cappuccino
 * (Deprecated; only for XCode 3) "xcode-cappuccino":https://github.com/rbartolome/xcode-cappuccino -- XCode extensions for Cappuccino and Objective-j
 * "Automatically Nib2Cib":https://gist.github.com/799190 --  Script that will automatically nib2cib your nib/xibs when you save them. (NOTE: This functionality is now built in to nib2cib).
