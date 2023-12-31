@@ -16,6 +16,7 @@ h4(#widgets). "Widgets":#widgets
 * "LPKit":https://github.com/aljungberg/LPKit -- Rich framework with calendar view, charts, switch, slideview, etc ("Alternate ArchipelProject fork":https://github.com/ArchipelProject/LPKit)
 * "MediaKit":https://github.com/cappuccino/MediaKit -- Media panel with google image / flickr search
 * "MessageBoard":https://github.com/primalmotion/MessageBoard -- A Cappuccino widget to stack messages in a board
+* "Patchbay Toolkit":https://github.com/daboe01/PatchbayCappuccino/tree/master -- A GUI toolkit for block-based low-code applications
 * "Reorderable CollectionView":https://github.com/appden/collectionview -- A subclass of CPCollectionView with support for reordering items.
 * "Lazy CollectionView":https://github.com/daboe01/LazyCollectionView/blob/master/LazyCollectionView.j -- A subclass of CPCollectionView that only puts onscreen items into the DOM.
 * "SpreadSheetTableView":https://github.com/coalkids/SpreadSheetTableView -- Enhanced Cappuccino CPTableView component to enable Excel-style keyboard navigation.
