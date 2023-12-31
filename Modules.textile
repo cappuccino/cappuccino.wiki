@@ -55,7 +55,6 @@ h4(#testing-frameworks). "Testing Frameworks":#testing-frameworks
 * "OJTest":https://github.com/cappuccino/OJTest -- Test suite for Cappuccino
 
 h4(#realtime-async-modules). "Realtime / Async Modules":#realtime-async-modules
-* "cappuccino-beaconpush":https://github.com/luddep/cappuccino-beaconpush -- Cappuccino wrapper for the Beacon Push javascript client
 * "juggernaut-cappuccino":https://github.com/fpotter/juggernaut-cappuccino -- Cappuccino wrapper for the Juggernaut browser-push service.
 * "StropheCappuccino":https://github.com/ArchipelProject/StropheCappuccino -- XMPP Library for Objective-J
 * "CPWebSocket":https://github.com/samsonjs/cpwebsocket -- Lightweight wrapper around websockets
