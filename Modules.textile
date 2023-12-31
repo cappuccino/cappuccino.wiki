@@ -41,7 +41,7 @@ h4(#database-backend-related). "Database / backend related":#database-related
 
 h4(#media). "Media":#media
 * "CPVideoKit":https://github.com/jfahrenkrug/CPVideoKit -- Play video files
-* "EKSound":https://github.com/elii/EKSound -- Play audio in your browser via HTML5
+* "EKSound":https://github.com/eliaskg/EKSound -- Play audio in your browser via HTML5
 
 h4(#location). "Location":#location
 * "MapKit":https://github.com/jfahrenkrug/MapKit -- Use google maps in your Cappuccino application
