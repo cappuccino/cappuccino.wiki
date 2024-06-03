@@ -1,8 +1,14 @@
-We now have a beta version of the Cappuccino frameworks working under Node.js.  
-This is a comprehensive alternative to the JVM-based Narwhal toolchain and, as such, deprecates it.  
-It is feature complete and now suitable (in some cases) for production use.
-It includes our new compiler/parser that supports ECMAScript 2022.
+The Cappuccino project now uses Node.js as its Javascript interpreter - the repository branch previously named _'node'_ has been renamed _'main'_ and made default.
+It is feature complete and currently being used in multiple production environments.
+An updated compiler is included which offers substantially complete ECMAScript 2022 support.
 
+The branch previously named _'master'_ has been renamed _'narwhal'_.
+It is still functional (as of June 1, 2024) so long as its dependencies are met: JDK version 8 (later may work but not tested) and a Python 2 interpreter at `/usr/bin/python`.
+Nevertheless, the Narwhal branch is no longer supported and should be used for reference purposes only - it will receive no new commits.
+
+The StarterPackage environment installers are no longer supported (no matter what the version).
+Installation is now bootstrapped using NPM packages, as described below.
+ 
 ## Install using `npm` package for all user accounts
 To try it out please do the following:
 1. Install Node.js, if not already present. The Cappuccino project targets the current LTS version of Node.js. Other versions may work, but are not necessarily tested.  Use either the [canonical installer](https://nodejs.org/en/download/) or the operating system package manager of your choice. Be really sure your Node (including npm) is [the active LTS version](https://nodejs.org/en/about/releases/).
