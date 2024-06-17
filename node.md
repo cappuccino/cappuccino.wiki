@@ -6,7 +6,7 @@ The branch previously named _'master'_ has been renamed _'narwhal'_.
 It is still functional (as of June 1, 2024) so long as its dependencies are met: JDK version 8 (later may work but not tested) and a Python 2 interpreter at `/usr/bin/python`.
 Nevertheless, the Narwhal branch is no longer supported and should be used for reference purposes only - it will receive no new commits.
 
-The StarterPackage environment installers are no longer supported (no matter what the version).
+The StarterPackage environment installers continue to be available but are no longer supported (no matter what the version).
 Installation is now bootstrapped using NPM packages, as described below.
  
 ## Install using `npm` package for all user accounts
