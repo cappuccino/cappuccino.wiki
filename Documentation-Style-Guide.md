@@ -102,6 +102,6 @@ We encourage contributors to:
 
 > “Good documentation does not assume who the reader is. It assumes they are looking for clarity, rather than social interaction.”
 
-Professional tone is respectful tone. Our goal reduction of cognitive friction. We document in the spirit of precision, rather than personality.
+Professional tone is respectful tone. Our goal is reduction of cognitive friction. We document in the spirit of precision, rather than personality.
 
 ---
