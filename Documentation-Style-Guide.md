@@ -16,7 +16,7 @@ This guide defines the tone, voice, and structural conventions for all technical
 
 ### Use a **neutral, formal tone**.
 
-Avoid injecting personality, enthusiasm, or casual warmth. Documentation is not marketing material or a conversation — it is a tool.
+Avoid injecting personality, enthusiasm, or casual warmth. Documentation is not marketing material nor a conversation — it is a tool.
 
 > **Avoid:** “Let’s go ahead and get the server running.”  
 > **Prefer:** “Start the server.”
