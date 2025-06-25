@@ -1,12 +1,14 @@
+---
+
 ## Purpose
 
 This guide defines the tone, voice, and structural conventions for all technical documentation in the Cappuccino project. Its goal is to ensure clarity, neutrality, and international accessibility, making no assumptions about the reader’s technical domain, linguistic background, or cultural context.
 
 **This style guide applies equally to standalone documentation (e.g., README files, user guides) and to documentation embedded within code (e.g., comments, docstrings, inline usage instructions).**
 
-* We write to **inform**, not to entertain.  
-* We respect our reader’s time and attention.  
-* We strive for writing that is **precise**, **impersonal**, and **free from assumption**.
+We write to **inform**, not to entertain.  
+We respect our reader’s time and attention.  
+We strive for writing that is **precise**, **impersonal**, and **free from assumption**.
 
 ---
 
