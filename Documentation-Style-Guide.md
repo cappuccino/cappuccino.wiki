@@ -6,9 +6,9 @@ This guide defines the tone, voice, and structural conventions for all technical
 
 **This style guide applies equally to standalone documentation (e.g., README files, user guides) and to documentation embedded within code (e.g., comments, docstrings, inline usage instructions).**
 
-We write to **inform**, not to entertain.  
-We respect our reader’s time and attention.  
-We strive for writing that is **precise**, **impersonal**, and **free from assumption**.
+* We write to **inform**, not to entertain.  
+* We respect our reader’s time and attention.  
+* We strive for writing that is **precise**, **impersonal**, and **free from assumption**.
 
 ---
 
