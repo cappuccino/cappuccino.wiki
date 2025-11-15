@@ -16,6 +16,39 @@ The basic build process facilitated by Jake includes:
 2. bundling all compiled files into a single .sj archive (per framework/application)
 3. building image "sprites"
 
+Additional build steps, such as [[press]] and [[flatten]] can be added as desired.
+
+h4. Tasks
+
+* "release", "debug" - builds the release or debug versions of the application, respectively. The application is placed in the Build subdirectory of the project.
+* "run", "run-release" - builds the debug or release version of the application then opens it in your web browser (currently Mac OS X only)
+* "deploy" - builds the release version of the application then runs [[press]] on it to further optimize it.
+
+h3. Building Cappuccino itself
+
+The Cappuccino project contains a number of Jakefiles, the main one in the root of the project. You must first run the "bootstrap.sh" script once to get the dependencies, such as Narwhal and Jake.
+
+h4. Tasks
+
+These are some of the tasks defined in the Cappuccino project's Jakefile. They are useful to people wanting to build Cappuccino itself.
+
+* "install" - builds and installs the Cappuccino packages into your Narwhal installation (use "sudo-install" if you need super user permissions to write to the Narwhal directory). This is the easiest option, but 
+* "release", "debug", and "all" - builds the release, debug, or both versions of Objective-J and Cappuccino, respectively.
+* "test" - builds Cappuccino and runs the test suite
+
+"release" and "debug" are faster than a full "jake install", so if you are working on Cappuccino itself and regularly recompiling it you may want to setup your applications to reference the frameworks in the build directory (defined by the CAPP_BUILD environment variable). Use the "-l" option of "capp gen" to setup symlinks to these frameworks.
+
+h3. Usage
+
+Usage: jake [OPTIONS] targets...
+
+* @-f --jakefile FILE@: Use FILE as the jakefile.
+* @-T --tasks@: Display the tasks with descriptions, then exit.
+* @-D --describe@: Describe the tasks then exit.
+* @-P --prereqs@: Display the tasks and dependencies, then exit.
+* @-v --verbose@: Log message to standard output.
+* @-h --help@: displays usage information
+
 # @objj/jake User Manual
 
 This user manual provides a guide to using `@objj/jake`, a JavaScript build tool similar to Make or Rake, designed to automate development tasks. It is built to work with Node.js and uses a `Jakefile` to define and organize tasks.
@@ -174,36 +207,3 @@ task('clean', function() {
   // This task will now delete all files in the 'build' directory.
 });
 ```
-
-Additional build steps, such as [[press]] and [[flatten]] can be added as desired.
-
-h4. Tasks
-
-* "release", "debug" - builds the release or debug versions of the application, respectively. The application is placed in the Build subdirectory of the project.
-* "run", "run-release" - builds the debug or release version of the application then opens it in your web browser (currently Mac OS X only)
-* "deploy" - builds the release version of the application then runs [[press]] on it to further optimize it.
-
-h3. Building Cappuccino itself
-
-The Cappuccino project contains a number of Jakefiles, the main one in the root of the project. You must first run the "bootstrap.sh" script once to get the dependencies, such as Narwhal and Jake.
-
-h4. Tasks
-
-These are some of the tasks defined in the Cappuccino project's Jakefile. They are useful to people wanting to build Cappuccino itself.
-
-* "install" - builds and installs the Cappuccino packages into your Narwhal installation (use "sudo-install" if you need super user permissions to write to the Narwhal directory). This is the easiest option, but 
-* "release", "debug", and "all" - builds the release, debug, or both versions of Objective-J and Cappuccino, respectively.
-* "test" - builds Cappuccino and runs the test suite
-
-"release" and "debug" are faster than a full "jake install", so if you are working on Cappuccino itself and regularly recompiling it you may want to setup your applications to reference the frameworks in the build directory (defined by the CAPP_BUILD environment variable). Use the "-l" option of "capp gen" to setup symlinks to these frameworks.
-
-h3. Usage
-
-Usage: jake [OPTIONS] targets...
-
-* @-f --jakefile FILE@: Use FILE as the jakefile.
-* @-T --tasks@: Display the tasks with descriptions, then exit.
-* @-D --describe@: Describe the tasks then exit.
-* @-P --prereqs@: Display the tasks and dependencies, then exit.
-* @-v --verbose@: Log message to standard output.
-* @-h --help@: displays usage information
