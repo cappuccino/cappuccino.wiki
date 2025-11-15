@@ -16,6 +16,165 @@ The basic build process facilitated by Jake includes:
 2. bundling all compiled files into a single .sj archive (per framework/application)
 3. building image "sprites"
 
+# @objj/jake User Manual
+
+This user manual provides a guide to using `@objj/jake`, a JavaScript build tool similar to Make or Rake, designed to automate development tasks. It is built to work with Node.js and uses a `Jakefile` to define and organize tasks.
+
+## 1. Core Concepts
+
+Jake operates on the principle of defining tasks that can have dependencies on other tasks. This means that before a specific task is executed, all of its prerequisite tasks must be completed first. Jake is intelligent enough to avoid running the same task multiple times.
+
+Key components of `@objj/jake` include:
+
+*   **Tasks**: The fundamental units of execution.
+*   **FileTasks**: A specialized type of task for handling files.
+*   **FileCreationTasks**: Tasks specifically for creating files.
+*   **FileList**: A utility for managing lists of files.
+*   **Application**: The main application object that manages tasks.
+
+## 2. Getting Started
+
+To use `@objj/jake`, you need to have Node.js and npm installed. You can install `@objj/jake` as a development dependency in your project:
+
+```bash
+npm install --save-dev @objj/jake
+```
+
+Once installed, you can run Jake tasks from your command line.
+
+## 3. Creating a `Jakefile`
+
+All your tasks are defined in a file named `Jakefile.js` (or simply `Jakefile`). This file is where you will use the `@objj/jake` API to describe your build process.
+
+Here is a basic example of a `Jakefile.js`:
+
+```javascript
+const { task, desc } = require('@objj/jake');
+
+desc('This is the default task.');
+task('default', [], function () {
+  console.log('This is the default task.');
+});
+
+desc('A simple task that says hello.');
+task('hello', [], function () {
+  console.log('Hello, Jake!');
+});
+```
+
+To run a task, use the `jake` command followed by the task name:
+
+```bash
+jake hello
+```
+
+## 4. Defining Tasks
+
+You can define tasks using the `task` function.
+
+### `task(name, [prerequisites], action)`
+
+*   **`name`** (String): The name of the task.
+*   **`prerequisites`** (Array of Strings, optional): An array of task names that must be completed before this task runs.
+*   **`action`** (Function): The function to be executed for this task.
+
+**Example:**
+
+```javascript
+task('build', ['clean', 'compile'], function() {
+  console.log('Building the project...');
+});
+```
+
+## 5. File Operations
+
+`@objj/jake` provides specific functions for working with files and directories.
+
+### `file(name, [prerequisites], action)`
+
+The `file` function defines a task that is associated with a specific file. The task will only run if the file does not exist or if any of its prerequisite files have been modified more recently than the target file.
+
+**Example:**
+
+```javascript
+file('build/app.js', ['src/main.js', 'src/utils.js'], function() {
+  // Logic to combine and minify files into build/app.js
+});
+```
+
+### `directory(directoryName)`
+
+The `directory` function creates a task that ensures a directory exists.
+
+**Example:**
+
+```javascript
+directory('build');
+
+file('build/app.js', ['build', 'src/main.js'], function() {
+  // Your build logic here
+});
+```
+
+### `fileCreate(name, action)`
+
+This function defines a task that is responsible for creating a file.
+
+## 6. Managing File Lists with `FileList`
+
+The `FileList` class is a utility to manage collections of files. You can use it to gather files based on patterns and then use them in your tasks.
+
+**Example:**
+
+```javascript
+const { task, FileList } = require('@objj/jake');
+
+task('package', function() {
+  const files = new FileList();
+  files.include('build/**/*.js');
+  files.include('assets/**/*');
+
+  // Now you can use the 'files' object to perform operations on the collected files.
+});
+```
+
+## 7. Running Sub-tasks with `subjake`
+
+The `subjake` function allows you to execute Jake tasks in other directories. This is useful for managing complex projects with multiple sub-projects, each with its own `Jakefile`.
+
+### `subjake(directories, taskName, [env])`
+
+*   **`directories`** (String or Array of Strings): The directory or directories where the sub-task should be run.
+*   **`taskName`** (String): The name of the task to run in the sub-directory.
+*   **`env`** (Object, optional): Environment variables to be set for the sub-task execution.
+
+**Example:**
+
+```javascript
+task('build-all', function() {
+  subjake(['subproject-a', 'subproject-b'], 'build');
+});
+```
+
+## 8. Cleaning Up with `CLEAN_AND_CLOBBER`
+
+The `CLEAN_AND_CLOBBER` module provides tasks for cleaning up generated files.
+
+*   **`CLEAN`**: A list of files to be deleted by the `clean` task.
+*   **`CLOBBER`**: A list of files to be deleted by the `clobber` task.
+
+**Example:**
+
+```javascript
+const { CLEAN } = require('@objj/jake').CLEAN_AND_CLOBBER;
+
+CLEAN.include('build/**/*');
+
+task('clean', function() {
+  // This task will now delete all files in the 'build' directory.
+});
+```
+
 Additional build steps, such as [[press]] and [[flatten]] can be added as desired.
 
 h4. Tasks
