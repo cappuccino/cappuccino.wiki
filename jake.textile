@@ -79,6 +79,7 @@ file('build/app.js', ['src/main.js', 'src/utils.js'], function() {
 ```
 
 h4. directory(directoryName)
+
 The `directory` function creates a task that ensures a directory exists.
 
 Example:
@@ -91,6 +92,7 @@ file('build/app.js', ['build', 'src/main.js'], function() {
 ```
 
 h4. fileCreate(name, action)
+
 This function defines a task that is responsible for creating a file.
 
 h3. Managing File Lists with FileList
