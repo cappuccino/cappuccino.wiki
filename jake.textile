@@ -49,6 +49,24 @@ To run a task, use the `jake` command followed by the task name:
 jake hello
 ```
 
+h3. Building a Cappuccino application
+
+The Cappuccino project templates come with a standard "Jakefile" which contains predefined steps for building your Cappuccino application.
+
+The basic build process facilitated by Jake includes:
+
+*   running all .j Objective-J source files through the objjc compiler, which outputs JavaScript
+*   bundling all compiled files into a single .sj archive (per framework/application)
+*   building image "sprites"
+
+Additional build steps, such as [[press]] and [[flatten]] can be added as desired.
+
+h4. Tasks
+
+*   "release", "debug" - builds the release or debug versions of the application, respectively. The application is placed in the Build subdirectory of the project.
+*   "run", "run-release" - builds the debug or release version of the application then opens it in your web browser (currently Mac OS X only)
+*   "deploy" - builds the release version of the application then runs [[press]] on it to further optimize it.
+
 h3. Defining Tasks
 
 You can define tasks using the `task` function. The function signature is `task(name, [prerequisites], action)`.
