@@ -1,73 +1,21 @@
-h2. Jake Tool
+h2. @objj/jake User Manual
 
-Jake is a generic build tool (similar to Make, Rake, Ant, Scons, etc) written in JavaScript, running on [[Narwhal]] (and possibly other [[CommonJS]] platforms). It is used to manage Cappuccino build processes.
+@objj/jake is a JavaScript build tool, similar to Make or Rake, designed to automate development tasks. It is built to work with Node.js and uses a `Jakefile` to define and organize tasks.
 
-h3. Overview
-
-Jake is used extensively for managing builds of both Cappuccino applications and Cappuccino and Objective-J itself.
-
-h3. Building a Cappuccino application
-
-The Cappuccino project templates come with a standard "Jakefile" which contains predefined steps for building your Cappuccino application.
-
-The basic build process facilitated by Jake includes:
-
-1. running all .j Objective-J source files through the objjc compiler, which outputs JavaScript
-2. bundling all compiled files into a single .sj archive (per framework/application)
-3. building image "sprites"
-
-Additional build steps, such as [[press]] and [[flatten]] can be added as desired.
-
-h4. Tasks
-
-* "release", "debug" - builds the release or debug versions of the application, respectively. The application is placed in the Build subdirectory of the project.
-* "run", "run-release" - builds the debug or release version of the application then opens it in your web browser (currently Mac OS X only)
-* "deploy" - builds the release version of the application then runs [[press]] on it to further optimize it.
-
-h3. Building Cappuccino itself
-
-The Cappuccino project contains a number of Jakefiles, the main one in the root of the project. You must first run the "bootstrap.sh" script once to get the dependencies, such as Narwhal and Jake.
-
-h4. Tasks
-
-These are some of the tasks defined in the Cappuccino project's Jakefile. They are useful to people wanting to build Cappuccino itself.
-
-* "install" - builds and installs the Cappuccino packages into your Narwhal installation (use "sudo-install" if you need super user permissions to write to the Narwhal directory). This is the easiest option, but 
-* "release", "debug", and "all" - builds the release, debug, or both versions of Objective-J and Cappuccino, respectively.
-* "test" - builds Cappuccino and runs the test suite
-
-"release" and "debug" are faster than a full "jake install", so if you are working on Cappuccino itself and regularly recompiling it you may want to setup your applications to reference the frameworks in the build directory (defined by the CAPP_BUILD environment variable). Use the "-l" option of "capp gen" to setup symlinks to these frameworks.
-
-h3. Usage
-
-Usage: jake [OPTIONS] targets...
-
-* @-f --jakefile FILE@: Use FILE as the jakefile.
-* @-T --tasks@: Display the tasks with descriptions, then exit.
-* @-D --describe@: Describe the tasks then exit.
-* @-P --prereqs@: Display the tasks and dependencies, then exit.
-* @-v --verbose@: Log message to standard output.
-* @-h --help@: displays usage information
-
-# @objj/jake User Manual
-
-This user manual provides a guide to using `@objj/jake`, a JavaScript build tool similar to Make or Rake, designed to automate development tasks. It is built to work with Node.js and uses a `Jakefile` to define and organize tasks.
-
-## 1. Core Concepts
+h3. Core Concepts
 
 Jake operates on the principle of defining tasks that can have dependencies on other tasks. This means that before a specific task is executed, all of its prerequisite tasks must be completed first. Jake is intelligent enough to avoid running the same task multiple times.
 
-Key components of `@objj/jake` include:
+Key components of @objj/jake include:
+*   Tasks: The fundamental units of execution.
+*   FileTasks: A specialized type of task for handling files.
+*   FileCreationTasks: Tasks specifically for creating files.
+*   FileList: A utility for managing lists of files.
+*   Application: The main application object that manages tasks.
 
-*   **Tasks**: The fundamental units of execution.
-*   **FileTasks**: A specialized type of task for handling files.
-*   **FileCreationTasks**: Tasks specifically for creating files.
-*   **FileList**: A utility for managing lists of files.
-*   **Application**: The main application object that manages tasks.
+h3. Getting Started
 
-## 2. Getting Started
-
-To use `@objj/jake`, you need to have Node.js and npm installed. You can install `@objj/jake` as a development dependency in your project:
+To use @objj/jake, you need to have Node.js and npm installed. You can install @objj/jake as a development dependency in your project:
 
 ```bash
 npm install --save-dev @objj/jake
@@ -75,9 +23,9 @@ npm install --save-dev @objj/jake
 
 Once installed, you can run Jake tasks from your command line.
 
-## 3. Creating a `Jakefile`
+h3. Creating a Jakefile
 
-All your tasks are defined in a file named `Jakefile.js` (or simply `Jakefile`). This file is where you will use the `@objj/jake` API to describe your build process.
+All your tasks are defined in a file named `Jakefile.js` (or simply `Jakefile`). This file is where you will use the @objj/jake API to describe your build process.
 
 Here is a basic example of a `Jakefile.js`:
 
@@ -101,46 +49,39 @@ To run a task, use the `jake` command followed by the task name:
 jake hello
 ```
 
-## 4. Defining Tasks
+h3. Defining Tasks
 
-You can define tasks using the `task` function.
+You can define tasks using the `task` function. The function signature is `task(name, [prerequisites], action)`.
 
-### `task(name, [prerequisites], action)`
+*   *name* (String): The name of the task.
+*   *prerequisites* (Array of Strings, optional): An array of task names that must be completed before this task runs.
+*   *action* (Function): The function to be executed for this task.
 
-*   **`name`** (String): The name of the task.
-*   **`prerequisites`** (Array of Strings, optional): An array of task names that must be completed before this task runs.
-*   **`action`** (Function): The function to be executed for this task.
-
-**Example:**
-
+Example:
 ```javascript
 task('build', ['clean', 'compile'], function() {
   console.log('Building the project...');
 });
 ```
 
-## 5. File Operations
+h3. File Operations
 
-`@objj/jake` provides specific functions for working with files and directories.
+@objj/jake provides specific functions for working with files and directories.
 
-### `file(name, [prerequisites], action)`
-
+h4. file(name, [prerequisites], action)
 The `file` function defines a task that is associated with a specific file. The task will only run if the file does not exist or if any of its prerequisite files have been modified more recently than the target file.
 
-**Example:**
-
+Example:
 ```javascript
 file('build/app.js', ['src/main.js', 'src/utils.js'], function() {
   // Logic to combine and minify files into build/app.js
 });
 ```
 
-### `directory(directoryName)`
-
+h4. directory(directoryName)
 The `directory` function creates a task that ensures a directory exists.
 
-**Example:**
-
+Example:
 ```javascript
 directory('build');
 
@@ -149,16 +90,14 @@ file('build/app.js', ['build', 'src/main.js'], function() {
 });
 ```
 
-### `fileCreate(name, action)`
-
+h4. fileCreate(name, action)
 This function defines a task that is responsible for creating a file.
 
-## 6. Managing File Lists with `FileList`
+h3. Managing File Lists with FileList
 
 The `FileList` class is a utility to manage collections of files. You can use it to gather files based on patterns and then use them in your tasks.
 
-**Example:**
-
+Example:
 ```javascript
 const { task, FileList } = require('@objj/jake');
 
@@ -171,33 +110,29 @@ task('package', function() {
 });
 ```
 
-## 7. Running Sub-tasks with `subjake`
+h3. Running Sub-tasks with subjake
 
-The `subjake` function allows you to execute Jake tasks in other directories. This is useful for managing complex projects with multiple sub-projects, each with its own `Jakefile`.
+The `subjake` function allows you to execute Jake tasks in other directories. This is useful for managing complex projects with multiple sub-projects, each with its own `Jakefile`. The function signature is `subjake(directories, taskName, [env])`.
 
-### `subjake(directories, taskName, [env])`
+*   *directories* (String or Array of Strings): The directory or directories where the sub-task should be run.
+*   *taskName* (String): The name of the task to run in the sub-directory.
+*   *env* (Object, optional): Environment variables to be set for the sub-task execution.
 
-*   **`directories`** (String or Array of Strings): The directory or directories where the sub-task should be run.
-*   **`taskName`** (String): The name of the task to run in the sub-directory.
-*   **`env`** (Object, optional): Environment variables to be set for the sub-task execution.
-
-**Example:**
-
+Example:
 ```javascript
 task('build-all', function() {
   subjake(['subproject-a', 'subproject-b'], 'build');
 });
 ```
 
-## 8. Cleaning Up with `CLEAN_AND_CLOBBER`
+h3. Cleaning Up with CLEAN_AND_CLOBBER
 
 The `CLEAN_AND_CLOBBER` module provides tasks for cleaning up generated files.
 
-*   **`CLEAN`**: A list of files to be deleted by the `clean` task.
-*   **`CLOBBER`**: A list of files to be deleted by the `clobber` task.
+*   *CLEAN*: A list of files to be deleted by the `clean` task.
+*   *CLOBBER*: A list of files to be deleted by the `clobber` task.
 
-**Example:**
-
+Example:
 ```javascript
 const { CLEAN } = require('@objj/jake').CLEAN_AND_CLOBBER;
 
