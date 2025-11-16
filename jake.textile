@@ -1,6 +1,6 @@
 h2. @objj/jake User Manual
 
-@objj/jake is a JavaScript build tool, similar to Make or Rake, designed to automate development tasks. It is built to work with Node.js and uses a ``Jakefile`` to define and organize tasks.
+@objj/jake is a JavaScript build tool, similar to Make or Rake, designed to automate development tasks. It is built to work with Node.js and uses a `Jakefile` to define and organize tasks.
 
 h3. Core Concepts
 
