@@ -69,6 +69,7 @@ h3. File Operations
 @objj/jake provides specific functions for working with files and directories.
 
 h4. file(name, [prerequisites], action)
+
 The `file` function defines a task that is associated with a specific file. The task will only run if the file does not exist or if any of its prerequisite files have been modified more recently than the target file.
 
 Example:
