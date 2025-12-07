@@ -1,5 +1,3 @@
-# Theming Overview
-
 Cappuccino features a powerful, programmatic theming engine that allows developers to completely customize the look and feel of user interface components. Unlike CSS, which separates style from logic, Cappuccino theming is integrated directly into the Objective-J runtime, allowing for complex, state-aware visual definitions.
 
 ## Core Concepts
