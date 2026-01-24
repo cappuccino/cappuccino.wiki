@@ -1,18 +1,61 @@
-Thank you for the clarification. You are right; while the build system handles the heavy lifting of compiling the `.keyedtheme` files to ensure binary compatibility and metric accuracy, the `Info.plist` remains the static entry point where developers define the application's configuration and default theme.
+# Cappuccino Theming Guide
 
-Here is the revised **Editing Theming** overview for the GitHub project page, updated to reflect the manual configuration of the `Info.plist`.
+Cappuccino features a powerful, programmatic theming engine that allows developers to completely customize the look and feel of user interface components. Unlike CSS, which often separates style from logic, Cappuccino theming is integrated directly into the Objective-J runtime via the **BlendKit** framework.
+
+This integration allows for complex, state-aware visual definitions that are compiled ("baked") into binary assets for maximum performance and pixel-perfect metric calculations.
 
 ---
 
-# Cappuccino Theming Guide
+## 1. Core Concepts
 
-Cappuccino features a powerful, programmatic theming engine that allows developers to completely customize the look and feel of user interface components. Unlike CSS, which separates style from logic, Cappuccino theming is integrated directly into the Objective-J runtime via **BlendKit**.
+To create a theme, you do not write static configuration files or CSS. Instead, you write executable code by subclassing `BKThemeDescriptor`.
 
-## 1. The Theme Descriptor (`BKThemeDescriptor`)
+### The Theme Descriptor (`BKThemeDescriptor`)
+A Theme Descriptor is a class that acts as a factory. It defines how specific UI components (like `CPButton`, `CPWindow`, or `CPSlider`) should look. It registers **Attributes** (visuals/layout) to specific **States** (conditions).
 
-To create a theme, you write executable code by subclassing `BKThemeDescriptor`. This class acts as a factory, defining how specific UI components (like `CPButton` or `CPSlider`) are rendered using the Objective-J API.
+### Theme States
+Components in Cappuccino are state-aware. A generic "style" is rarely applied; instead, you define how a control looks in specific situations. States can be combined (bitwise OR) to create highly specific rules.
 
-### Create the Theme Class
+*   **Core States:** `CPThemeStateNormal`, `CPThemeStateHighlighted` (Pressed), `CPThemeStateDisabled`, `CPThemeStateSelected` (Toggled on).
+*   **Contextual States:**
+    *   `CPThemeStateKeyWindow`: The window containing the control is currently focused.
+    *   `CPThemeStateFirstResponder`: The specific control has keyboard focus.
+*   **Style Variants:**
+    *   `CPThemeStateHUD`: A special state used for "Heads Up Display" panels (usually dark, translucent backgrounds).
+    *   `CPThemeStateControlSizeSmall` / `CPThemeStateControlSizeMini`: For sizing variations.
+
+### Theme Attributes
+Attributes are key-value pairs assigned to states.
+*   `@"bezel-color"`: The background/border of the control.
+*   **`@"text-color"`**: The color of the label.
+*   **`@"font"`**: The typeface used.
+*   **`@"content-inset"`**: Padding inside the control.
+*   **`@"image"`**: Icons for buttons or menu items.
+
+---
+
+## 2. The Build Process: "Baking" the Theme
+
+A common misconception is that Cappuccino loads raw `.j` theme files at runtime. **It does not.**
+
+Because Cappuccino is an Objective-J translation of Cocoa, it relies on **Archiving** (serialization). Just as macOS apps use compiled assets, Cappuccino needs to compile your imperative `BKThemeDescriptor` code into a declarative, binary-compatible `.keyedtheme` file.
+
+### Why Bake?
+1.  **Performance:** Loading a pre-calculated binary archive is significantly faster than parsing and executing JavaScript/Objective-J at app startup.
+2.  **Metrics & Versioning:** The build tool instantiates actual UI objects during the build to calculate frame sizes, hit-test areas, and insets. This ensures your theme matches the exact internal metrics of the AppKit version you are linking against.
+
+### The `BlendTask`
+The "baking" is handled by `BlendTask` in your build system.
+1.  **Import:** It loads your descriptor class.
+2.  **Instantiation:** It runs your code to create UI objects in memory.
+3.  **Extraction:** It records the properties for every state.
+4.  **Archiving:** It saves the result as `MyTheme.keyedtheme`.
+
+---
+
+## 3. Creating a Theme
+
+### Basic Structure
 Create a new file (e.g., `Resources/Themes/MyCustomTheme.j`):
 
 ```objective-j
@@ -26,46 +69,101 @@ Create a new file (e.g., `Resources/Themes/MyCustomTheme.j`):
     return @"MyCustomTheme";
 }
 
-// Define the component you want to theme
+// Define specific components below...
+
+@end
+```
+
+### Theming a Component (Example: CPButton)
+
+To theme a component, define a class method that returns a template instance. You then register attributes for specific state combinations.
+
+```objective-j
 + (CPButton)button
 {
     // 1. Create a template instance with default metrics
     var button = [[CPButton alloc] initWithFrame:CGRectMake(0.0, 0.0, 100.0, 24.0)];
 
-    // 2. Define dynamic resources (images, colors)
-    var bezelColor = PatternColor(
-            "button-bezel{state}.png", 
-            {
-                states: ["", "highlighted", "disabled"],
-                width: 10.0, 
-                height: 24.0,
-                orientation: CPColorPatternIsHorizontal
-            });
+    // 2. Define Colors (Using CSS Dictionaries for modern rendering)
+    var normalColor = [CPColor colorWithCSSDictionary:@{
+        @"background-color": @"#FFFFFF",
+        @"border": @"1px solid #CCCCCC",
+        @"border-radius": @"4px"
+    }];
 
-    // 3. Register attributes for specific View States
+    var activeColor = [CPColor colorWithCSSDictionary:@{
+        @"background-color": @"#EEEEEE",
+        @"border": @"1px solid #999999",
+        @"border-radius": @"4px"
+    }];
+
+    // 3. Define the Map
     var themeValues = [
-        [@"font", [CPFont boldSystemFontOfSize:12.0]],
-        [@"text-color", [CPColor blackColor]], 
-        [@"bezel-color", bezelColor["@"]["@"], CPThemeStateBordered],
-        [@"content-inset", CGInsetMake(0.0, 10.0, 0.0, 10.0), CPThemeStateBordered]
+        // Attribute            Value           State(s)
+        
+        // Default State
+        [@"font",               [CPFont boldSystemFontOfSize:12.0]],
+        [@"text-color",         [CPColor blackColor]], 
+        [@"bezel-color",        normalColor],
+        
+        // Highlighted (Pressed)
+        [@"bezel-color",        activeColor,    CPThemeStateHighlighted],
+
+        // Disabled
+        [@"text-color",         [CPColor grayColor], CPThemeStateDisabled],
+        
+        // HUD Style (Dark background, white text)
+        [@"text-color",         [CPColor whiteColor], CPThemeStateHUD],
+        [@"bezel-color",        [CPColor colorWithHexString:@"333333"], CPThemeStateHUD],
+
+        // Layout Insets
+        [@"content-inset",      CGInsetMake(0.0, 10.0, 0.0, 10.0)]
     ];
 
+    // 4. Register
     [self registerThemeValues:themeValues forView:button];
 
     return button;
 }
-
-@end
 ```
 
-## 2. The Build Process: Baking the Theme
+### Advanced Technique: SVG Icon Masking
+Instead of creating multiple images for different states (blue icon when selected, white icon when HUD, gray when disabled), you can use CSS masking with `CPImage`. This allows you to tint the icon dynamically using `background-color`.
 
-Cappuccino does not load raw `BKThemeDescriptor` (`.j`) files at runtime. Instead, the build system "bakes" your code into a binary archive (`.keyedtheme`).
+```objective-j
+// Define the shape
+var svgGearIcon = "url('data:image/svg+xml;base64,PHN2Zy...')";
 
-This compilation step allows Cappuccino to calculate the exact pixel metrics (insets, frames, and hit-test areas) based on the specific version of AppKit you are linking against, preventing version mismatches and improving startup performance.
+// Create the dynamic image
+var gearImage = [CPImage imageWithCSSDictionary:@{
+    "-webkit-mask-image": svgGearIcon,
+    "mask-image": svgGearIcon,
+    "background-color": [CPColor blackColor], // Default Color
+    "-webkit-mask-size": "contain"
+} size:CGSizeMake(16,16)];
 
-### Configuring the `Jakefile`
-You must tell the build tool where your theme source files are located so they can be compiled.
+var gearImageHUD = [CPImage imageWithCSSDictionary:@{
+    "-webkit-mask-image": svgGearIcon,
+    "mask-image": svgGearIcon,
+    "background-color": [CPColor whiteColor], // Tint White for HUD
+    "-webkit-mask-size": "contain"
+} size:CGSizeMake(16,16)];
+
+// Register
+var values = [
+    [@"image", gearImage],
+    [@"image", gearImageHUD, CPThemeStateHUD]
+];
+```
+
+---
+
+## 4. Configuration
+
+To make your theme usable, you must configure the build system and the application entry point.
+
+### 1. Configure the `Jakefile`
+You must tell the build tool where your theme source files are located so `BlendTask` can bake them.
 
 ```javascript
 var blend = require("BlendKit/Build/blendtask").blend;
@@ -79,42 +177,69 @@ blend("MyApplication", function(task) {
 });
 ```
 
-When you run `jake build`, the system generates `MyCustomTheme.keyedtheme` and places it in your app's resources.
+Running `jake build` will now generate `MyCustomTheme.keyedtheme` in the build output.
 
-## 3. Configuration: `Info.plist`
-
-The `Info.plist` file is a static XML configuration file located in the root directory of your application. This file tells the Cappuccino runtime which theme to load upon initialization.
-
-You cannot simply change the theme name here if the corresponding `.keyedtheme` has not been generated by the build system. The `CPDefaultTheme` value must match the `themeName` defined in your descriptor class.
-
-### Example `Info.plist`
+### 2. Configure `Info.plist`
+The `Info.plist` file in your project root defines the default theme loaded at startup. This value must match the string returned by `+ (CPString)themeName` in your class.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <!-- 👇 This must match [MyCustomTheme themeName] -->
+    <!-- 👇 This triggers the loading of MyCustomTheme.keyedtheme -->
     <key>CPDefaultTheme</key>
     <string>MyCustomTheme</string>
     
     <key>CPApplicationDelegateClass</key>
     <string>AppController</string>
-    
-    <key>CPBundleName</key>
-    <string>My Application</string>
-    
     <key>CPPrincipalClass</key>
     <string>CPApplication</string>
 </dict>
 </plist>
 ```
 
-## Summary of the Workflow
+---
 
-1.  **Code:** Write your `BKThemeDescriptor` class in Objective-J.
-2.  **Configure:** Add the file path to `task.setThemeDescriptors` in your `Jakefile`.
-3.  **Build:** Run `jake build`. This executes the code and saves a compiled `.keyedtheme` file.
-4.  **Register:** Update `Info.plist` in your project root, setting `CPDefaultTheme` to your theme's name.
+## 5. Runtime Usage
 
-This process ensures that your visual styles are tightly integrated with the runtime logic, offering a level of robustness and complexity not possible with standard CSS.
+### Switching Themes
+Once themes are baked and available in the app bundle, you can switch them dynamically in code.
+
+```objective-j
+- (void)changeToDarkTheme:(id)sender
+{
+    // Load the theme (requires DarkMode.keyedtheme to exist)
+    var darkTheme = [CPTheme themeNamed:@"DarkMode"];
+    
+    // Apply globally
+    [CPTheme setDefaultTheme:darkTheme];
+    
+    // Force redraw of the main window to apply changes immediately
+    [[[CPApplication sharedApplication] mainWindow] setNeedsDisplay:YES];
+}
+```
+
+### CSS-Based "Dynamic" Attributes
+If you need to change simple colors without recompiling the `.keyedtheme` (e.g., a user color picker), you can flag a view as `css-based` in the descriptor.
+
+```objective-j
++ (CPView)themedView
+{
+    var view = [[CPView alloc] initWithFrame:CGRectMakeZero()];
+    // Allows runtime injection of CSS attributes
+    [self registerThemeValues:[[@"css-based", YES]] forView:view];
+    return view;
+}
+```
+
+## 6. What Can Be Themed?
+
+Virtually every visual element in Cappuccino AppKit supports theming:
+
+*   **Controls:** `CPButton`, `CPCheckBox`, `CPRadio`, `CPSlider`, `CPStepper`, `CPColorWell`, `CPSegmentedControl`.
+*   **Inputs:** `CPTextField`, `CPSearchField`, `CPTokenField`, `CPComboBox`, `CPPopUpButton`.
+*   **Containers:** `CPWindow` (Standard, Modal, HUD), `CPAlert`, `CPBox`, `CPTabView`, `CPSplitView`.
+*   **Data Views:** `CPTableView` (Headers, Rows, Grids), `CPOutlineView`, `CPBrowser`.
+*   **Indicators:** `CPProgressIndicator` (Bar, Spinner), `CPLevelIndicator`.
+*   **Menus:** `CPMenu`, `CPMenuItem` (Checkmarks, Backgrounds).
