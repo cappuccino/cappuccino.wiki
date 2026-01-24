@@ -20,14 +20,14 @@ Virtually every visual element in the Cappuccino AppKit framework supports themi
 ## 2. Core Concepts
 
 ### Theme States
-Components in Cappuccino are state-aware. A generic "style" is rarely applied; instead, you define how a control looks in specific situations. States can be combined to create highly specific rules (e.g., "A button that is Selected, Disabled, and inside a HUD window").
+Components in Cappuccino are state-aware. A generic "style" is rarely applied; instead, you define how a control looks in specific situations. States can be combined to create highly specific rules.
 
 *   **Core States:** `CPThemeStateNormal`, `CPThemeStateHighlighted` (Pressed), `CPThemeStateDisabled`, `CPThemeStateSelected` (Toggled on).
 *   **Contextual States:**
     *   `CPThemeStateKeyWindow`: The window containing the control is currently focused.
     *   `CPThemeStateFirstResponder`: The specific control has keyboard focus.
 *   **Style Variants:**
-    *   `CPThemeStateHUD`: A special state automatically applied to controls residing in a window with the `CPHUDBackgroundWindowMask` style. This is typically used for "Dark Mode" or transparent panel styles.
+    *   `CPThemeStateHUD`: A special state automatically applied to controls residing in a window with the `CPHUDBackgroundWindowMask` style.
     *   `CPThemeStateControlSizeSmall` / `CPThemeStateControlSizeMini`: For sizing variations.
 
 ### Theme Attributes
@@ -36,11 +36,53 @@ Attributes are key-value pairs assigned to states.
 *   `@"text-color"`: The color of the label.
 *   `@"font"`: The typeface used.
 *   `@"content-inset"`: Padding inside the control.
-*   `@"image"`: Icons for buttons or menu items.
 
 ---
 
-## 3. Developing Custom Controls
+## 3. Modern Theming: CSS vs. Images
+
+Cappuccino theming has evolved significantly. It is important to understand the difference between legacy styles (Aristo 1 & 2) and modern styles (Aristo 3+).
+
+### Image-Based (Legacy)
+Older themes relied heavily on `CPImage` and `CPNinePartImage`. Every state (Normal, Highlighted, Disabled) required a separate `.png` asset sliced into a 3x3 grid.
+*   **Pros:** Exact pixel control for complex textures.
+*   **Cons:** Large file sizes; does not scale well to Retina/High-DPI displays without multiple assets; difficult to change colors dynamically.
+
+### CSS-Based (Modern)
+Modern themes utilize `CPColor` instantiated with **CSS Dictionaries**. instead of static images. This delegates rendering to the browser's CSS engine while keeping the logic in Objective-J.
+*   **Pros:** Resolution independent (Retina ready); extremely lightweight; supports CSS animations and gradients.
+
+#### Example: CSS Animations & Gradients
+You can achieve complex visual effects, such as an animated "Barber Pole" progress bar, purely via code using `colorWithCSSDictionary`:
+
+```objective-j
+// Inside a Theme Descriptor
+
+var animatedBarColor = [CPColor colorWithCSSDictionary:@{
+    // Base Color
+    @"background-color": @"#5982DA",
+    
+    // CSS Linear Gradient
+    @"background-image": @"linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent)",
+    
+    // Sizing and Border
+    @"background-size": @"30px 30px",
+    @"border-radius": @"2px",
+    
+    // CSS Keyframe Animation
+    @"animation": @"cp-progress-indicator-bar-slide 1s linear infinite",
+    @"-webkit-animation": @"cp-progress-indicator-bar-slide 1s linear infinite"
+}];
+
+// Register this color for the Progress Bar's "Bar" attribute
+[self registerThemeValues:[
+    [@"bar-color", animatedBarColor]
+] forView:progressIndicator];
+```
+
+---
+
+## 4. Developing Custom Controls
 
 When writing a custom `CPControl` subclass, you should integrate it with the theming engine. This allows your control to adapt to different environments (like HUD windows) without hard-coding colors.
 
@@ -57,14 +99,13 @@ You must tell the theme engine what "class" name your control maps to in the the
 }
 
 // 2. Define the attributes this control allows, and their default values.
-// Using [CPNull null] forces the developer to define them in the theme,
-// otherwise the control might not render.
+// Using [CPNull null] forces the developer to define them in the theme.
 + (CPDictionary)themeAttributes
 {
     return @{
         @"bezel-color":    [CPNull null],
-        @"color-empty":    [CPNull null], // Background of empty segments
-        @"color-normal":   [CPNull null], // Standard fill color
+        @"color-empty":    [CPNull null], 
+        @"color-normal":   [CPNull null], 
         @"color-warning":  [CPNull null],
         @"color-critical": [CPNull null],
         @"spacing":        1.0
@@ -74,7 +115,7 @@ You must tell the theme engine what "class" name your control maps to in the the
 ```
 
 ### Step 2: Retrieving Attributes in Layout
-Efficient controls should query theme attributes during `layoutSubviews`. This ensures that if the state changes (e.g., the window becomes Key, or the user clicks), the colors update immediately.
+Efficient controls should query theme attributes during `layoutSubviews`.
 
 **Crucial Pattern: Propagating HUD State**
 If your control is placed inside a HUD window, it should likely inherit that look. You often need to manually check the window mask and append the `CPThemeStateHUD` state.
@@ -95,7 +136,6 @@ If your control is placed inside a HUD window, it should likely inherit that loo
     var bezelColor = [self valueForThemeAttribute:@"bezel-color" inState:themeState];
 
     // 4. Apply logic using theme values
-    // Example: Logic to switch between Green/Yellow/Red based on value
     var filledColor = [self valueForThemeAttribute:@"color-normal" inState:themeState],
         value = [self doubleValue];
 
@@ -105,8 +145,6 @@ If your control is placed inside a HUD window, it should likely inherit that loo
         filledColor = [self valueForThemeAttribute:@"color-warning" inState:themeState];
 
     // 5. Draw/Update Views
-    // It is best practice to apply these colors to subviews (like ephemeral subviews)
-    // rather than drawing directly in drawRect for performance.
     [[self layoutEphemeralSubviewNamed:@"track" ... ] setBackgroundColor:bezelColor];
     [[self layoutEphemeralSubviewNamed:@"fill" ... ] setBackgroundColor:filledColor];
 }
@@ -114,73 +152,11 @@ If your control is placed inside a HUD window, it should likely inherit that loo
 
 ---
 
-## 4. The Build Process: "Baking" the Theme
+## 5. Creating and Baking a Theme (Advanced)
 
-A common misconception is that Cappuccino loads raw `.j` theme files at runtime. **It does not.**
+To create a theme, you write executable code by subclassing `BKThemeDescriptor`. This code is then "baked" into a binary file.
 
-Because Cappuccino is an Objective-J translation of Cocoa, it relies on **Archiving** (serialization). Just as macOS apps use compiled assets, Cappuccino needs to compile your imperative `BKThemeDescriptor` code into a declarative, binary-compatible `.keyedtheme` file.
-
-### Why Bake?
-1.  **Performance:** Loading a pre-calculated binary archive is significantly faster than parsing and executing JavaScript/Objective-J at app startup.
-2.  **Metrics & Versioning:** The build tool instantiates actual UI objects during the build to calculate frame sizes, hit-test areas, and insets. This ensures your theme matches the exact internal metrics of the AppKit version you are linking against.
-
-### The `BlendTask`
-The "baking" is handled by `BlendTask` in your build system.
-1.  **Import:** It loads your descriptor class.
-2.  **Instantiation:** It runs your code to create UI objects in memory.
-3.  **Extraction:** It records the properties for every state.
-4.  **Archiving:** It saves the result as `MyTheme.keyedtheme`.
-
----
-
-## 5. Configuration
-
-To make your theme usable, you must configure the build system and the application entry point.
-
-### 1. Configure the `Jakefile`
-You must tell the build tool where your theme source files are located so `BlendTask` can bake them.
-
-```javascript
-var blend = require("BlendKit/Build/blendtask").blend;
-
-blend("MyApplication", function(task) {
-    task.setSources(["AppController.j", "main.j"]);
-    task.setResources(["Resources"]);
-    
-    // 👇 Register your theme source file here for baking
-    task.setThemeDescriptors(["Resources/Themes/MyCustomTheme.j"]);
-});
-```
-
-Running `jake build` will now generate `MyCustomTheme.keyedtheme` in the build output.
-
-### 2. Configure `Info.plist`
-The `Info.plist` file in your project root defines the default theme loaded at startup. This value must match the string returned by `+ (CPString)themeName` in your theme class.
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-    <!-- 👇 This triggers the loading of MyCustomTheme.keyedtheme -->
-    <key>CPDefaultTheme</key>
-    <string>MyCustomTheme</string>
-    
-    <key>CPApplicationDelegateClass</key>
-    <string>AppController</string>
-    <key>CPPrincipalClass</key>
-    <string>CPApplication</string>
-</dict>
-</plist>
-```
-
----
-
-## 6. Creating a Theme (Advanced)
-
-To create a theme, you do not write static configuration files. Instead, you write executable code by subclassing `BKThemeDescriptor`.
-
-### Basic Structure
+### 5.1 Basic Structure
 Create a new file (e.g., `Resources/Themes/MyCustomTheme.j`):
 
 ```objective-j
@@ -201,35 +177,31 @@ Create a new file (e.g., `Resources/Themes/MyCustomTheme.j`):
 @end
 ```
 
-### Theming a Component
+### 5.2 Theming a Component
 
 To theme a component, define a class method that returns a template instance. You then register attributes for specific state combinations using `registerThemeValues:forView:`.
-
-#### Example: Theming the `CPLevelIndicator` defined above
 
 ```objective-j
 + (CPLevelIndicator)levelIndicator
 {
-    // 1. Create a template instance
+    // 1. Create a template instance with default metrics
     var levelIndicator = [[CPLevelIndicator alloc] initWithFrame:CGRectMake(0.0, 0.0, 100.0, 18.0)];
 
-    // 2. Define Colors
+    // 2. Define Colors (Using Modern CSS Dictionaries)
     var green   = [CPColor colorWithCSSString:@"#2ecc71"];
     var yellow  = [CPColor colorWithCSSString:@"#f1c40f"];
     var red     = [CPColor colorWithCSSString:@"#e74c3c"];
-    var gray    = [CPColor colorWithCSSString:@"#ecf0f1"];
     
-    // HUD Colors (Monochrome style)
+    // HUD Colors (Monochrome style for Dark Mode)
     var hudFill = [CPColor whiteColor];
     var hudEmpty= [CPColor colorWithWhite:1.0 alpha:0.2];
 
-    // 3. Define the Map
+    // 3. Define the Attribute Map
     var themeValues = [
         // Attribute            Value           State(s)
         
         // STANDARD STATE
         [@"bezel-color",        [CPColor clearColor]],
-        [@"color-empty",        gray], 
         [@"color-normal",       green],
         [@"color-warning",      yellow],
         [@"color-critical",     red],
@@ -251,34 +223,54 @@ To theme a component, define a class method that returns a template instance. Yo
 }
 ```
 
-### Advanced Technique: SVG Icon Masking
-Modern themes (like Aristo3) avoid creating separate image files for every color state. Instead, use SVG CSS masking. This allows you to tint the icon dynamically using the `background-color` property.
+### 5.3 The Build Process: "Baking"
 
-```objective-j
-// Define the shape
-var svgGearIcon = "url('data:image/svg+xml;base64,PHN2Zy...')";
+A common misconception is that Cappuccino loads raw `.j` theme files at runtime. **It does not.** You must compile your imperative `BKThemeDescriptor` code into a declarative, binary-compatible `.keyedtheme` file.
 
-// Create the dynamic image
-var gearImage = [CPImage imageWithCSSDictionary:@{
-    "-webkit-mask-image": svgGearIcon,
-    "mask-image": svgGearIcon,
-    "background-color": [CPColor blackColor], // Default Color
-    "-webkit-mask-size": "contain"
-} size:CGSizeMake(16,16)];
+**Why Bake?**
+1.  **Performance:** Loading a pre-calculated binary archive is significantly faster than parsing JS/ObjJ at startup.
+2.  **Metrics:** The build tool instantiates actual UI objects to calculate frame sizes and hit-test areas.
 
-var gearImageHUD = [CPImage imageWithCSSDictionary:@{
-    "-webkit-mask-image": svgGearIcon,
-    "mask-image": svgGearIcon,
-    "background-color": [CPColor whiteColor], // Tint White for HUD
-    "-webkit-mask-size": "contain"
-} size:CGSizeMake(16,16)];
+**The `BlendTask`**
+The "baking" is handled by `BlendTask` in your build system.
+1.  **Import:** Loads your descriptor class.
+2.  **Instantiation:** Runs your code to create UI objects in memory.
+3.  **Extraction:** Records the properties for every state.
+4.  **Archiving:** Saves the result as `MyTheme.keyedtheme`.
 
-// Register
-var values = [
-    [@"image", gearImage],
-    // Automatically swap to white icon when in HUD mode
-    [@"image", gearImageHUD, CPThemeStateHUD]
-];
+---
+
+## 6. Configuration
+
+To make your theme usable, you must configure the build system and the application entry point.
+
+### 1. Configure the `Jakefile`
+Tell the build tool where your theme source files are so `BlendTask` can bake them.
+
+```javascript
+var blend = require("BlendKit/Build/blendtask").blend;
+
+blend("MyApplication", function(task) {
+    task.setSources(["AppController.j", "main.j"]);
+    task.setResources(["Resources"]);
+    
+    // 👇 Register your theme source file here for baking
+    task.setThemeDescriptors(["Resources/Themes/MyCustomTheme.j"]);
+});
+```
+
+Running `jake build` will now generate `MyCustomTheme.keyedtheme`.
+
+### 2. Configure `Info.plist`
+The `Info.plist` file defines the default theme loaded at startup. This value must match the string returned by `+ (CPString)themeName` in your theme class.
+
+```xml
+<dict>
+    <!-- 👇 This triggers the loading of MyCustomTheme.keyedtheme -->
+    <key>CPDefaultTheme</key>
+    <string>MyCustomTheme</string>
+    ...
+</dict>
 ```
 
 ---
@@ -286,11 +278,7 @@ var values = [
 ## 7. Runtime Usage
 
 ### Switching Themes
-Once themes are baked and available in the app bundle, you can switch them dynamically in code.
-
-> **Note on "Dark Mode":** You usually do not need to create a separate Theme Descriptor for Dark Mode. Instead, use the `CPThemeStateHUD` attributes within your main theme as shown in the `CPLevelIndicator` example above. When you set a window's style mask to `CPHUDBackgroundWindowMask`, all controls inside automatically adopt the HUD appearance (white text, dark backgrounds) defined in your theme.
-
-If you need to switch entirely different visual styles (e.g., "Business" vs "Playful"):
+Once themes are baked and available in the app bundle, you can switch them dynamically.
 
 ```objective-j
 - (void)switchToPlayfulTheme:(id)sender
@@ -301,7 +289,7 @@ If you need to switch entirely different visual styles (e.g., "Business" vs "Pla
     // Apply globally
     [CPTheme setDefaultTheme:newTheme];
     
-    // Force redraw of the main window to apply changes immediately
+    // Force redraw
     [[[CPApplication sharedApplication] mainWindow] setNeedsDisplay:YES];
 }
 ```
