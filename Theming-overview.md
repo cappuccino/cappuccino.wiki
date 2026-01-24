@@ -1,9 +1,7 @@
 # Cappuccino Theming Guide
 
-Cappuccino features a powerful, programmatic theming engine that allows developers to completely customize the look and feel of user interface components. Unlike CSS, which separates style from logic, Cappuccino theming is integrated directly into the Objective-J runtime via the **BlendKit** framework.
-
-This integration allows for complex, state-aware visual definitions that are compiled ("baked") into binary assets for maximum performance and pixel-perfect metric calculations.
-
+Cappuccino features a powerful, programmatic theming engine that allows developers to completely customize the look and feel of user interface components.This allows for complex, state-aware visual definitions that are compiled ("baked") into binary assets for maximum performance and pixel-perfect metric calculations.
+ 
 ## 1. What Can Be Themed?
 
 Virtually every visual element in the Cappuccino AppKit framework supports theming. You can customize:
