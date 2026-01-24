@@ -40,39 +40,77 @@ Attributes are key-value pairs assigned to states.
 
 ---
 
-## 3. Developing Custom Controls: Using Theme States
+## 3. Developing Custom Controls
 
-If you are writing your own custom UI control (`CPControl` subclass), you can utilize the theme engine to retrieve attributes based on your control's current state.
+When writing a custom `CPControl` subclass, you should integrate it with the theming engine. This allows your control to adapt to different environments (like HUD windows) without hard-coding colors.
 
-AppKit provides a fluent syntax (`.and`, `.without`) to combine states easily without performing manual bitwise operations.
-
-### Retrieving Themed Values
+### Step 1: Define Theme Identity
+You must tell the theme engine what "class" name your control maps to in the theme files, and what attributes it supports.
 
 ```objective-j
-// Inside your custom control implementation
+@implementation CPLevelIndicator : CPControl
 
-- (CPImage)currentAddImage
+// 1. Define the string key used in the Theme Descriptor
++ (CPString)defaultThemeClass
 {
-    // Retrieve the "add-image" attribute defined in the theme.
-    // We want the image for the CURRENT state of the control, 
-    // PLUS the 'Highlighted' state.
-    var state = CPThemeStateHighlighted.and([self themeState]);
-    
-    return [self valueForThemeAttribute:@"add-image" inState:state];
+    return "level-indicator";
 }
 
-- (CPColor)backgroundColorForDrawing
+// 2. Define the attributes this control allows, and their default values.
+// Using [CPNull null] forces the developer to define them in the theme,
+// otherwise the control might not render.
++ (CPDictionary)themeAttributes
 {
-    // Retrieve a color for the current state, ensuring we 
-    // ignore the 'KeyWindow' state even if the window is key
-    // (e.g., if we want a static background that doesn't fade when key).
-    var state = [self themeState].without(CPThemeStateKeyWindow);
-    
-    return [self valueForThemeAttribute:@"bezel-color" inState:state];
+    return @{
+        @"bezel-color":    [CPNull null],
+        @"color-empty":    [CPNull null], // Background of empty segments
+        @"color-normal":   [CPNull null], // Standard fill color
+        @"color-warning":  [CPNull null],
+        @"color-critical": [CPNull null],
+        @"spacing":        1.0
+    };
 }
+@end
 ```
 
-This ensures your custom control respects the global theme definitions while allowing you to enforce specific visual logic programmatically.
+### Step 2: Retrieving Attributes in Layout
+Efficient controls should query theme attributes during `layoutSubviews`. This ensures that if the state changes (e.g., the window becomes Key, or the user clicks), the colors update immediately.
+
+**Crucial Pattern: Propagating HUD State**
+If your control is placed inside a HUD window, it should likely inherit that look. You often need to manually check the window mask and append the `CPThemeStateHUD` state.
+
+```objective-j
+- (void)layoutSubviews
+{
+    // 1. Capture the base state (Normal, Highlighted, Disabled, etc.)
+    var themeState = [self themeState];
+
+    // 2. Check if we are inside a HUD window. 
+    // If so, force the HUD bit on. This allows the theme to return 
+    // white text/dark backgrounds instead of standard system colors.
+    if ([[self window] styleMask] & CPHUDBackgroundWindowMask)
+        themeState = themeState.and(CPThemeStateHUD);
+
+    // 3. Retrieve a specific attribute for the calculated state
+    var bezelColor = [self valueForThemeAttribute:@"bezel-color" inState:themeState];
+
+    // 4. Apply logic using theme values
+    // Example: Logic to switch between Green/Yellow/Red based on value
+    var filledColor = [self valueForThemeAttribute:@"color-normal" inState:themeState],
+        value = [self doubleValue];
+
+    if (value >= [self criticalValue])
+        filledColor = [self valueForThemeAttribute:@"color-critical" inState:themeState];
+    else if (value >= [self warningValue])
+        filledColor = [self valueForThemeAttribute:@"color-warning" inState:themeState];
+
+    // 5. Draw/Update Views
+    // It is best practice to apply these colors to subviews (like ephemeral subviews)
+    // rather than drawing directly in drawRect for performance.
+    [[self layoutEphemeralSubviewNamed:@"track" ... ] setBackgroundColor:bezelColor];
+    [[self layoutEphemeralSubviewNamed:@"fill" ... ] setBackgroundColor:filledColor];
+}
+```
 
 ---
 
@@ -146,8 +184,10 @@ To create a theme, you do not write static configuration files. Instead, you wri
 Create a new file (e.g., `Resources/Themes/MyCustomTheme.j`):
 
 ```objective-j
-@import <AppKit/CPButton.j>
+@import <AppKit/CPControl.j>
 @import <BlendKit/BKThemeDescriptor.j>
+// Import your custom control if you are theming it
+@import "CPLevelIndicator.j" 
 
 @implementation MyCustomTheme : BKThemeDescriptor
 
@@ -161,57 +201,53 @@ Create a new file (e.g., `Resources/Themes/MyCustomTheme.j`):
 @end
 ```
 
-### Theming a Component (Example: CPButton)
+### Theming a Component
 
 To theme a component, define a class method that returns a template instance. You then register attributes for specific state combinations using `registerThemeValues:forView:`.
 
+#### Example: Theming the `CPLevelIndicator` defined above
+
 ```objective-j
-+ (CPButton)button
++ (CPLevelIndicator)levelIndicator
 {
-    // 1. Create a template instance with default metrics
-    var button = [[CPButton alloc] initWithFrame:CGRectMake(0.0, 0.0, 100.0, 24.0)];
+    // 1. Create a template instance
+    var levelIndicator = [[CPLevelIndicator alloc] initWithFrame:CGRectMake(0.0, 0.0, 100.0, 18.0)];
 
-    // 2. Define Colors (Using CSS Dictionaries for modern rendering)
-    var normalColor = [CPColor colorWithCSSDictionary:@{
-        @"background-color": @"#FFFFFF",
-        @"border": @"1px solid #CCCCCC",
-        @"border-radius": @"4px"
-    }];
-
-    var activeColor = [CPColor colorWithCSSDictionary:@{
-        @"background-color": @"#EEEEEE",
-        @"border": @"1px solid #999999",
-        @"border-radius": @"4px"
-    }];
+    // 2. Define Colors
+    var green   = [CPColor colorWithCSSString:@"#2ecc71"];
+    var yellow  = [CPColor colorWithCSSString:@"#f1c40f"];
+    var red     = [CPColor colorWithCSSString:@"#e74c3c"];
+    var gray    = [CPColor colorWithCSSString:@"#ecf0f1"];
+    
+    // HUD Colors (Monochrome style)
+    var hudFill = [CPColor whiteColor];
+    var hudEmpty= [CPColor colorWithWhite:1.0 alpha:0.2];
 
     // 3. Define the Map
     var themeValues = [
         // Attribute            Value           State(s)
         
-        // Default State
-        [@"font",               [CPFont boldSystemFontOfSize:12.0]],
-        [@"text-color",         [CPColor blackColor]], 
-        [@"bezel-color",        normalColor],
-        
-        // Highlighted (Pressed)
-        [@"bezel-color",        activeColor,    CPThemeStateHighlighted],
+        // STANDARD STATE
+        [@"bezel-color",        [CPColor clearColor]],
+        [@"color-empty",        gray], 
+        [@"color-normal",       green],
+        [@"color-warning",      yellow],
+        [@"color-critical",     red],
+        [@"spacing",            1.0],
 
-        // Disabled
-        [@"text-color",         [CPColor grayColor], CPThemeStateDisabled],
-        
-        // HUD Style (Dark background, white text)
-        // Note: HUD state is auto-applied by CPHUDBackgroundWindowMask
-        [@"text-color",         [CPColor whiteColor], CPThemeStateHUD],
-        [@"bezel-color",        [CPColor colorWithHexString:@"333333"], CPThemeStateHUD],
-
-        // Layout Insets
-        [@"content-inset",      CGInsetMake(0.0, 10.0, 0.0, 10.0)]
+        // HUD STATE (Dark Mode / Transparent Window)
+        // Since our control adds CPThemeStateHUD in layoutSubviews, these will apply
+        // automatically when the control is in a HUD window.
+        [@"color-empty",        hudEmpty,       CPThemeStateHUD],
+        [@"color-normal",       hudFill,        CPThemeStateHUD],
+        [@"color-warning",      hudFill,        CPThemeStateHUD],
+        [@"color-critical",     hudFill,        CPThemeStateHUD]
     ];
 
     // 4. Register
-    [self registerThemeValues:themeValues forView:button];
+    [self registerThemeValues:themeValues forView:levelIndicator];
 
-    return button;
+    return levelIndicator;
 }
 ```
 
@@ -252,7 +288,7 @@ var values = [
 ### Switching Themes
 Once themes are baked and available in the app bundle, you can switch them dynamically in code.
 
-> **Note on "Dark Mode":** You usually do not need to create a separate Theme Descriptor for Dark Mode. Instead, use the `CPThemeStateHUD` attributes within your main theme. When you set a window's style mask to `CPHUDBackgroundWindowMask`, all controls inside automatically adopt the HUD appearance (white text, dark backgrounds) defined in your theme.
+> **Note on "Dark Mode":** You usually do not need to create a separate Theme Descriptor for Dark Mode. Instead, use the `CPThemeStateHUD` attributes within your main theme as shown in the `CPLevelIndicator` example above. When you set a window's style mask to `CPHUDBackgroundWindowMask`, all controls inside automatically adopt the HUD appearance (white text, dark backgrounds) defined in your theme.
 
 If you need to switch entirely different visual styles (e.g., "Business" vs "Playful"):
 
