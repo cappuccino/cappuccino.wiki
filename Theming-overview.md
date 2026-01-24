@@ -49,7 +49,7 @@ Older themes relied heavily on `CPImage` and `CPNinePartImage`. Every state (Nor
 *   **Cons:** Large file sizes; does not scale well to Retina/High-DPI displays without multiple assets; difficult to change colors dynamically.
 
 ### CSS-Based (Modern)
-Modern themes utilize `CPColor` instantiated with **CSS Dictionaries**. instead of static images. This delegates rendering to the browser's CSS engine while keeping the logic in Objective-J.
+Modern themes utilize `CPColor` instantiated with **CSS Dictionaries** instead of static images. This delegates rendering to the browser's CSS engine while keeping the logic in Objective-J.
 *   **Pros:** Resolution independent (Retina ready); extremely lightweight; supports CSS animations and gradients.
 
 #### Example: CSS Animations & Gradients
@@ -215,8 +215,14 @@ To theme a component, define a class method that returns a template instance. Yo
         [@"color-warning",      hudFill,        CPThemeStateHUD],
         [@"color-critical",     hudFill,        CPThemeStateHUD]
     ];
+    
+    // 4. Important: Enable CSS Mode
+    // If you are using CSS colors instead of CPImages/NinePartImages,
+    // you must flag the view as 'css-based'. This notifies the runtime
+    // to bypass legacy image slicing logic.
+    [themeValues addObject:[@"css-based", YES]];
 
-    // 4. Register
+    // 5. Register
     [self registerThemeValues:themeValues forView:levelIndicator];
 
     return levelIndicator;
@@ -240,11 +246,11 @@ The "baking" is handled by `BlendTask` in your build system.
 
 ---
 
-## 6. Configuration
+## 6. Build Configuration
 
-To make your theme usable, you must configure the build system and the application entry point.
+To make your theme usable, you must configure the build system.
 
-### 1. Configure the `Jakefile`
+### Configure the `Jakefile`
 Tell the build tool where your theme source files are so `BlendTask` can bake them.
 
 ```javascript
@@ -261,24 +267,32 @@ blend("MyApplication", function(task) {
 
 Running `jake build` will now generate `MyCustomTheme.keyedtheme`.
 
-### 2. Configure `Info.plist`
-The `Info.plist` file defines the default theme loaded at startup. This value must match the string returned by `+ (CPString)themeName` in your theme class.
+---
+
+## 7. Loading and Switching Themes
+
+### Setting the Default Theme
+The `Info.plist` file defines the default theme loaded at application launch. This value must match the string returned by `+ (CPString)themeName` in your theme class.
 
 ```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
 <dict>
     <!-- 👇 This triggers the loading of MyCustomTheme.keyedtheme -->
     <key>CPDefaultTheme</key>
     <string>MyCustomTheme</string>
-    ...
+    
+    <key>CPApplicationDelegateClass</key>
+    <string>AppController</string>
+    <key>CPPrincipalClass</key>
+    <string>CPApplication</string>
 </dict>
+</plist>
 ```
 
----
-
-## 7. Runtime Usage
-
-### Switching Themes
-Once themes are baked and available in the app bundle, you can switch them dynamically.
+### Dynamic Switching
+Once themes are baked and available in the app bundle, you can switch them dynamically at runtime.
 
 ```objective-j
 - (void)switchToPlayfulTheme:(id)sender
@@ -291,18 +305,5 @@ Once themes are baked and available in the app bundle, you can switch them dynam
     
     // Force redraw
     [[[CPApplication sharedApplication] mainWindow] setNeedsDisplay:YES];
-}
-```
-
-### CSS-Based "Dynamic" Attributes
-If you need to change simple colors without recompiling the `.keyedtheme` (e.g., a user color picker), you can flag a view as `css-based` in the descriptor.
-
-```objective-j
-+ (CPView)themedView
-{
-    var view = [[CPView alloc] initWithFrame:CGRectMakeZero()];
-    // Allows runtime injection of CSS attributes via [CPTheme updateDefaultThemeDynamicAttributesSetWithSet:...]
-    [self registerThemeValues:[[@"css-based", YES]] forView:view];
-    return view;
 }
 ```
