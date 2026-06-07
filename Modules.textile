@@ -5,6 +5,7 @@ If you see a module without a description, feel free to edit the page and add it
 h4(#widgets). "Widgets":#widgets
 * "Analog clock view":https://github.com/daboe01/LearnTheClock -- Analog clock view
 * "Cup":https://github.com/aparajita/Cup -- Full-featured file upload framework.
+* "Cup2":https://github.com/daboe01/Cup2 -- Improved file upload framework without external depencies.
 * "cupDraw":https://github.com/estebanroblesluna/cupDraw -- Framework for creating graphical editors in the spirit of Smalltalk Hotdraw
 * "DeepDropUpload":https://github.com/davidcann/deepDropUpload — Cross-browser Drag and drop file upload.
 * "EKActivityIndicatorView":https://github.com/eliaskg/EKActivityIndicatorView -- Display loading animations with ease.
