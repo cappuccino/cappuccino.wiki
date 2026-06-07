@@ -51,7 +51,6 @@ h4(#location). "Location":#location
 * "CappuGeo":https://github.com/nickjs/CappuGeo — CoreLocation and MapKit for Cappuccino
 
 h4(#testing-frameworks). "Testing Frameworks":#testing-frameworks
-* "Cappuccino-Test-Extensions":https://github.com/hammerdr/Cappuccino-Test-Extensions -- Test extensions for OJTest
 * "CuCapp":https://github.com/cappuccino/cucapp -- Cucumber for Cappuccino
 * "ojspec":https://github.com/shadowfiend/ojspec -- Port of RSpec to Objective-J
 * "OJTest":https://github.com/cappuccino/OJTest -- Test suite for Cappuccino
