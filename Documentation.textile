@@ -2,15 +2,15 @@ Documenting Cappuccino is very important. This document will explain how to buil
 
 h1. Installation
 
-Before helping out with documenting Cappuccino you'll need to be able to build the documentation. The following steps will guide you through the installation process. If you don't have the Cappuccino source code already see [[Getting-and-Building-the-Source]] for more information.
+Before helping out with documenting Cappuccino you'll need to be able to build and view the documentation. 
 
-If you run "Homebrew":http://mxcl.github.com/homebrew/ : <code>brew install doxygen</code>.
+*Note:* Doxygen has been deprecated in favor of our native Cappuccino documentation viewer, "CappDoc":https://github.com/daboe01/CappDoc.
 
-Or build Doxygen from source:
+To get started with CappDoc:
 
-# Download doxygen (http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc)
-# Place the doxygen executable somewhere on your path
-# Run <code>jake docs</code> in your Cappuccino directory
+# Clone the "CappDoc":https://github.com/daboe01/CappDoc repository.
+# Follow the setup and usage instructions provided in the CappDoc repository to build and run the viewer.
+# If you don't have the Cappuccino source code already, see [[Getting-and-Building-the-Source]] for more information.
 
 h1. Style guide
 
@@ -25,7 +25,7 @@ h2. General Points
     Documentation goes here
 */</code></pre>
 
-* Doxygen [[Commands|http://www.stack.nl/~dimitri/doxygen/commands.html"]] are preceded with an '@' symbol.
+* Documentation commands are preceded with an '@' symbol.
 
 <pre><code>/*!
     @class CPWindow
@@ -33,7 +33,7 @@ h2. General Points
 
 * Documentation should be written in clear and coherent sentences. 
 * Avoid very wordy descriptions but also avoid excessive summarisation.
-* Do not insert HTML tags. To add a URL in the documentation simply include the http://... text and doxygen will automatically add the necessary HTML tags.
+* Do not insert HTML tags. To add a URL in the documentation simply include the http://... text and CappDoc will automatically add the necessary HTML tags.
 * To ignore a class or method insert a comment block before the item and use the "@ignore" command. Also add a comment block after the item and add the "@endignore" command.
 
 <pre><code>/*! @ignore */ 
@@ -41,4 +41,4 @@ h2. General Points
 @end
 /!* @endignore */</code></pre>
 
-*Note*: @ignore and @endignore are aliases to doxygen [[@cond|http://www.stack.nl/~dimitri/doxygen/commands.html#cmdcond]] and [[@endcond|http://www.stack.nl/~dimitri/doxygen/commands.html#cmdendcond]] commands.
+*Note*: @ignore and @endignore are supported aliases to exclude specific blocks from the output documentation.
