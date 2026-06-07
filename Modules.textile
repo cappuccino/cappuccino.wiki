@@ -74,7 +74,6 @@ h4(#misc). "Misc":#misc
 * "CKKit":https://github.com/chandlerkent/CKKit -- Misc utilities
 * "CPWindow Animations":https://gist.github.com/937268 -- Beautiful customizable open and close animations for CPWindow.
 * "DCPathControl":https://github.com/davidcann/DCPathControl -- Hierarchical view of a path, similar to NSPathControl
-* "EKShakeAnimation":https://github.com/elii/EKShakeAnimation -- Shake animations, e.g. for unsuccessful log ins.
 * "FastStartLogin":https://github.com/davidcann/FastStartLogin -- Simulate faster load time by letting the user login while Cappuccino is downloading
 * "mixpanel-cappuccino":https://github.com/fpotter/mixpanel-cappuccino -- A Cappuccino wrapper around MixPanel's Javascript API
 * "Raphuccino":https://github.com/jfahrenkrug/Raphuccino --  Wrapper for the RaphaelJS vector graphics library
